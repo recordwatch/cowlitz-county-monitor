@@ -148,19 +148,19 @@
     "inmateNumber": "102249",
     "name": "RANDALL, ANDREW CRAIG",
     "bookedAt": "2026-11-28T10:00:00",
-    "location": "1-PENDING BOOKING",
+    "location": "B25",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
       {
-        "description": "DOC HOLD",
+        "description": "DUI",
         "offenseDate": "2026-11-28T10:33:21",
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T00247349",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       }
     ],
