@@ -1,5 +1,19 @@
 [
   {
+    "id": "347416-20261128121837",
+    "inmateNumber": "347416",
+    "name": "LOPEZ RAMOS, ERIN ORLANDO",
+    "bookedAt": "2026-11-28T12:18:37",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T12:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "102249-20261128103105",
     "inmateNumber": "102249",
     "name": "RANDALL, ANDREW CRAIG",
