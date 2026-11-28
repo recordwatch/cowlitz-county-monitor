@@ -1,5 +1,31 @@
 [
   {
+    "id": "102249-20261128103105",
+    "inmateNumber": "102249",
+    "name": "RANDALL, ANDREW CRAIG",
+    "bookedAt": "2026-11-28T10:31:05",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-11-28T10:33:21",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00247349",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T11:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "194695-20261128072926",
     "inmateNumber": "194695",
     "name": "DACUS, JAMAAL RASHAD",
