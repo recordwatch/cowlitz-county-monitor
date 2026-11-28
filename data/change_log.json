@@ -44,7 +44,7 @@
     "inmateNumber": "359263",
     "name": "ALIWIS, LUKE",
     "bookedAt": "2026-11-28T10:00:00",
-    "location": "1-PENDING BOOKING",
+    "location": "B24",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -111,7 +111,7 @@
     "name": "IBARRA GARCIA, CARLOS ALONSO",
     "bookedAt": "2026-11-28T10:00:00",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
@@ -2245,7 +2245,7 @@
     "inmateNumber": "15064",
     "name": "JORDAN, JENNIFER RENAE",
     "bookedAt": "2026-11-22T16:58:11",
-    "location": "INTAKE H7",
+    "location": "E11",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
