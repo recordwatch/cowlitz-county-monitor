@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T11:15:20",
+  "generatedAt": "2026-11-28T11:35:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 824,
-    "bookingsObserved": 658,
-    "releasesObserved": 649,
-    "inCustody": 175,
-    "uniquePeople": 741
+    "bookingsTracked": 829,
+    "bookingsObserved": 663,
+    "releasesObserved": 651,
+    "inCustody": 178,
+    "uniquePeople": 744
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 6,
-      "released": 1
+      "booked": 11,
+      "released": 3
     }
   ],
   "topCharges": [
@@ -173,7 +173,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 129,
+      "count": 130,
       "pct": 6.9
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "name": "DUI",
-      "count": 115,
+      "count": 116,
       "pct": 6.2
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 39,
+      "count": 40,
       "pct": 2.1
     },
     {
@@ -266,31 +266,31 @@
     {
       "name": "LVPD",
       "count": 318,
-      "pct": 38.8,
+      "pct": 38.6,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 151,
-      "pct": 18.4,
+      "pct": 18.3,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 118,
-      "pct": 14.4,
+      "pct": 14.3,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
-      "count": 88,
-      "pct": 10.7,
+      "count": 91,
+      "pct": 11.1,
       "label": "Cowlitz County Corrections"
     },
     {
       "name": "DOC",
       "count": 48,
-      "pct": 5.9,
+      "pct": 5.8,
       "label": "Dept. of Corrections"
     },
     {
@@ -337,13 +337,13 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 242,
+      "count": 244,
       "pct": 13
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 232,
-      "pct": 12.4
+      "count": 233,
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
@@ -358,7 +358,7 @@
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
       "count": 29,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "DOC CONTRACT COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 20.1
+      "pct": 20.2
     },
     {
       "name": "B",
       "count": 26,
-      "pct": 14.9
+      "pct": 15
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 10.9
+      "pct": 11
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.3
+      "pct": 6.4
     },
     {
       "name": "E",
       "count": 26,
-      "pct": 14.9
+      "pct": 15
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 25,
-      "pct": 14.4
+      "pct": 14.5
     },
     {
       "name": "H",
@@ -429,23 +429,23 @@
     },
     {
       "name": "INTAKE",
-      "count": 7,
-      "pct": 4
+      "count": 6,
+      "pct": 3.5
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 8
+      "pct": 8.1
     }
   ],
   "stay": {
-    "releasedCount": 649,
+    "releasedCount": 651,
     "medianDays": 2,
-    "meanDays": 13.6,
+    "meanDays": 13.5,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 231
+        "count": 233
       },
       {
         "label": "1–3 days",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 16.4,
+    "currentMedianDaysHeld": 15.8,
     "currentLongestDaysHeld": 534.8
   },
   "bond": {
-    "withBond": 124,
-    "noBond": 51,
+    "withBond": 123,
+    "noBond": 55,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 3980200
+    "totalBond": 3978700
   },
   "chargesPerBooking": 2.3
 }
