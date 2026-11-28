@@ -301,7 +301,7 @@
     "inmateNumber": "31016",
     "name": "GROGAN, JASON ROBERT",
     "bookedAt": "2026-11-28T03:25:02",
-    "location": "INTAKE H3",
+    "location": "C10",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -612,7 +612,7 @@
     "inmateNumber": "9117",
     "name": "LARSEN, TERENCE MICHAEL",
     "bookedAt": "2026-11-26T21:56:30",
-    "location": "INTAKE H3",
+    "location": "C12",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
