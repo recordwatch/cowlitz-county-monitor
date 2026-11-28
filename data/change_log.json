@@ -288,7 +288,7 @@
     "inmateNumber": "240574",
     "name": "NELSON, DARRYL EDWARD",
     "bookedAt": "2026-11-27T20:21:15",
-    "location": "INTAKE H2",
+    "location": "B20",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -3726,7 +3726,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "B11",
+    "location": "B22",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
