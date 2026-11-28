@@ -1,5 +1,53 @@
 [
   {
+    "id": "7955-20261128142446",
+    "inmateNumber": "7955",
+    "name": "ROULETTE, RICHARD STEVEN",
+    "bookedAt": "2026-11-28T14:24:46",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-11-28T14:33:29",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5A0464031",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "UNLAWFUL CAMPING",
+        "offenseDate": "2026-11-28T14:34:23",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5A0845244",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-11-28T14:31:53",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0329149",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T15:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "347416-20261128121837",
     "inmateNumber": "347416",
     "name": "LOPEZ RAMOS, ERIN ORLANDO",
