@@ -1,5 +1,19 @@
 [
   {
+    "id": "88902-20261129132043",
+    "inmateNumber": "88902",
+    "name": "SHILL, SHAUNTELL REA",
+    "bookedAt": "2026-11-29T13:20:43",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T13:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362212-20261129080110",
     "inmateNumber": "362212",
     "name": "COOPER, SAMUEL DAMIEN",
