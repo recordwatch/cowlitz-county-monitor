@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T04:35:18",
+  "generatedAt": "2026-11-29T04:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 840,
-    "bookingsObserved": 674,
+    "bookingsTracked": 841,
+    "bookingsObserved": 675,
     "releasesObserved": 653,
-    "inCustody": 187,
-    "uniquePeople": 755
+    "inCustody": 188,
+    "uniquePeople": 756
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 5,
+      "booked": 6,
       "released": 0
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "DUI",
-      "count": 119,
+      "count": 120,
       "pct": 6.3
     },
     {
@@ -272,13 +272,13 @@
     {
       "name": "CCSO",
       "count": 156,
-      "pct": 18.7,
+      "pct": 18.6,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 120,
-      "pct": 14.4,
+      "pct": 14.3,
       "label": "Kelso Police"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 41,
-      "pct": 4.9,
+      "count": 42,
+      "pct": 5,
       "label": "Washington State Patrol"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 253,
+      "count": 254,
       "pct": 13.3
     },
     {
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 128,
-    "noBond": 59,
+    "noBond": 60,
     "medianBond": 3250,
     "maxBond": 500000,
     "totalBond": 3991950
