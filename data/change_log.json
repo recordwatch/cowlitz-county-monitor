@@ -1,5 +1,53 @@
 [
   {
+    "id": "87179-20261128180645",
+    "inmateNumber": "87179",
+    "name": "GROCHOW, NATHEN DEAN",
+    "bookedAt": "2026-11-28T18:06:45",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-28T18:13:12",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447260",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-28T18:13:12",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447260",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "MAL MISCH 3RD > $50 DV",
+        "offenseDate": "2026-11-28T18:13:12",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447260",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T18:47:55",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "189394-20261128173856",
     "inmateNumber": "189394",
     "name": "PASEN, NONENY SUSAUO",

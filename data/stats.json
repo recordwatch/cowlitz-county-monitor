@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T18:35:16",
+  "generatedAt": "2026-11-28T18:47:55",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 832,
-    "bookingsObserved": 666,
+    "bookingsTracked": 833,
+    "bookingsObserved": 667,
     "releasesObserved": 652,
-    "inCustody": 180,
-    "uniquePeople": 747
+    "inCustody": 181,
+    "uniquePeople": 748
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 14,
+      "booked": 15,
       "released": 4
     }
   ],
@@ -189,7 +189,7 @@
     {
       "name": "CONTEMPT OF COURT",
       "count": 63,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -202,14 +202,14 @@
       "pct": 2.7
     },
     {
-      "name": "OPER VEH W/O IGN INTERLOCK",
+      "name": "ASSAULT 4 DOMESTIC VIOLENCE",
       "count": 43,
       "pct": 2.3
     },
     {
-      "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 41,
-      "pct": 2.2
+      "name": "OPER VEH W/O IGN INTERLOCK",
+      "count": 43,
+      "pct": 2.3
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 318,
-      "pct": 38.4,
+      "count": 319,
+      "pct": 38.5,
       "label": "Longview Police"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 561,
-      "pct": 29.8
+      "count": 564,
+      "pct": 30
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 556,
-      "pct": 29.6
+      "pct": 29.5
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 16.1,
+    "currentMedianDaysHeld": 16,
     "currentLongestDaysHeld": 535.1
   },
   "bond": {
-    "withBond": 122,
+    "withBond": 123,
     "noBond": 58,
-    "medianBond": 3750,
+    "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 3977700
+    "totalBond": 3980700
   },
   "chargesPerBooking": 2.3
 }
