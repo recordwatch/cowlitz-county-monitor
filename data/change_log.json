@@ -4,21 +4,10 @@
     "inmateNumber": "213153",
     "name": "STILTNER, CHRISTOPHER LOREN",
     "bookedAt": "2026-11-28T19:41:33",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H2",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1250,
+    "bondTotal": 2250,
     "charges": [
-      {
-        "description": "DWLS 3RD",
-        "offenseDate": "2026-11-28T19:42:18",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
-      },
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-11-28T19:43:53",
@@ -29,6 +18,28 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 250
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-11-28T19:42:18",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0314743",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-11-28T19:45:15",
+        "arrestingAgency": "CCSO",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0409039",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
