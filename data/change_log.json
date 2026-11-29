@@ -312,9 +312,9 @@
         "bondAmount": 500
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T01:15:21",
-    "releasedAt": null,
+    "releasedAt": "2026-11-29T13:15:20",
     "baseline": false
   },
   {
@@ -348,7 +348,7 @@
     "inmateNumber": "213153",
     "name": "STILTNER, CHRISTOPHER LOREN",
     "bookedAt": "2026-11-28T19:41:33",
-    "location": "A14",
+    "location": "A16",
     "arrestingAgency": "CCSO",
     "bondTotal": 1750,
     "charges": [
