@@ -1,5 +1,31 @@
 [
   {
+    "id": "1038-20261129002719",
+    "inmateNumber": "1038",
+    "name": "PECKHAM, DAVID ANDREW",
+    "bookedAt": "2026-11-29T00:27:19",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-11-29T00:29:45",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438760",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T01:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "41613-20261128203659",
     "inmateNumber": "41613",
     "name": "CODY, JASON DANIEL",

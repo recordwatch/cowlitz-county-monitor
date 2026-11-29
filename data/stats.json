@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T00:55:18",
+  "generatedAt": "2026-11-29T01:15:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 835,
-    "bookingsObserved": 669,
+    "bookingsTracked": 836,
+    "bookingsObserved": 670,
     "releasesObserved": 653,
-    "inCustody": 182,
-    "uniquePeople": 750
+    "inCustody": 183,
+    "uniquePeople": 751
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -198,8 +198,8 @@
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 50,
-      "pct": 2.6
+      "count": 51,
+      "pct": 2.7
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 319,
-      "pct": 38.4,
+      "pct": 38.3,
       "label": "Longview Police"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 119,
-      "pct": 14.3,
+      "count": 120,
+      "pct": 14.4,
       "label": "Kelso Police"
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 238,
-      "pct": 12.6
+      "count": 239,
+      "pct": 12.7
     },
     {
       "name": "DOC COURT",
@@ -469,14 +469,14 @@
       }
     ],
     "currentMedianDaysHeld": 16.2,
-    "currentLongestDaysHeld": 535.3
+    "currentLongestDaysHeld": 535.4
   },
   "bond": {
-    "withBond": 123,
+    "withBond": 124,
     "noBond": 59,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 3979950
+    "totalBond": 3980950
   },
   "chargesPerBooking": 2.3
 }
