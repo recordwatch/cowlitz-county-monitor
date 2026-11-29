@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:55:18",
+  "generatedAt": "2026-11-29T05:15:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 841,
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 570,
-      "pct": 30
+      "pct": 29.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 242,
-      "pct": 12.7
+      "count": 243,
+      "pct": 12.8
     },
     {
       "name": "DOC COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 535.5
   },
   "bond": {
-    "withBond": 128,
-    "noBond": 60,
-    "medianBond": 3250,
+    "withBond": 129,
+    "noBond": 59,
+    "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 3991950
+    "totalBond": 3993450
   },
   "chargesPerBooking": 2.3
 }

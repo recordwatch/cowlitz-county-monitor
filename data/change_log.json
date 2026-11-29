@@ -6,7 +6,7 @@
     "bookedAt": "2026-11-29T04:05:57",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WSP",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DUI",
@@ -16,8 +16,8 @@
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -787,8 +787,19 @@
     "bookedAt": "2026-11-28T03:25:02",
     "location": "C10",
     "arrestingAgency": "KEPD",
-    "bondTotal": 1000,
+    "bondTotal": 1500,
     "charges": [
+      {
+        "description": "DISORDERLY CONDUCT (KELSO)",
+        "offenseDate": "2026-11-29T04:24:17",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0114944",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
       {
         "description": "DUI",
         "offenseDate": "2026-11-28T03:26:48",
