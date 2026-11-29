@@ -91,7 +91,7 @@
         "offenseDate": "2026-11-29T03:04:13",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0413322",
+        "warrantNumber": "6A0431322",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
@@ -350,7 +350,7 @@
     "bookedAt": "2026-11-28T19:41:33",
     "location": "A14",
     "arrestingAgency": "CCSO",
-    "bondTotal": 2250,
+    "bondTotal": 1750,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -372,7 +372,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 500
       },
       {
         "description": "DWLS 3RD",
