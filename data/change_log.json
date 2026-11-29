@@ -4,10 +4,21 @@
     "inmateNumber": "339375",
     "name": "NICKS, NICHOLAS LEE",
     "bookedAt": "2026-11-29T01:52:49",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
-    "bondTotal": 3000,
+    "bondTotal": 3500,
     "charges": [
+      {
+        "description": "FLD TO OBEY POLICE OFFICER",
+        "offenseDate": "2026-11-29T02:05:18",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0401913",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
       {
         "description": "RECKLESS DRIVING",
         "offenseDate": "2026-11-29T02:02:45",
