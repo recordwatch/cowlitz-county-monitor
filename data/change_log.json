@@ -4,7 +4,7 @@
     "inmateNumber": "362207",
     "name": "NGABONZIZA, JEAN DE DIEU",
     "bookedAt": "2026-11-29T04:05:57",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H2",
     "arrestingAgency": "WSP",
     "bondTotal": 1000,
     "charges": [
@@ -13,7 +13,7 @@
         "offenseDate": "2026-11-29T04:24:39",
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": null,
+        "warrantNumber": "T01004555",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -2070,9 +2070,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-24T11:55:17",
-    "releasedAt": null,
+    "releasedAt": "2026-11-29T05:35:21",
     "baseline": false
   },
   {
@@ -3421,9 +3421,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-21T10:55:16",
-    "releasedAt": null,
+    "releasedAt": "2026-11-29T05:35:21",
     "baseline": false
   },
   {
