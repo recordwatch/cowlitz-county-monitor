@@ -204,7 +204,7 @@
     "inmateNumber": "339375",
     "name": "NICKS, NICHOLAS LEE",
     "bookedAt": "2026-11-29T01:52:49",
-    "location": "INTAKE H3",
+    "location": "A13",
     "arrestingAgency": "LVPD",
     "bondTotal": 3500,
     "charges": [
@@ -712,9 +712,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T11:35:16",
-    "releasedAt": null,
+    "releasedAt": "2026-11-29T09:55:17",
     "baseline": false
   },
   {
@@ -3802,7 +3802,7 @@
     "inmateNumber": "356590",
     "name": "YANEZ, DAVID FRANCISCO",
     "bookedAt": "2026-11-20T18:55:08",
-    "location": "B12",
+    "location": "B11",
     "arrestingAgency": "LVPD",
     "bondTotal": 7500,
     "charges": [
