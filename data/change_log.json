@@ -4,10 +4,32 @@
     "inmateNumber": "1038",
     "name": "PECKHAM, DAVID ANDREW",
     "bookedAt": "2026-11-29T00:27:19",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H2",
     "arrestingAgency": "KEPD",
-    "bondTotal": 1000,
+    "bondTotal": 3000,
     "charges": [
+      {
+        "description": "CARRY CONCEALED PISTOL W/OUT PERMIT",
+        "offenseDate": "2026-11-29T00:49:52",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438760",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "MAKE FALSE STATEMENT",
+        "offenseDate": "2026-11-29T00:52:04",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438760",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-11-29T00:29:45",
@@ -20,28 +42,6 @@
         "bondAmount": 1000
       },
       {
-        "description": "CARRY CONCEALED PISTOL W/OUT PERMIT",
-        "offenseDate": "2026-11-29T00:49:52",
-        "arrestingAgency": "KEPD",
-        "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "6A0438760",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "MAKE FALSE STATEMENT",
-        "offenseDate": "2026-11-29T00:52:04",
-        "arrestingAgency": "KEPD",
-        "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "6A0438760",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
         "description": "POSS FIREARM W/ALTERED SER NUM",
         "offenseDate": "2026-11-29T00:49:19",
         "arrestingAgency": "KEPD",
@@ -49,8 +49,8 @@
         "warrantNumber": "6A0438760",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
