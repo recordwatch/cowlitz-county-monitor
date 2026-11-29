@@ -20,6 +20,17 @@
         "bondAmount": null
       },
       {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-11-28T17:45:43",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-11-28T17:43:35",
         "arrestingAgency": "CCSO",

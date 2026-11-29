@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:15:23",
+  "generatedAt": "2026-11-28T18:35:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 832,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 162,
-      "pct": 8.6
+      "count": 163,
+      "pct": 8.7
     },
     {
       "name": "DOC HOLD",
@@ -328,12 +328,12 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 561,
-      "pct": 29.9
+      "pct": 29.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 555,
-      "pct": 29.5
+      "count": 556,
+      "pct": 29.6
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -468,7 +468,7 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 16,
+    "currentMedianDaysHeld": 16.1,
     "currentLongestDaysHeld": 535.1
   },
   "bond": {
