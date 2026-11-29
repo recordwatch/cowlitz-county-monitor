@@ -4590,13 +4590,13 @@
     "name": "MINOR, ALICIA LEANNE",
     "bookedAt": "2026-11-19T23:49:02",
     "location": "INTAKE H7",
-    "arrestingAgency": "LVPD",
+    "arrestingAgency": "CCSO",
     "bondTotal": 1500,
     "charges": [
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-11-19T23:57:03",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0422597",
         "disposition": null,
@@ -4607,7 +4607,7 @@
       {
         "description": "RESISTING ARREST",
         "offenseDate": "2026-11-19T23:58:46",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0422597",
         "disposition": null,

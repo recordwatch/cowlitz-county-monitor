@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:15:20",
+  "generatedAt": "2026-11-29T14:35:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 844,
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 322,
-      "pct": 38.3,
+      "count": 321,
+      "pct": 38.2,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 157,
-      "pct": 18.7,
+      "count": 158,
+      "pct": 18.8,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
