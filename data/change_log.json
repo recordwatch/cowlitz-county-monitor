@@ -1,5 +1,42 @@
 [
   {
+    "id": "189394-20261128173856",
+    "inmateNumber": "189394",
+    "name": "PASEN, NONENY SUSAUO",
+    "bookedAt": "2026-11-28T17:38:56",
+    "location": "INTAKE H6",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "offenseDate": "2026-11-28T17:42:32",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-11-28T17:43:35",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T18:15:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "7955-20261128142446",
     "inmateNumber": "7955",
     "name": "ROULETTE, RICHARD STEVEN",

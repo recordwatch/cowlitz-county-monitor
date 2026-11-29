@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T17:55:16",
+  "generatedAt": "2026-11-28T18:15:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 831,
-    "bookingsObserved": 665,
+    "bookingsTracked": 832,
+    "bookingsObserved": 666,
     "releasesObserved": 652,
-    "inCustody": 179,
-    "uniquePeople": 746
+    "inCustody": 180,
+    "uniquePeople": 747
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 13,
+      "booked": 14,
       "released": 4
     }
   ],
@@ -179,7 +179,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 123,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "DUI",
@@ -198,8 +198,8 @@
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 49,
-      "pct": 2.6
+      "count": 50,
+      "pct": 2.7
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
@@ -266,13 +266,13 @@
     {
       "name": "LVPD",
       "count": 318,
-      "pct": 38.5,
+      "pct": 38.4,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 152,
-      "pct": 18.4,
+      "count": 153,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 553,
+      "count": 555,
       "pct": 29.5
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 36,
-      "pct": 20.1
+      "pct": 20
     },
     {
       "name": "B",
       "count": 31,
-      "pct": 17.3
+      "pct": 17.2
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "D",
@@ -410,17 +410,17 @@
     {
       "name": "E",
       "count": 27,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "F",
       "count": 6,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "G",
       "count": 27,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.7
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 16.1,
-    "currentLongestDaysHeld": 535
+    "currentMedianDaysHeld": 16,
+    "currentLongestDaysHeld": 535.1
   },
   "bond": {
     "withBond": 122,
-    "noBond": 57,
+    "noBond": 58,
     "medianBond": 3750,
     "maxBond": 500000,
     "totalBond": 3977700
