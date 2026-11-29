@@ -1,5 +1,31 @@
 [
   {
+    "id": "41613-20261128203659",
+    "inmateNumber": "41613",
+    "name": "CODY, JASON DANIEL",
+    "bookedAt": "2026-11-28T20:36:59",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "offenseDate": "2026-11-28T20:41:33",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T21:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "213153-20261128194133",
     "inmateNumber": "213153",
     "name": "STILTNER, CHRISTOPHER LOREN",
@@ -258,7 +284,7 @@
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0384481",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
