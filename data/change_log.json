@@ -1,5 +1,42 @@
 [
   {
+    "id": "213153-20261128194133",
+    "inmateNumber": "213153",
+    "name": "STILTNER, CHRISTOPHER LOREN",
+    "bookedAt": "2026-11-28T19:41:33",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 1250,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-11-28T19:42:18",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-11-28T19:43:53",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0083276",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 250
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T20:15:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "87179-20261128180645",
     "inmateNumber": "87179",
     "name": "GROCHOW, NATHEN DEAN",
