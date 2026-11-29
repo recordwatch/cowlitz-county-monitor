@@ -46,19 +46,19 @@
     "bondTotal": 2500,
     "charges": [
       {
-        "description": "OBSTRUCTING PUBLIC SERVANT",
-        "offenseDate": "2026-11-29T03:43:22",
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-29T02:53:46",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": null,
+        "warrantNumber": "6A0339281",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
       },
       {
-        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
-        "offenseDate": "2026-11-29T02:53:46",
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-11-29T03:43:22",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339281",
@@ -185,7 +185,7 @@
     "inmateNumber": "1038",
     "name": "PECKHAM, DAVID ANDREW",
     "bookedAt": "2026-11-29T00:27:19",
-    "location": "INTAKE H2",
+    "location": "B25",
     "arrestingAgency": "KEPD",
     "bondTotal": 3000,
     "charges": [
