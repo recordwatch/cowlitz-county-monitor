@@ -1,5 +1,31 @@
 [
   {
+    "id": "190364-20261129064754",
+    "inmateNumber": "190364",
+    "name": "LEE, LAWRENCE JONATHAN",
+    "bookedAt": "2026-11-29T06:47:54",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ANTIHARASSMENT PROTECTION ORDER VIO",
+        "offenseDate": "2026-11-29T06:51:27",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0017830",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T07:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362207-20261129040557",
     "inmateNumber": "362207",
     "name": "NGABONZIZA, JEAN DE DIEU",
