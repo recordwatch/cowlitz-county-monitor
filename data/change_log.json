@@ -1,5 +1,93 @@
 [
   {
+    "id": "318984-20261129025657",
+    "inmateNumber": "318984",
+    "name": "SVIR, JACOB ALLEN",
+    "bookedAt": "2026-11-29T02:56:57",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-11-29T03:05:05",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-29T03:04:13",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0413322",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Appeal Bond",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T03:28:49",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "136020-20261129024717",
+    "inmateNumber": "136020",
+    "name": "DIXON, SHILO MARIE RACHEL",
+    "bookedAt": "2026-11-29T02:47:17",
+    "location": "INTAKE H6",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-29T02:53:46",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339281",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-11-29T02:53:46",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339281",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T03:28:49",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "28015-20261129024442",
+    "inmateNumber": "28015",
+    "name": "ABBOTT, DOUGLAS JAY",
+    "bookedAt": "2026-11-29T02:44:42",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T03:28:49",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "339375-20261129015249",
     "inmateNumber": "339375",
     "name": "NICKS, NICHOLAS LEE",

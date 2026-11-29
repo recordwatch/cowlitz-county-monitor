@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T03:15:20",
+  "generatedAt": "2026-11-29T03:28:49",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 837,
-    "bookingsObserved": 671,
+    "bookingsTracked": 840,
+    "bookingsObserved": 674,
     "releasesObserved": 653,
-    "inCustody": 184,
-    "uniquePeople": 752
+    "inCustody": 187,
+    "uniquePeople": 755
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 2,
+      "booked": 5,
       "released": 0
     }
   ],
@@ -164,12 +164,12 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 257,
-      "pct": 13.6
+      "pct": 13.5
     },
     {
       "name": "DWLS 3RD",
       "count": 166,
-      "pct": 8.8
+      "pct": 8.7
     },
     {
       "name": "DOC HOLD",
@@ -183,8 +183,8 @@
     },
     {
       "name": "DUI",
-      "count": 118,
-      "pct": 6.2
+      "count": 119,
+      "pct": 6.3
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -194,16 +194,16 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 56,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 52,
-      "pct": 2.7
+      "count": 53,
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 43,
+      "count": 44,
       "pct": 2.3
     },
     {
@@ -217,12 +217,12 @@
       "pct": 2
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 34,
+      "name": "RESISTING ARREST",
+      "count": 35,
       "pct": 1.8
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "CRIM TRESPASS 2ND",
       "count": 34,
       "pct": 1.8
     },
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 320,
+      "count": 321,
       "pct": 38.4,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 154,
-      "pct": 18.5,
+      "count": 156,
+      "pct": 18.7,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "CCCD",
       "count": 93,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Cowlitz County Corrections"
     },
     {
       "name": "DOC",
       "count": 48,
-      "pct": 5.8,
+      "pct": 5.7,
       "label": "Dept. of Corrections"
     },
     {
@@ -327,23 +327,23 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 568,
+      "count": 570,
       "pct": 30
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 557,
-      "pct": 29.4
+      "pct": 29.3
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 248,
-      "pct": 13.1
+      "count": 250,
+      "pct": 13.2
     },
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 242,
-      "pct": 12.8
+      "pct": 12.7
     },
     {
       "name": "DOC COURT",
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 38,
-      "pct": 20.7
+      "pct": 20.5
     },
     {
       "name": "B",
       "count": 32,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "C",
@@ -405,22 +405,22 @@
     {
       "name": "D",
       "count": 11,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "E",
       "count": 28,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "F",
       "count": 6,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "G",
       "count": 27,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.7
+      "count": 6,
+      "pct": 3.2
     },
     {
       "name": "WSH",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 16,
+    "currentMedianDaysHeld": 15.5,
     "currentLongestDaysHeld": 535.4
   },
   "bond": {
-    "withBond": 125,
-    "noBond": 59,
+    "withBond": 127,
+    "noBond": 60,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 3986450
+    "totalBond": 3988950
   },
   "chargesPerBooking": 2.3
 }
