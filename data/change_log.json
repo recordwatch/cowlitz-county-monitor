@@ -4,7 +4,7 @@
     "inmateNumber": "41613",
     "name": "CODY, JASON DANIEL",
     "bookedAt": "2026-11-28T20:36:59",
-    "location": "INTAKE H2",
+    "location": "C13",
     "arrestingAgency": "WSP",
     "bondTotal": null,
     "charges": [
@@ -310,7 +310,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "5A0009267",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -1892,7 +1892,7 @@
     "inmateNumber": "316417",
     "name": "BLAKE, BRETT RYAN",
     "bookedAt": "2026-11-23T16:29:19",
-    "location": "C11",
+    "location": "A16",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
@@ -2206,7 +2206,7 @@
     "inmateNumber": "362085",
     "name": "JOHNSON, JESSE SHAWN",
     "bookedAt": "2026-11-23T09:28:36",
-    "location": "C13",
+    "location": "B11",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
