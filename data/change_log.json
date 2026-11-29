@@ -1,5 +1,31 @@
 [
   {
+    "id": "362212-20261129080110",
+    "inmateNumber": "362212",
+    "name": "COOPER, SAMUEL DAMIEN",
+    "bookedAt": "2026-11-29T08:01:10",
+    "location": "INTAKE H3",
+    "arrestingAgency": "WSP",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-29T08:02:20",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01045057",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T08:35:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "190364-20261129064754",
     "inmateNumber": "190364",
     "name": "LEE, LAWRENCE JONATHAN",

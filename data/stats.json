@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T08:15:21",
+  "generatedAt": "2026-11-29T08:35:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 842,
-    "bookingsObserved": 676,
+    "bookingsTracked": 843,
+    "bookingsObserved": 677,
     "releasesObserved": 655,
-    "inCustody": 187,
-    "uniquePeople": 757
+    "inCustody": 188,
+    "uniquePeople": 758
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 7,
+      "booked": 8,
       "released": 2
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "DUI",
-      "count": 120,
+      "count": 121,
       "pct": 6.3
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 42,
-      "pct": 5,
+      "count": 43,
+      "pct": 5.1,
       "label": "Washington State Patrol"
     },
     {
@@ -337,13 +337,13 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 255,
+      "count": 256,
       "pct": 13.4
     },
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 243,
-      "pct": 12.8
+      "pct": 12.7
     },
     {
       "name": "DOC COURT",
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 38,
-      "pct": 20.4
+      "pct": 20.3
     },
     {
       "name": "B",
       "count": 32,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "C",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 27,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "F",
@@ -420,17 +420,17 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "INTAKE",
-      "count": 8,
-      "pct": 4.3
+      "count": 9,
+      "pct": 4.8
     },
     {
       "name": "WSH",
@@ -469,14 +469,14 @@
       }
     ],
     "currentMedianDaysHeld": 15.7,
-    "currentLongestDaysHeld": 535.6
+    "currentLongestDaysHeld": 535.7
   },
   "bond": {
-    "withBond": 129,
+    "withBond": 130,
     "noBond": 58,
     "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 3993450
+    "totalBond": 3994450
   },
   "chargesPerBooking": 2.3
 }
