@@ -4,7 +4,7 @@
     "inmateNumber": "88902",
     "name": "SHILL, SHAUNTELL REA",
     "bookedAt": "2026-11-29T13:20:43",
-    "location": "1-PENDING BOOKING",
+    "location": "E11",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -56,7 +56,7 @@
     "inmateNumber": "190364",
     "name": "LEE, LAWRENCE JONATHAN",
     "bookedAt": "2026-11-29T06:47:54",
-    "location": "INTAKE H2",
+    "location": "B25",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -4593,6 +4593,17 @@
     "arrestingAgency": "CCSO",
     "bondTotal": 1500,
     "charges": [
+      {
+        "description": "ASSAULT CUSTODIAL",
+        "offenseDate": "2026-11-29T14:04:33",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-11-19T23:57:03",
