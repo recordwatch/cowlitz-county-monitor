@@ -43,8 +43,19 @@
     "bookedAt": "2026-11-29T02:47:17",
     "location": "INTAKE H6",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1500,
+    "bondTotal": 2500,
     "charges": [
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-11-29T03:43:22",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-11-29T02:53:46",
