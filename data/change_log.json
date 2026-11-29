@@ -4,21 +4,10 @@
     "inmateNumber": "318984",
     "name": "SVIR, JACOB ALLEN",
     "bookedAt": "2026-11-29T02:56:57",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
-      {
-        "description": "OBSTRUCTING PUBLIC SERVANT",
-        "offenseDate": "2026-11-29T03:05:05",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
       {
         "description": "DUI",
         "offenseDate": "2026-11-29T03:04:13",
@@ -27,7 +16,18 @@
         "warrantNumber": "6A0413322",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Appeal Bond",
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-11-29T03:05:05",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0431323",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
         "bondAmount": 1000
       }
     ],
@@ -78,10 +78,33 @@
     "inmateNumber": "28015",
     "name": "ABBOTT, DOUGLAS JAY",
     "bookedAt": "2026-11-29T02:44:42",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H7",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-29T03:16:19",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0338234",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-29T03:16:19",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0338234",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-29T03:28:49",
     "releasedAt": null,
