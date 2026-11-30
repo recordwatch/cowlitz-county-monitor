@@ -1,5 +1,31 @@
 [
   {
+    "id": "362217-20261129210323",
+    "inmateNumber": "362217",
+    "name": "MORTINSON, JO",
+    "bookedAt": "2026-11-29T21:03:23",
+    "location": "INTAKE H1",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "VEHICLE PROWLING 2ND DEG ATTEMPT",
+        "offenseDate": "2026-11-29T21:04:47",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0278202",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T21:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "297836-20261129195508",
     "inmateNumber": "297836",
     "name": "PHELPS, ALEXANDER DWANE DOUGLAS",

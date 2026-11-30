@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T21:35:18",
+  "generatedAt": "2026-11-29T21:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 847,
-    "bookingsObserved": 681,
+    "bookingsTracked": 848,
+    "bookingsObserved": 682,
     "releasesObserved": 663,
-    "inCustody": 184,
-    "uniquePeople": 762
+    "inCustody": 185,
+    "uniquePeople": 763
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 12,
+      "booked": 13,
       "released": 10
     }
   ],
@@ -174,7 +174,7 @@
     {
       "name": "DOC HOLD",
       "count": 129,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 121,
-      "pct": 14.4,
+      "count": 122,
+      "pct": 14.5,
       "label": "Kelso Police"
     },
     {
@@ -342,7 +342,7 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 244,
+      "count": 245,
       "pct": 12.8
     },
     {
@@ -390,37 +390,37 @@
     {
       "name": "A",
       "count": 37,
-      "pct": 20.1
+      "pct": 20
     },
     {
       "name": "B",
       "count": 34,
-      "pct": 18.5
+      "pct": 18.4
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 10.9
+      "pct": 10.8
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "E",
       "count": 28,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "F",
       "count": 6,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "name": "G",
       "count": 27,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.6
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 16.8,
+    "currentMedianDaysHeld": 16.5,
     "currentLongestDaysHeld": 536.2
   },
   "bond": {
-    "withBond": 127,
+    "withBond": 128,
     "noBond": 57,
     "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 3983950
+    "totalBond": 3984450
   },
   "chargesPerBooking": 2.3
 }
