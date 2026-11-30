@@ -724,7 +724,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -1590,9 +1590,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-26T19:15:20",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T14:55:17",
     "baseline": false
   },
   {
