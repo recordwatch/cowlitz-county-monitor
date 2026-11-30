@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T16:55:18",
+  "generatedAt": "2026-11-29T17:15:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 844,
-    "bookingsObserved": 678,
+    "bookingsTracked": 845,
+    "bookingsObserved": 679,
     "releasesObserved": 661,
-    "inCustody": 183,
-    "uniquePeople": 759
+    "inCustody": 184,
+    "uniquePeople": 760
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 9,
+      "booked": 10,
       "released": 8
     }
   ],
@@ -208,7 +208,7 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 43,
+      "count": 44,
       "pct": 2.3
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 321,
-      "pct": 38.2,
+      "count": 322,
+      "pct": 38.3,
       "label": "Longview Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 571,
-      "pct": 29.9
+      "count": 572,
+      "pct": 30
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 16.8,
+    "currentMedianDaysHeld": 16.6,
     "currentLongestDaysHeld": 536
   },
   "bond": {
-    "withBond": 126,
+    "withBond": 127,
     "noBond": 57,
-    "medianBond": 3250,
+    "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 3984450
+    "totalBond": 3985450
   },
   "chargesPerBooking": 2.3
 }
