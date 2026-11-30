@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T20:35:18",
+  "generatedAt": "2026-11-29T20:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 846,
-    "bookingsObserved": 680,
+    "bookingsTracked": 847,
+    "bookingsObserved": 681,
     "releasesObserved": 663,
-    "inCustody": 183,
-    "uniquePeople": 761
+    "inCustody": 184,
+    "uniquePeople": 762
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 11,
+      "booked": 12,
       "released": 10
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 257,
-      "pct": 13.5
+      "pct": 13.4
     },
     {
       "name": "DWLS 3RD",
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 47,
+      "count": 48,
       "pct": 2.5
     },
     {
@@ -266,19 +266,19 @@
     {
       "name": "LVPD",
       "count": 323,
-      "pct": 38.4,
+      "pct": 38.3,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 158,
-      "pct": 18.8,
+      "pct": 18.7,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 120,
-      "pct": 14.3,
+      "count": 121,
+      "pct": 14.4,
       "label": "Kelso Police"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "WDPD",
       "count": 24,
-      "pct": 2.9,
+      "pct": 2.8,
       "label": "Woodland Police"
     },
     {
@@ -314,7 +314,7 @@
     {
       "name": "KAPD",
       "count": 8,
-      "pct": 1,
+      "pct": 0.9,
       "label": "KAPD"
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 243,
-      "pct": 12.7
+      "count": 244,
+      "pct": 12.8
     },
     {
       "name": "DOC COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 37,
-      "pct": 20.3
+      "pct": 20.1
     },
     {
       "name": "B",
-      "count": 33,
-      "pct": 18.1
+      "count": 34,
+      "pct": 18.5
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 28,
-      "pct": 15.4
+      "pct": 15.2
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 14.8
+      "pct": 14.7
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.1
+      "count": 3,
+      "pct": 1.6
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.7
+      "pct": 7.6
     }
   ],
   "stay": {
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 17,
+    "currentMedianDaysHeld": 16.8,
     "currentLongestDaysHeld": 536.2
   },
   "bond": {
-    "withBond": 126,
+    "withBond": 127,
     "noBond": 57,
-    "medianBond": 3250,
+    "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 3982950
+    "totalBond": 3983950
   },
   "chargesPerBooking": 2.3
 }

@@ -4,7 +4,7 @@
     "inmateNumber": "297836",
     "name": "PHELPS, ALEXANDER DWANE DOUGLAS",
     "bookedAt": "2026-11-29T19:55:08",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -22,6 +22,32 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-11-29T20:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "135162-20261129195130",
+    "inmateNumber": "135162",
+    "name": "MARTIN FORNEY, TEYLOR LEE",
+    "bookedAt": "2026-11-29T19:51:30",
+    "location": "B12",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-29T19:53:58",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0393626",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T20:55:18",
     "releasedAt": null,
     "baseline": false
   },
