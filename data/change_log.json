@@ -104,7 +104,7 @@
     "inmateNumber": "297836",
     "name": "PHELPS, ALEXANDER DWANE DOUGLAS",
     "bookedAt": "2026-11-29T19:55:08",
-    "location": "INTAKE H3",
+    "location": "A14",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -858,7 +858,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339572",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -884,7 +884,7 @@
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6a0078358",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
