@@ -721,7 +721,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0464031",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -732,7 +732,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0845244",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -743,7 +743,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0329149",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -821,7 +821,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0384481",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -899,7 +899,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6a0078358",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -1066,7 +1066,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0114944",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -1077,7 +1077,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0261654",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -1088,7 +1088,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0261655",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -1114,7 +1114,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0439151",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -1125,7 +1125,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0439151",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
