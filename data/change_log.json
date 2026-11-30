@@ -72,9 +72,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T00:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T15:15:22",
     "baseline": false
   },
   {
@@ -172,9 +172,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T20:35:18",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T15:15:22",
     "baseline": false
   },
   {
@@ -250,9 +250,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T13:55:17",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T15:15:22",
     "baseline": false
   },
   {
@@ -365,9 +365,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T03:28:49",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T15:15:22",
     "baseline": false
   },
   {
@@ -749,9 +749,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T18:15:23",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T15:15:22",
     "baseline": false
   },
   {
@@ -1327,9 +1327,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-27T14:35:15",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T15:15:22",
     "baseline": false
   },
   {
@@ -1834,9 +1834,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-25T22:15:21",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T15:15:22",
     "baseline": false
   },
   {
@@ -4209,7 +4209,7 @@
     "inmateNumber": "146301",
     "name": "MCGEE, JOSEPH RONALD",
     "bookedAt": "2026-11-20T17:01:22",
-    "location": "C10",
+    "location": "B25",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
