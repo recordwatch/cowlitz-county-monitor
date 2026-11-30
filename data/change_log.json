@@ -1,5 +1,19 @@
 [
   {
+    "id": "225747-20261130111331",
+    "inmateNumber": "225747",
+    "name": "SHAW, CHEYENNE LEIGH",
+    "bookedAt": "2026-11-30T11:13:31",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T11:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "114391-20261129234423",
     "inmateNumber": "114391",
     "name": "RONTTY, JACQUELINE RAE",
@@ -244,7 +258,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0017830",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -554,7 +568,7 @@
     "bookedAt": "2026-11-28T19:41:33",
     "location": "A16",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1750,
+    "bondTotal": 2250,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -576,7 +590,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": 1000
       },
       {
         "description": "DWLS 3RD",
@@ -754,7 +768,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "5A0176665",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -1025,10 +1039,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339280",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -1259,7 +1273,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0442543",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -1374,7 +1388,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0378882",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -1400,7 +1414,7 @@
         "court": "DOC CONTRACT COURT",
         "warrantNumber": "2110121408",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -1574,7 +1588,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2610059508",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -1585,7 +1599,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0442542",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -1628,7 +1642,7 @@
     "bookedAt": "2026-11-26T02:39:41",
     "location": "A15",
     "arrestingAgency": "WSP",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI",
@@ -1638,8 +1652,8 @@
         "warrantNumber": "T00876955",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 5000
       }
     ],
     "status": "in_custody",
@@ -1654,7 +1668,7 @@
     "bookedAt": "2026-11-26T01:32:48",
     "location": "E20",
     "arrestingAgency": "WSP",
-    "bondTotal": 1500,
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -1676,7 +1690,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": 5000
       },
       {
         "description": "DUI",
@@ -1686,7 +1700,7 @@
         "warrantNumber": "T00995427",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -1711,7 +1725,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0438956",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -1722,7 +1736,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0438956",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -1733,7 +1747,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0438956",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -1744,7 +1758,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0438956",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
