@@ -1869,7 +1869,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2410044208",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
