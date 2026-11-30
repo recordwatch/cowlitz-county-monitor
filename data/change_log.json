@@ -1,5 +1,31 @@
 [
   {
+    "id": "114391-20261129234423",
+    "inmateNumber": "114391",
+    "name": "RONTTY, JACQUELINE RAE",
+    "bookedAt": "2026-11-29T23:44:23",
+    "location": "INTAKE H6",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-29T23:45:06",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447560",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T00:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "42968-20261129231111",
     "inmateNumber": "42968",
     "name": "ROBISON, SETH KERR",
