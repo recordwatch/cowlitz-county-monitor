@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T12:55:17",
+  "generatedAt": "2026-11-30T13:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 851,
     "bookingsObserved": 685,
-    "releasesObserved": 670,
-    "inCustody": 181,
+    "releasesObserved": 673,
+    "inCustody": 178,
     "uniquePeople": 766
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-11-30",
       "booked": 1,
-      "released": 6
+      "released": 9
     }
   ],
   "topCharges": [
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 159,
-      "pct": 18.8,
+      "count": 160,
+      "pct": 18.9,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 94,
-      "pct": 11.1,
+      "count": 93,
+      "pct": 11,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -389,28 +389,28 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 37,
-      "pct": 20.4
+      "count": 35,
+      "pct": 19.7
     },
     {
       "name": "B",
       "count": 33,
-      "pct": 18.2
+      "pct": 18.5
     },
     {
       "name": "C",
-      "count": 19,
-      "pct": 10.5
+      "count": 18,
+      "pct": 10.1
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.1
+      "pct": 6.2
     },
     {
       "name": "E",
       "count": 28,
-      "pct": 15.5
+      "pct": 15.7
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 14.4
+      "pct": 14.6
     },
     {
       "name": "H",
@@ -435,11 +435,11 @@
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.7
+      "pct": 7.9
     }
   ],
   "stay": {
-    "releasedCount": 670,
+    "releasedCount": 673,
     "medianDays": 2,
     "meanDays": 13.3,
     "buckets": [
@@ -449,11 +449,11 @@
       },
       {
         "label": "1–3 days",
-        "count": 161
+        "count": 163
       },
       {
         "label": "3–7 days",
-        "count": 57
+        "count": 58
       },
       {
         "label": "1–4 weeks",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 17.2,
-    "currentLongestDaysHeld": 536.8
+    "currentMedianDaysHeld": 17.7,
+    "currentLongestDaysHeld": 536.9
   },
   "bond": {
-    "withBond": 125,
+    "withBond": 122,
     "noBond": 56,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 3961950
+    "totalBond": 3954450
   },
   "chargesPerBooking": 2.3
 }
