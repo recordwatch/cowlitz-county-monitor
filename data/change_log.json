@@ -88,10 +88,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0278202",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -942,9 +942,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T08:15:18",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T10:35:17",
     "baseline": false
   },
   {
@@ -2011,9 +2011,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-24T16:55:16",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T10:35:17",
     "baseline": false
   },
   {
@@ -3157,7 +3157,7 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0313683",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
