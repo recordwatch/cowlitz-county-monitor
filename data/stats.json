@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:55:18",
+  "generatedAt": "2026-11-29T16:15:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 844,
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 40,
-      "pct": 21.6
+      "count": 39,
+      "pct": 21.1
     },
     {
       "name": "B",
@@ -399,8 +399,8 @@
     },
     {
       "name": "C",
-      "count": 19,
-      "pct": 10.3
+      "count": 20,
+      "pct": 10.8
     },
     {
       "name": "D",
