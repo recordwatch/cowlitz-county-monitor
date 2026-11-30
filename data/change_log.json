@@ -4,7 +4,7 @@
     "inmateNumber": "225747",
     "name": "SHAW, CHEYENNE LEIGH",
     "bookedAt": "2026-11-30T11:13:31",
-    "location": "1-PENDING BOOKING",
+    "location": "E23",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -1120,17 +1120,6 @@
     "bondTotal": 2000,
     "charges": [
       {
-        "description": "CARRY CONCEAL WEAPON",
-        "offenseDate": "2026-11-27T22:42:24",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6a0439151",
-        "disposition": null,
-        "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
-      },
-      {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-11-27T20:24:40",
         "arrestingAgency": "LVPD",
@@ -1138,8 +1127,19 @@
         "warrantNumber": "6A0439151",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CARRY CONCEAL WEAPON",
+        "offenseDate": "2026-11-27T22:42:24",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0439151",
+        "disposition": null,
+        "billingAgency": "LVPD",
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -1665,7 +1665,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 5000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -6118,7 +6118,7 @@
     "inmateNumber": "11991",
     "name": "CLARK, JEREMY ALEN",
     "bookedAt": "2026-11-18T00:07:53",
-    "location": "G-G01",
+    "location": "G-G36",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
