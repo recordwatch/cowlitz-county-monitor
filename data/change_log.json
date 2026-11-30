@@ -1,5 +1,31 @@
 [
   {
+    "id": "297836-20261129195508",
+    "inmateNumber": "297836",
+    "name": "PHELPS, ALEXANDER DWANE DOUGLAS",
+    "bookedAt": "2026-11-29T19:55:08",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-11-29T19:57:08",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0444730",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T20:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "116396-20261129163054",
     "inmateNumber": "116396",
     "name": "RODRIGUEZ, CARLOS ARMONDO",

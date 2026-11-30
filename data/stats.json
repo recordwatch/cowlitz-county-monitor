@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T20:15:19",
+  "generatedAt": "2026-11-29T20:35:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 845,
-    "bookingsObserved": 679,
+    "bookingsTracked": 846,
+    "bookingsObserved": 680,
     "releasesObserved": 663,
-    "inCustody": 182,
-    "uniquePeople": 760
+    "inCustody": 183,
+    "uniquePeople": 761
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 10,
+      "booked": 11,
       "released": 10
     }
   ],
@@ -203,8 +203,8 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 46,
-      "pct": 2.4
+      "count": 47,
+      "pct": 2.5
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 322,
-      "pct": 38.3,
+      "count": 323,
+      "pct": 38.4,
       "label": "Longview Police"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "CCCD",
       "count": 93,
-      "pct": 11.1,
+      "pct": 11,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 572,
+      "count": 573,
       "pct": 30
     },
     {
@@ -469,14 +469,14 @@
       }
     ],
     "currentMedianDaysHeld": 17,
-    "currentLongestDaysHeld": 536.1
+    "currentLongestDaysHeld": 536.2
   },
   "bond": {
-    "withBond": 125,
+    "withBond": 126,
     "noBond": 57,
-    "medianBond": 3500,
+    "medianBond": 3250,
     "maxBond": 500000,
-    "totalBond": 3981950
+    "totalBond": 3982950
   },
   "chargesPerBooking": 2.3
 }
