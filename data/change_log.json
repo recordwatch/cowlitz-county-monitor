@@ -4795,7 +4795,7 @@
     "bookedAt": "2026-11-19T23:49:02",
     "location": "INTAKE H7",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "ASSAULT CUSTODIAL",
@@ -4805,8 +4805,8 @@
         "warrantNumber": "2610076808",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
