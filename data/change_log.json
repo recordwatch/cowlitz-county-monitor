@@ -1885,13 +1885,13 @@
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
     "location": "INTAKE H5",
-    "arrestingAgency": "KEPD",
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
       {
         "description": "FELONY HARASSMENT",
         "offenseDate": "2026-11-25T04:58:05",
-        "arrestingAgency": "KEPD",
+        "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
@@ -1902,7 +1902,7 @@
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-11-25T05:00:30",
-        "arrestingAgency": "KEPD",
+        "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
@@ -1913,7 +1913,7 @@
       {
         "description": "UNLAWFUL IMPRISONMMT",
         "offenseDate": "2026-11-25T04:59:48",
-        "arrestingAgency": "KEPD",
+        "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
@@ -4729,10 +4729,10 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610075108",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "POSS STL PROP 2/>250",
@@ -4740,9 +4740,9 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610075108",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       },
       {
@@ -4751,7 +4751,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610075108",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
