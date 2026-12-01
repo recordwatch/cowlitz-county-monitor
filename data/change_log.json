@@ -4,10 +4,22 @@
     "inmateNumber": "178512",
     "name": "HUTTON, SCOTT ALAN",
     "bookedAt": "2026-12-01T02:48:21",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H8",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-01T03:07:07",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A04441725",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-01T03:35:19",
     "releasedAt": null,
@@ -22,9 +34,9 @@
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T03:15:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T03:55:19",
     "baseline": false
   },
   {
@@ -36,9 +48,9 @@
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T03:15:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T03:55:19",
     "baseline": false
   },
   {
