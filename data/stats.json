@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:35:17",
+  "generatedAt": "2026-12-01T01:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 863,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 261,
+      "count": 262,
       "pct": 13.5
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 259,
+      "count": 260,
       "pct": 13.4
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 537.4
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 59,
-    "medianBond": 3750,
+    "withBond": 119,
+    "noBond": 58,
+    "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 3954450
+    "totalBond": 3955450
   },
   "chargesPerBooking": 2.2
 }
