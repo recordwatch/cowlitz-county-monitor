@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T13:35:18",
+  "generatedAt": "2026-12-01T13:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 870,
-    "bookingsObserved": 704,
+    "bookingsTracked": 871,
+    "bookingsObserved": 705,
     "releasesObserved": 692,
-    "inCustody": 178,
+    "inCustody": 179,
     "uniquePeople": 782
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 6,
+      "booked": 7,
       "released": 7
     }
   ],
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 123,
-      "pct": 14.2,
+      "count": 124,
+      "pct": 14.3,
       "label": "Kelso Police"
     },
     {
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 37,
-      "pct": 20.9
+      "count": 38,
+      "pct": 21.5
     },
     {
       "name": "B",
@@ -404,8 +404,8 @@
     },
     {
       "name": "D",
-      "count": 11,
-      "pct": 6.2
+      "count": 10,
+      "pct": 5.6
     },
     {
       "name": "E",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 18.4,
+    "currentMedianDaysHeld": 18.2,
     "currentLongestDaysHeld": 537.9
   },
   "bond": {
-    "withBond": 121,
+    "withBond": 122,
     "noBond": 57,
-    "medianBond": 3500,
+    "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3906450
+    "totalBond": 3940450
   },
   "chargesPerBooking": 2.2
 }

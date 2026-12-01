@@ -1,5 +1,19 @@
 [
   {
+    "id": "293948-20261201131718",
+    "inmateNumber": "293948",
+    "name": "MATTSON, TAMMY LEE",
+    "bookedAt": "2026-12-01T13:17:18",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T13:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "34541-20261201120351",
     "inmateNumber": "34541",
     "name": "WHEELER, PAUL EUGENE",
@@ -130,7 +144,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0338182",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": 2000
       },
@@ -141,7 +155,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0441845",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -232,7 +246,7 @@
     "bookedAt": "2026-11-30T23:20:42",
     "location": "E20",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1000,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -242,8 +256,8 @@
         "warrantNumber": "2610040908",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 25000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -358,7 +372,7 @@
     "bookedAt": "2026-11-30T20:42:16",
     "location": "INTAKE H6",
     "arrestingAgency": "WDPD",
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "BURGLARY 2ND",
@@ -368,8 +382,8 @@
         "warrantNumber": "2610076908",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 10000
       }
     ],
     "status": "in_custody",
@@ -3129,7 +3143,7 @@
     "inmateNumber": "312532",
     "name": "PORTER, KENTON DAVID",
     "bookedAt": "2026-11-23T12:50:28",
-    "location": "D12",
+    "location": "A14",
     "arrestingAgency": "WDPD",
     "bondTotal": 8500,
     "charges": [
@@ -9737,7 +9751,7 @@
     "inmateNumber": "205300",
     "name": "TOMASELLI, JOSEPH BRAYDEN",
     "bookedAt": "2026-11-11T15:15:16",
-    "location": "G-G47",
+    "location": "G-G22",
     "arrestingAgency": "LVPD",
     "bondTotal": 16000,
     "charges": [
