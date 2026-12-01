@@ -1,5 +1,31 @@
 [
   {
+    "id": "15245-20261201092924",
+    "inmateNumber": "15245",
+    "name": "SHOWALTER, DUSTIN JAY",
+    "bookedAt": "2026-12-01T09:29:24",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-01T09:36:08",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0275781",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T10:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "168790-20261201075944",
     "inmateNumber": "168790",
     "name": "MALAKOWSKY, KYLE BLAKE",
@@ -241,7 +267,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0363886",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -267,7 +293,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "2A0620739",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -278,7 +304,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "3A0413151",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -330,7 +356,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0220507",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -393,7 +419,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0423641",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -456,7 +482,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0444478",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -467,7 +493,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0444478",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -493,7 +519,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0431437",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -519,7 +545,7 @@
         "court": "DOC COURT",
         "warrantNumber": "161023525",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
