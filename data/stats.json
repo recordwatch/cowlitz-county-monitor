@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T21:55:19",
+  "generatedAt": "2026-11-30T22:15:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 858,
-    "bookingsObserved": 692,
+    "bookingsTracked": 859,
+    "bookingsObserved": 693,
     "releasesObserved": 685,
-    "inCustody": 173,
-    "uniquePeople": 773
+    "inCustody": 174,
+    "uniquePeople": 774
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 8,
+      "booked": 9,
       "released": 21
     }
   ],
@@ -237,12 +237,12 @@
       "pct": 1.2
     },
     {
-      "name": "RECKLESS DRIVING",
-      "count": 21,
+      "name": "UNLAWFUL CAMPING",
+      "count": 22,
       "pct": 1.1
     },
     {
-      "name": "UNLAWFUL CAMPING",
+      "name": "RECKLESS DRIVING",
       "count": 21,
       "pct": 1.1
     },
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 328,
-      "pct": 38.4,
+      "count": 329,
+      "pct": 38.5,
       "label": "Longview Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 580,
+      "count": 582,
       "pct": 30.1
     },
     {
@@ -343,7 +343,7 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 246,
-      "pct": 12.8
+      "pct": 12.7
     },
     {
       "name": "DOC COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 33,
-      "pct": 19.2
+      "pct": 19.1
     },
     {
       "name": "B",
       "count": 32,
-      "pct": 18.6
+      "pct": 18.5
     },
     {
       "name": "C",
       "count": 17,
-      "pct": 9.9
+      "pct": 9.8
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 26,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.3
+      "count": 5,
+      "pct": 2.9
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 537.2
   },
   "bond": {
-    "withBond": 117,
+    "withBond": 118,
     "noBond": 56,
-    "medianBond": 4000,
+    "medianBond": 3750,
     "maxBond": 500000,
-    "totalBond": 3952950
+    "totalBond": 3954450
   },
   "chargesPerBooking": 2.2
 }
