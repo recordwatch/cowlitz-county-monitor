@@ -6,7 +6,7 @@
     "bookedAt": "2026-12-01T13:17:18",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "KEPD",
-    "bondTotal": 1000,
+    "bondTotal": 4500,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -18,6 +18,61 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
+      },
+      {
+        "description": "INDECENT EXPOSURE",
+        "offenseDate": "2026-12-01T13:45:06",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0395344",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "MAL MISCH 3RD > $50",
+        "offenseDate": "2026-12-01T13:49:57",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0395344",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-01T13:48:21",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0395344",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-12-01T13:46:59",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0395344",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "DISORDERLY CONDUCT (KELSO)",
+        "offenseDate": "2026-12-01T13:51:09",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0395345",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
@@ -30,7 +85,7 @@
     "inmateNumber": "34541",
     "name": "WHEELER, PAUL EUGENE",
     "bookedAt": "2026-12-01T12:03:51",
-    "location": "1-PENDING BOOKING",
+    "location": "D21",
     "arrestingAgency": "CCSO",
     "bondTotal": 5000,
     "charges": [
