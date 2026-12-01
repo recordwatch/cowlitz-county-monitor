@@ -1,5 +1,19 @@
 [
   {
+    "id": "275875-20261130234212",
+    "inmateNumber": "275875",
+    "name": "WILFORD, CHRISTOPHER MICHAEL",
+    "bookedAt": "2026-11-30T23:42:12",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T00:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "90818-20261130232042",
     "inmateNumber": "90818",
     "name": "WILSON, HAILY ANNE",
@@ -59,7 +73,19 @@
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-11-30T23:24:44",
+        "arrestingAgency": "LVPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0363886",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-30T23:35:19",
     "releasedAt": null,
