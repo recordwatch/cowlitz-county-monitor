@@ -1,5 +1,31 @@
 [
   {
+    "id": "34541-20261201120351",
+    "inmateNumber": "34541",
+    "name": "WHEELER, PAUL EUGENE",
+    "bookedAt": "2026-12-01T12:03:51",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-01T12:05:08",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "XZ0057781",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 5000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T12:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "15245-20261201092924",
     "inmateNumber": "15245",
     "name": "SHOWALTER, DUSTIN JAY",
@@ -5393,7 +5419,7 @@
     "inmateNumber": "75303",
     "name": "MINOR, ALICIA LEANNE",
     "bookedAt": "2026-11-19T23:49:02",
-    "location": "INTAKE H7",
+    "location": "D15",
     "arrestingAgency": "CCSO",
     "bondTotal": 1000,
     "charges": [
@@ -16448,7 +16474,7 @@
     "inmateNumber": "8501",
     "name": "JONES, NATHANIEL NED",
     "bookedAt": "2026-10-29T12:57:05",
-    "location": "D15",
+    "location": "D13",
     "arrestingAgency": "CCSO",
     "bondTotal": 3500,
     "charges": [
