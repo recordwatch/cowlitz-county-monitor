@@ -691,7 +691,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 20000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
