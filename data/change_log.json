@@ -1,5 +1,19 @@
 [
   {
+    "id": "30681-20261130193923",
+    "inmateNumber": "30681",
+    "name": "ABERCROMBIE, STEVEN WESLEY",
+    "bookedAt": "2026-11-30T19:39:23",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T20:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "41233-20261130190630",
     "inmateNumber": "41233",
     "name": "WYATT, TROY DEREK",
