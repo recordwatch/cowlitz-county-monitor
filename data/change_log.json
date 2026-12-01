@@ -95,7 +95,7 @@
     "bookedAt": "2026-12-01T02:39:54",
     "location": "F20",
     "arrestingAgency": "KEPD",
-    "bondTotal": 2500,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -114,10 +114,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0441845",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -1321,7 +1321,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0845244",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
@@ -6862,7 +6862,7 @@
     "inmateNumber": "358851",
     "name": "LEVAN, MIKHAIL QUINCY",
     "bookedAt": "2026-11-17T20:04:18",
-    "location": "B20",
+    "location": "B21",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -8658,8 +8658,8 @@
         "warrantNumber": "5A0636597",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 2000
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "STALKING",
@@ -8680,8 +8680,8 @@
         "warrantNumber": "6A0441842",
         "disposition": null,
         "billingAgency": "KEPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
