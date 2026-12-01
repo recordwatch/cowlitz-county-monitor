@@ -1,5 +1,33 @@
 [
   {
+    "id": "10858-20261201023954",
+    "inmateNumber": "10858",
+    "name": "WILLIAMS, MAT JAMES",
+    "bookedAt": "2026-12-01T02:39:54",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T03:15:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "132940-20261201022502",
+    "inmateNumber": "132940",
+    "name": "STOUT, CURTIS ANTHONY",
+    "bookedAt": "2026-12-01T02:25:02",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T03:15:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "275875-20261130234212",
     "inmateNumber": "275875",
     "name": "WILFORD, CHRISTOPHER MICHAEL",
@@ -2299,7 +2327,7 @@
     "inmateNumber": "360153",
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
-    "location": "INTAKE H5",
+    "location": "C13",
     "arrestingAgency": "LVPD",
     "bondTotal": 20000,
     "charges": [
@@ -17394,7 +17422,7 @@
     "inmateNumber": "307862",
     "name": "OKUTSU, SAVANNAH RAE",
     "bookedAt": "2026-10-26T19:17:14",
-    "location": "D13",
+    "location": "D16",
     "arrestingAgency": "CCSO",
     "bondTotal": 10000,
     "charges": [
