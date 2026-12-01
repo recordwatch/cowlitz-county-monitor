@@ -321,7 +321,7 @@
     "bookedAt": "2026-11-30T21:55:22",
     "location": "E12",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "ILLEGAL POSS OF SHOPPING CART",
@@ -332,7 +332,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 500
       },
       {
         "description": "UNLAWFUL CAMPING",
@@ -518,10 +518,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0444478",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CRIM TRESPASS 1ST",
@@ -529,10 +529,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0444478",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -599,7 +599,7 @@
     "bookedAt": "2026-11-30T11:13:31",
     "location": "E23",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -609,8 +609,8 @@
         "warrantNumber": "2610003308",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       }
     ],
     "status": "in_custody",
