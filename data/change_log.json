@@ -4,10 +4,22 @@
     "inmateNumber": "275875",
     "name": "WILFORD, CHRISTOPHER MICHAEL",
     "bookedAt": "2026-11-30T23:42:12",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "location": "INTAKE H1",
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-01T00:06:36",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0314730",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-01T00:15:25",
     "releasedAt": null,
@@ -96,7 +108,7 @@
     "inmateNumber": "62010",
     "name": "CALVERT, RUTHANN MARIE",
     "bookedAt": "2026-11-30T21:55:22",
-    "location": "INTAKE H3",
+    "location": "E12",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
