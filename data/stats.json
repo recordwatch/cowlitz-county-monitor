@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T03:55:19",
+  "generatedAt": "2026-12-01T04:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 866,
     "bookingsObserved": 700,
-    "releasesObserved": 688,
-    "inCustody": 178,
+    "releasesObserved": 686,
+    "inCustody": 180,
     "uniquePeople": 780
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-01",
       "booked": 3,
-      "released": 3
+      "released": 1
     }
   ],
   "topCharges": [
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 166,
-      "pct": 8.6
+      "count": 168,
+      "pct": 8.7
     },
     {
       "name": "DOC HOLD",
@@ -189,12 +189,12 @@
     {
       "name": "CONTEMPT OF COURT",
       "count": 65,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 57,
-      "pct": 2.9
+      "count": 58,
+      "pct": 3
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -213,7 +213,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 40,
+      "count": 41,
       "pct": 2.1
     },
     {
@@ -333,16 +333,16 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 565,
-      "pct": 29.2
+      "pct": 29.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 261,
-      "pct": 13.5
+      "count": 264,
+      "pct": 13.6
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 248,
+      "count": 249,
       "pct": 12.8
     },
     {
@@ -390,62 +390,62 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 19.8
+      "pct": 19.6
     },
     {
       "name": "B",
       "count": 33,
-      "pct": 18.6
+      "pct": 18.4
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.2
+      "pct": 6.1
     },
     {
       "name": "E",
       "count": 27,
-      "pct": 15.3
+      "pct": 15.1
     },
     {
       "name": "F",
-      "count": 4,
-      "pct": 2.3
+      "count": 5,
+      "pct": 2.8
     },
     {
       "name": "G",
       "count": 27,
-      "pct": 15.3
+      "pct": 15.1
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.3
+      "count": 5,
+      "pct": 2.8
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.9
+      "pct": 7.8
     }
   ],
   "stay": {
-    "releasedCount": 688,
+    "releasedCount": 686,
     "medianDays": 2,
-    "meanDays": 13,
+    "meanDays": 13.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 250
+        "count": 248
       },
       {
         "label": "1–3 days",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 18,
+    "currentMedianDaysHeld": 17.7,
     "currentLongestDaysHeld": 537.5
   },
   "bond": {
-    "withBond": 120,
+    "withBond": 122,
     "noBond": 58,
-    "medianBond": 3500,
+    "medianBond": 3250,
     "maxBond": 500000,
-    "totalBond": 3956450
+    "totalBond": 3961950
   },
   "chargesPerBooking": 2.2
 }
