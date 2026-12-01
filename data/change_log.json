@@ -168,9 +168,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T03:15:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T12:35:23",
     "baseline": false
   },
   {
@@ -4574,9 +4574,9 @@
         "bondAmount": 25000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-20T22:35:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T12:35:23",
     "baseline": false
   },
   {
@@ -5610,7 +5610,7 @@
         "arrestingAgency": "LVPD",
         "court": "DOC COURT",
         "warrantNumber": "151000214",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
