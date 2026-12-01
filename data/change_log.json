@@ -30,7 +30,7 @@
     "inmateNumber": "168790",
     "name": "MALAKOWSKY, KYLE BLAKE",
     "bookedAt": "2026-12-01T07:59:44",
-    "location": "1-PENDING BOOKING",
+    "location": "C11",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
@@ -435,9 +435,9 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T19:55:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T11:15:19",
     "baseline": false
   },
   {
@@ -16348,7 +16348,7 @@
     "inmateNumber": "122933",
     "name": "KNIGHT, TYSON MICHAEL",
     "bookedAt": "2026-10-29T21:18:35",
-    "location": "F23",
+    "location": "D26",
     "arrestingAgency": "CRPD",
     "bondTotal": 2500,
     "charges": [
