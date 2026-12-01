@@ -4,10 +4,33 @@
     "inmateNumber": "344546",
     "name": "GEORGE, CALVIN ROLAND",
     "bookedAt": "2026-11-30T15:46:35",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-11-30T16:27:06",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0444478",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-11-30T16:24:59",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0444478",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-30T16:35:16",
     "releasedAt": null,
@@ -44,7 +67,7 @@
     "inmateNumber": "25969",
     "name": "NELSON, BILLY JEAN",
     "bookedAt": "2026-11-30T13:18:45",
-    "location": "B12",
+    "location": "B10",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
