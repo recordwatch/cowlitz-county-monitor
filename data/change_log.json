@@ -1,13 +1,39 @@
 [
   {
+    "id": "344546-20261130154635",
+    "inmateNumber": "344546",
+    "name": "GEORGE, CALVIN ROLAND",
+    "bookedAt": "2026-11-30T15:46:35",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T16:35:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "355623-20261130153622",
     "inmateNumber": "355623",
     "name": "WILLY, DOMINIQUE",
     "bookedAt": "2026-11-30T15:36:22",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-11-30T16:04:07",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0431437",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-11-30T16:13:47",
     "releasedAt": null,
@@ -592,7 +618,7 @@
     "inmateNumber": "41613",
     "name": "CODY, JASON DANIEL",
     "bookedAt": "2026-11-28T20:36:59",
-    "location": "C13",
+    "location": "C10",
     "arrestingAgency": "WSP",
     "bondTotal": 2500,
     "charges": [
