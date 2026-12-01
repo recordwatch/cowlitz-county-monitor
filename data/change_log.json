@@ -1,10 +1,36 @@
 [
   {
+    "id": "296103-20261130204216",
+    "inmateNumber": "296103",
+    "name": "RAWSON, TIMOTHY DANIEL",
+    "bookedAt": "2026-11-30T20:42:16",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WDPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY 2ND",
+        "offenseDate": "2026-11-30T20:51:16",
+        "arrestingAgency": "WDPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T21:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "207771-20261130194357",
     "inmateNumber": "207771",
     "name": "PAULL, DAWN MARIE",
     "bookedAt": "2026-11-30T19:43:57",
-    "location": "1-PENDING BOOKING",
+    "location": "E20",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -1927,9 +1953,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-26T02:15:25",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T21:15:20",
     "baseline": false
   },
   {
@@ -11954,9 +11980,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-06T01:55:19",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T21:15:20",
     "baseline": false
   },
   {
