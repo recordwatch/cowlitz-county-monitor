@@ -616,9 +616,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T16:35:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T14:55:15",
     "baseline": false
   },
   {
@@ -8064,7 +8064,7 @@
     "inmateNumber": "6842",
     "name": "STURGILL, MICHAEL DEAN",
     "bookedAt": "2026-11-16T10:48:26",
-    "location": "G-G06",
+    "location": "G-G45",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -9593,7 +9593,7 @@
     "inmateNumber": "27942",
     "name": "COOLEY, KENNETH BOYD",
     "bookedAt": "2026-11-11T20:39:45",
-    "location": "G-G40",
+    "location": "G-G25",
     "arrestingAgency": "LVPD",
     "bondTotal": 19000,
     "charges": [
@@ -18832,7 +18832,7 @@
     "inmateNumber": "13995",
     "name": "PARKER, KEVIN RENE",
     "bookedAt": "2026-10-24T13:55:21",
-    "location": "G-G12",
+    "location": "G-G43",
     "arrestingAgency": "KEPD",
     "bondTotal": 4000,
     "charges": [
