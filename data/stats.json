@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T08:15:26",
+  "generatedAt": "2026-12-01T08:25:12",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 866,
-    "bookingsObserved": 700,
-    "releasesObserved": 688,
-    "inCustody": 178,
+    "bookingsTracked": 868,
+    "bookingsObserved": 702,
+    "releasesObserved": 689,
+    "inCustody": 179,
     "uniquePeople": 780
   },
   "bookingsByDay": [
@@ -151,13 +151,13 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 13,
+      "booked": 14,
       "released": 21
     },
     {
       "date": "2026-12-01",
-      "booked": 3,
-      "released": 3
+      "booked": 4,
+      "released": 4
     }
   ],
   "topCharges": [
@@ -169,7 +169,7 @@
     {
       "name": "DWLS 3RD",
       "count": 168,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "DOC HOLD",
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 124,
+      "count": 125,
       "pct": 6.4
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 58,
+      "count": 59,
       "pct": 3
     },
     {
@@ -223,7 +223,7 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 34,
+      "count": 35,
       "pct": 1.8
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 331,
+      "count": 332,
       "pct": 38.4,
       "label": "Longview Police"
     },
@@ -278,13 +278,13 @@
     {
       "name": "KEPD",
       "count": 123,
-      "pct": 14.3,
+      "pct": 14.2,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
-      "count": 95,
-      "pct": 11,
+      "count": 96,
+      "pct": 11.1,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -327,18 +327,18 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 582,
+      "count": 583,
       "pct": 30
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 565,
-      "pct": 29.1
+      "pct": 29
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 265,
-      "pct": 13.6
+      "count": 267,
+      "pct": 13.7
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -353,7 +353,7 @@
     {
       "name": "WOODLAND MUNICIPAL COURT",
       "count": 69,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -439,13 +439,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 688,
+    "releasedCount": 689,
     "medianDays": 2,
-    "meanDays": 13.1,
+    "meanDays": 13,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 249
+        "count": 250
       },
       {
         "label": "1–3 days",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 18.2,
-    "currentLongestDaysHeld": 537.6
+    "currentMedianDaysHeld": 18,
+    "currentLongestDaysHeld": 537.7
   },
   "bond": {
-    "withBond": 121,
+    "withBond": 122,
     "noBond": 57,
-    "medianBond": 3500,
+    "medianBond": 3250,
     "maxBond": 500000,
-    "totalBond": 3960950
+    "totalBond": 3961450
   },
   "chargesPerBooking": 2.2
 }
