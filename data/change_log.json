@@ -44,7 +44,7 @@
     "inmateNumber": "361552",
     "name": "MCKAGUE, JAMI LYNN",
     "bookedAt": "2026-11-30T22:57:04",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H8",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -70,7 +70,7 @@
     "inmateNumber": "206953",
     "name": "PERKINS, ISAAC JOHN",
     "bookedAt": "2026-11-30T22:44:58",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -96,7 +96,7 @@
     "inmateNumber": "62010",
     "name": "CALVERT, RUTHANN MARIE",
     "bookedAt": "2026-11-30T21:55:22",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
