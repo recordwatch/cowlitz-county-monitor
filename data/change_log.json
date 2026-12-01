@@ -35,6 +35,17 @@
     "bondTotal": 500,
     "charges": [
       {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-01T09:52:56",
+        "arrestingAgency": "LVPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2510056508",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "CRIM TRESPASS 2ND",
         "offenseDate": "2026-12-01T08:00:47",
         "arrestingAgency": "LVPD",
@@ -266,7 +277,7 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0363886",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
@@ -1299,7 +1310,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0464031",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
@@ -1321,7 +1332,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0329149",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
@@ -2810,7 +2821,7 @@
     "inmateNumber": "287821",
     "name": "SHELDONE, BENJIE HYMAN",
     "bookedAt": "2026-11-24T12:43:54",
-    "location": "D25",
+    "location": "A15",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
