@@ -1,5 +1,19 @@
 [
   {
+    "id": "178512-20261201024821",
+    "inmateNumber": "178512",
+    "name": "HUTTON, SCOTT ALAN",
+    "bookedAt": "2026-12-01T02:48:21",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T03:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "10858-20261201023954",
     "inmateNumber": "10858",
     "name": "WILLIAMS, MAT JAMES",
@@ -2327,7 +2341,7 @@
     "inmateNumber": "360153",
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
-    "location": "C13",
+    "location": "A16",
     "arrestingAgency": "LVPD",
     "bondTotal": 20000,
     "charges": [
