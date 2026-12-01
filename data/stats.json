@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T23:35:19",
+  "generatedAt": "2026-11-30T23:55:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 861,
-    "bookingsObserved": 695,
+    "bookingsTracked": 862,
+    "bookingsObserved": 696,
     "releasesObserved": 685,
-    "inCustody": 176,
-    "uniquePeople": 776
+    "inCustody": 177,
+    "uniquePeople": 777
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 11,
+      "booked": 12,
       "released": 21
     }
   ],
@@ -188,18 +188,18 @@
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 64,
-      "pct": 3.3
+      "count": 65,
+      "pct": 3.4
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
       "count": 57,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 57,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 160,
-      "pct": 18.7,
+      "count": 161,
+      "pct": 18.8,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -320,7 +320,7 @@
     {
       "name": "911",
       "count": 3,
-      "pct": 0.4,
+      "pct": 0.3,
       "label": "911"
     }
   ],
@@ -332,13 +332,13 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 564,
+      "count": 565,
       "pct": 29.2
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 258,
-      "pct": 13.4
+      "pct": 13.3
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -394,8 +394,8 @@
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 18.5
+      "count": 33,
+      "pct": 19.1
     },
     {
       "name": "C",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.9
+      "count": 4,
+      "pct": 2.3
     },
     {
       "name": "WSH",
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 18.2,
+    "currentMedianDaysHeld": 18.1,
     "currentLongestDaysHeld": 537.3
   },
   "bond": {
     "withBond": 119,
-    "noBond": 57,
+    "noBond": 58,
     "medianBond": 3500,
     "maxBond": 500000,
     "totalBond": 3955450
