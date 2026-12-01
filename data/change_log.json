@@ -2873,9 +2873,9 @@
     "inmateNumber": "362122",
     "name": "BREWER, NATHANIEL LEE",
     "bookedAt": "2026-11-24T11:57:01",
-    "location": "D23",
+    "location": "A24",
     "arrestingAgency": "CCCD",
-    "bondTotal": 100000,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "CHILD MOLEST 1ST",
@@ -2886,7 +2886,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 100000
+        "bondAmount": 50000
       },
       {
         "description": "INCEST 1ST DEGREE",
