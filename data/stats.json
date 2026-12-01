@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T20:15:19",
+  "generatedAt": "2026-11-30T20:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 856,
-    "bookingsObserved": 690,
+    "bookingsTracked": 857,
+    "bookingsObserved": 691,
     "releasesObserved": 683,
-    "inCustody": 173,
-    "uniquePeople": 771
+    "inCustody": 174,
+    "uniquePeople": 772
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 6,
+      "booked": 7,
       "released": 19
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 259,
-      "pct": 13.5
+      "pct": 13.4
     },
     {
       "name": "DWLS 3RD",
@@ -174,7 +174,7 @@
     {
       "name": "DOC HOLD",
       "count": 130,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -183,8 +183,8 @@
     },
     {
       "name": "DUI",
-      "count": 121,
-      "pct": 6.3
+      "count": 123,
+      "pct": 6.4
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -192,14 +192,14 @@
       "pct": 3.3
     },
     {
-      "name": "PROTECTION ORDER VIOLATION",
+      "name": "OBSTRUCTING PUBLIC SERVANT",
       "count": 57,
       "pct": 3
     },
     {
-      "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 56,
-      "pct": 2.9
+      "name": "PROTECTION ORDER VIOLATION",
+      "count": 57,
+      "pct": 3
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -283,20 +283,20 @@
     },
     {
       "name": "CCCD",
-      "count": 93,
-      "pct": 10.9,
+      "count": 95,
+      "pct": 11.1,
       "label": "Cowlitz County Corrections"
     },
     {
       "name": "DOC",
       "count": 49,
-      "pct": 5.8,
+      "pct": 5.7,
       "label": "Dept. of Corrections"
     },
     {
       "name": "WSP",
       "count": 43,
-      "pct": 5.1,
+      "pct": 5,
       "label": "Washington State Patrol"
     },
     {
@@ -337,13 +337,13 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 256,
-      "pct": 13.3
+      "count": 258,
+      "pct": 13.4
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 245,
-      "pct": 12.7
+      "count": 246,
+      "pct": 12.8
     },
     {
       "name": "DOC COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 33,
-      "pct": 19.3
+      "pct": 19.1
     },
     {
       "name": "B",
       "count": 32,
-      "pct": 18.7
+      "pct": 18.5
     },
     {
       "name": "C",
-      "count": 16,
-      "pct": 9.4
+      "count": 17,
+      "pct": 9.8
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 26,
-      "pct": 15.2
+      "pct": 15
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 28,
-      "pct": 16.4
+      "pct": 16.2
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.8
+      "count": 4,
+      "pct": 2.3
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 8.2
+      "pct": 8.1
     }
   ],
   "stay": {
@@ -469,11 +469,11 @@
       }
     ],
     "currentMedianDaysHeld": 18.2,
-    "currentLongestDaysHeld": 537.1
+    "currentLongestDaysHeld": 537.2
   },
   "bond": {
     "withBond": 119,
-    "noBond": 54,
+    "noBond": 55,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 3968950
