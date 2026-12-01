@@ -1,5 +1,45 @@
 [
   {
+    "id": "361552-20261130225704",
+    "inmateNumber": "361552",
+    "name": "MCKAGUE, JAMI LYNN",
+    "bookedAt": "2026-11-30T22:57:04",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-11-30T22:58:32",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438761",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T23:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "206953-20261130224458",
+    "inmateNumber": "206953",
+    "name": "PERKINS, ISAAC JOHN",
+    "bookedAt": "2026-11-30T22:44:58",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T23:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "62010-20261130215522",
     "inmateNumber": "62010",
     "name": "CALVERT, RUTHANN MARIE",
@@ -193,7 +233,7 @@
     "inmateNumber": "355623",
     "name": "WILLY, DOMINIQUE",
     "bookedAt": "2026-11-30T15:36:22",
-    "location": "B23",
+    "location": "B24",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
