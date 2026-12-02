@@ -1,5 +1,31 @@
 [
   {
+    "id": "303914-20261202025726",
+    "inmateNumber": "303914",
+    "name": "BENSON, BRET LAYNE",
+    "bookedAt": "2026-12-02T02:57:26",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-02T03:02:54",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00995432",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T03:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "355980-20261201223320",
     "inmateNumber": "355980",
     "name": "REVETRIA, GIOVANNI LORENZO",
