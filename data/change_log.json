@@ -9,6 +9,17 @@
     "bondTotal": 1500,
     "charges": [
       {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-01T17:57:46",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0426568",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
         "description": "CRIM TRESPASS 2ND",
         "offenseDate": "2026-12-01T17:56:17",
         "arrestingAgency": "KEPD",
@@ -18,17 +29,6 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 500
-      },
-      {
-        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
-        "offenseDate": "2026-12-01T17:57:46",
-        "arrestingAgency": "KEPD",
-        "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "6A426568",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
