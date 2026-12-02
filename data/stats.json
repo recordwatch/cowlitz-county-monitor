@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T16:15:20",
+  "generatedAt": "2026-12-01T16:35:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 874,
-    "bookingsObserved": 708,
-    "releasesObserved": 694,
+    "bookingsTracked": 875,
+    "bookingsObserved": 709,
+    "releasesObserved": 695,
     "inCustody": 180,
-    "uniquePeople": 784
+    "uniquePeople": 785
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 10,
-      "released": 9
+      "booked": 11,
+      "released": 10
     }
   ],
   "topCharges": [
@@ -266,19 +266,19 @@
     {
       "name": "LVPD",
       "count": 333,
-      "pct": 38.3,
+      "pct": 38.2,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 164,
-      "pct": 18.9,
+      "pct": 18.8,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 124,
-      "pct": 14.3,
+      "pct": 14.2,
       "label": "Kelso Police"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 51,
-      "pct": 5.9,
+      "count": 52,
+      "pct": 6,
       "label": "Dept. of Corrections"
     },
     {
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 38,
-      "pct": 21.5
+      "pct": 21.6
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 18.1
+      "count": 31,
+      "pct": 17.6
     },
     {
       "name": "C",
@@ -405,12 +405,12 @@
     {
       "name": "D",
       "count": 11,
-      "pct": 6.2
+      "pct": 6.3
     },
     {
       "name": "E",
       "count": 26,
-      "pct": 14.7
+      "pct": 14.8
     },
     {
       "name": "F",
@@ -435,11 +435,11 @@
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.9
+      "pct": 8
     }
   ],
   "stay": {
-    "releasedCount": 694,
+    "releasedCount": 695,
     "medianDays": 2,
     "meanDays": 13,
     "buckets": [
@@ -449,7 +449,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 167
+        "count": 168
       },
       {
         "label": "3–7 days",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 538
   },
   "bond": {
-    "withBond": 121,
-    "noBond": 59,
+    "withBond": 120,
+    "noBond": 60,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3922950
+    "totalBond": 3921950
   },
   "chargesPerBooking": 2.2
 }
