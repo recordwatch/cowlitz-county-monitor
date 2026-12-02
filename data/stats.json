@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:35:22",
+  "generatedAt": "2026-12-02T06:55:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 882,
@@ -371,11 +371,6 @@
       "pct": 0.7
     },
     {
-      "name": "OTHER - OUT OF COUNTY",
-      "count": 12,
-      "pct": 0.6
-    },
-    {
       "name": "KALAMA MUNICIPAL COURT",
       "count": 12,
       "pct": 0.6
@@ -383,6 +378,11 @@
     {
       "name": "MENTAL HEALTH COURT",
       "count": 12,
+      "pct": 0.6
+    },
+    {
+      "name": "OTHER - OUT OF COUNTY",
+      "count": 11,
       "pct": 0.6
     }
   ],
