@@ -1,5 +1,19 @@
 [
   {
+    "id": "34860-20261201185959",
+    "inmateNumber": "34860",
+    "name": "WEBER, CLIFFORD GEORGE",
+    "bookedAt": "2026-12-01T18:59:59",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T19:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "339340-20261201175118",
     "inmateNumber": "339340",
     "name": "FELIX, FRANK SANTIAGO",
@@ -646,9 +660,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T20:35:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T19:35:23",
     "baseline": false
   },
   {
