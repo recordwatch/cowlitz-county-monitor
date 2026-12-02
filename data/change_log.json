@@ -1,5 +1,31 @@
 [
   {
+    "id": "98855-20261201161028",
+    "inmateNumber": "98855",
+    "name": "WILLIAMS, JAMES PATRICK",
+    "bookedAt": "2026-12-01T16:10:28",
+    "location": "INTAKE H3",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-01T16:24:38",
+        "arrestingAgency": "DOC",
+        "court": "STATE WORK RELEASE",
+        "warrantNumber": "171000566",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T16:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "9091-20261201155751",
     "inmateNumber": "9091",
     "name": "CREED, SHIRLEE RAE",
@@ -32,10 +58,22 @@
     "inmateNumber": "358188",
     "name": "BEAM, LUKE JAMES",
     "bookedAt": "2026-12-01T15:33:51",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-01T16:07:45",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "24CR15382",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-01T16:15:20",
     "releasedAt": null,
