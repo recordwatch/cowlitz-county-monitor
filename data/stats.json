@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:15:20",
+  "generatedAt": "2026-12-01T17:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 876,
@@ -173,8 +173,8 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 134,
-      "pct": 6.8
+      "count": 135,
+      "pct": 6.9
     },
     {
       "name": "THEFT 3RD DEG",
@@ -333,7 +333,7 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 565,
-      "pct": 28.9
+      "pct": 28.8
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 111,
+      "count": 112,
       "pct": 5.7
     },
     {
@@ -389,18 +389,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 39,
-      "pct": 21.7
+      "count": 40,
+      "pct": 22.1
     },
     {
       "name": "B",
-      "count": 32,
-      "pct": 17.8
+      "count": 31,
+      "pct": 17.1
     },
     {
       "name": "C",
-      "count": 18,
-      "pct": 10
+      "count": 19,
+      "pct": 10.5
     },
     {
       "name": "D",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 15
+      "pct": 14.9
     },
     {
       "name": "H",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.8
+      "pct": 7.7
     }
   ],
   "stay": {
