@@ -1,5 +1,19 @@
 [
   {
+    "id": "118115-20261202084241",
+    "inmateNumber": "118115",
+    "name": "MCELROY, JAMIE SENBAD",
+    "bookedAt": "2026-12-02T08:42:41",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T09:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "322078-20261202073604",
     "inmateNumber": "322078",
     "name": "CLEVELAND, JAMES JAVON",
@@ -102,7 +116,7 @@
         "offenseDate": "2026-12-01T23:04:59",
         "arrestingAgency": "KEPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6a0187657",
+        "warrantNumber": "6A0187657",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -374,7 +388,7 @@
         "court": "DOC COURT",
         "warrantNumber": "24CR15382",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -399,8 +413,8 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "2610052308",
-        "disposition": null,
-        "billingAgency": null,
+        "disposition": "Guilty",
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -426,7 +440,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -437,7 +451,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -448,7 +462,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -459,7 +473,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -470,7 +484,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -481,7 +495,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395345",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -532,8 +546,8 @@
         "arrestingAgency": "CCCD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0275781",
-        "disposition": null,
-        "billingAgency": null,
+        "disposition": "Guilty",
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -559,7 +573,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2510056508",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -570,7 +584,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0418201",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }

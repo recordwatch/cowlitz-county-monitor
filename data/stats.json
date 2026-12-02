@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T08:55:25",
+  "generatedAt": "2026-12-02T09:15:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 883,
-    "bookingsObserved": 717,
+    "bookingsTracked": 884,
+    "bookingsObserved": 718,
     "releasesObserved": 701,
-    "inCustody": 182,
-    "uniquePeople": 793
+    "inCustody": 183,
+    "uniquePeople": 794
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 3,
+      "booked": 4,
       "released": 5
     }
   ],
@@ -278,7 +278,7 @@
     {
       "name": "KEPD",
       "count": 127,
-      "pct": 14.5,
+      "pct": 14.4,
       "label": "Kelso Police"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 53,
-      "pct": 6,
+      "count": 54,
+      "pct": 6.1,
       "label": "Dept. of Corrections"
     },
     {
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 17.5,
+    "currentMedianDaysHeld": 16.6,
     "currentLongestDaysHeld": 538.7
   },
   "bond": {
     "withBond": 124,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 3939950
