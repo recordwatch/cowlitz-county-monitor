@@ -4,10 +4,55 @@
     "inmateNumber": "34860",
     "name": "WEBER, CLIFFORD GEORGE",
     "bookedAt": "2026-12-01T18:59:59",
-    "location": "1-PENDING BOOKING",
+    "location": "C10",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 4000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-01T19:17:54",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0405467",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-01T19:19:00",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0405467",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-01T19:12:01",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0405467",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-01T19:14:30",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0405467",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-01T19:35:23",
     "releasedAt": null,
@@ -18,7 +63,7 @@
     "inmateNumber": "339340",
     "name": "FELIX, FRANK SANTIAGO",
     "bookedAt": "2026-12-01T17:51:18",
-    "location": "1-PENDING BOOKING",
+    "location": "A15",
     "arrestingAgency": "KEPD",
     "bondTotal": 1500,
     "charges": [
@@ -7006,7 +7051,7 @@
     "inmateNumber": "11991",
     "name": "CLARK, JEREMY ALEN",
     "bookedAt": "2026-11-18T00:07:53",
-    "location": "G-G36",
+    "location": "A14",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
