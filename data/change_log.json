@@ -1,5 +1,31 @@
 [
   {
+    "id": "360383-20261202041954",
+    "inmateNumber": "360383",
+    "name": "HENRY, R LOVE",
+    "bookedAt": "2026-12-02T04:19:54",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "NVOL - WITHOUT ID",
+        "offenseDate": "2026-12-02T04:21:10",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6z0342741",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T04:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "303914-20261202025726",
     "inmateNumber": "303914",
     "name": "BENSON, BRET LAYNE",
@@ -4176,7 +4202,7 @@
     "inmateNumber": "325539",
     "name": "CRUZ VALENTIN, LUIS FERNANDO",
     "bookedAt": "2026-11-22T04:29:52",
-    "location": "G-G36",
+    "location": "G-G32",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
