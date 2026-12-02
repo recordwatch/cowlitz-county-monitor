@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T21:55:21",
+  "generatedAt": "2026-12-01T22:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 878,
-    "bookingsObserved": 712,
+    "bookingsTracked": 879,
+    "bookingsObserved": 713,
     "releasesObserved": 696,
-    "inCustody": 182,
-    "uniquePeople": 788
+    "inCustody": 183,
+    "uniquePeople": 789
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 14,
+      "booked": 15,
       "released": 11
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 264,
-      "pct": 13.4
+      "count": 266,
+      "pct": 13.5
     },
     {
       "name": "DWLS 3RD",
@@ -178,12 +178,12 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 128,
-      "pct": 6.5
+      "count": 129,
+      "pct": 6.6
     },
     {
       "name": "DUI",
-      "count": 125,
+      "count": 126,
       "pct": 6.4
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 164,
-      "pct": 18.8,
+      "count": 165,
+      "pct": 18.9,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 589,
+      "count": 591,
       "pct": 30
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 565,
-      "pct": 28.8
+      "pct": 28.7
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -357,7 +357,7 @@
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
-      "count": 29,
+      "count": 30,
       "pct": 1.5
     },
     {
@@ -371,6 +371,11 @@
       "pct": 0.7
     },
     {
+      "name": "OTHER - OUT OF COUNTY",
+      "count": 12,
+      "pct": 0.6
+    },
+    {
       "name": "KALAMA MUNICIPAL COURT",
       "count": 12,
       "pct": 0.6
@@ -378,11 +383,6 @@
     {
       "name": "MENTAL HEALTH COURT",
       "count": 12,
-      "pct": 0.6
-    },
-    {
-      "name": "OTHER - OUT OF COUNTY",
-      "count": 11,
       "pct": 0.6
     }
   ],
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 538.2
   },
   "bond": {
-    "withBond": 122,
+    "withBond": 123,
     "noBond": 60,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3927450
+    "totalBond": 3939450
   },
   "chargesPerBooking": 2.2
 }
