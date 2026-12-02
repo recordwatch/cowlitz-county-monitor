@@ -663,7 +663,7 @@
     "inmateNumber": "296103",
     "name": "RAWSON, TIMOTHY DANIEL",
     "bookedAt": "2026-11-30T20:42:16",
-    "location": "INTAKE H6",
+    "location": "B23",
     "arrestingAgency": "WDPD",
     "bondTotal": 10000,
     "charges": [
@@ -2511,7 +2511,7 @@
     "inmateNumber": "123345",
     "name": "CARSTEN, BLAKE ALLEN",
     "bookedAt": "2026-11-26T08:23:40",
-    "location": "C11",
+    "location": "C12",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -8553,7 +8553,7 @@
     "inmateNumber": "302487",
     "name": "TAKEMASA, KN",
     "bookedAt": "2026-11-15T19:06:18",
-    "location": "F21",
+    "location": "F22",
     "arrestingAgency": "KEPD",
     "bondTotal": 125000,
     "charges": [
