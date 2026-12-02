@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:15:22",
+  "generatedAt": "2026-12-01T23:35:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 880,
@@ -179,7 +179,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 129,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "DUI",
@@ -266,19 +266,19 @@
     {
       "name": "LVPD",
       "count": 334,
-      "pct": 38.2,
+      "pct": 38.1,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 165,
-      "pct": 18.9,
+      "pct": 18.8,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 125,
-      "pct": 14.3,
+      "count": 126,
+      "pct": 14.4,
       "label": "Kelso Police"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 565,
+      "count": 566,
       "pct": 28.7
     },
     {
@@ -343,7 +343,7 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 257,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "DOC COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 43,
-      "pct": 23.6
+      "pct": 23.5
     },
     {
       "name": "B",
       "count": 32,
-      "pct": 17.6
+      "pct": 17.5
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "D",
-      "count": 11,
-      "pct": 6
+      "count": 12,
+      "pct": 6.6
     },
     {
       "name": "E",
       "count": 26,
-      "pct": 14.3
+      "pct": 14.2
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 14.3
+      "pct": 14.2
     },
     {
       "name": "H",

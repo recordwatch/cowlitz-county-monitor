@@ -4,8 +4,8 @@
     "inmateNumber": "355980",
     "name": "REVETRIA, GIOVANNI LORENZO",
     "bookedAt": "2026-12-01T22:33:20",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "location": "D16",
+    "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
@@ -22,6 +22,17 @@
     "arrestingAgency": "CCSO",
     "bondTotal": 12000,
     "charges": [
+      {
+        "description": "INTRODUCE CONTR SUB TO JAIL",
+        "offenseDate": "2026-12-01T22:47:01",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
       {
         "description": "THEFT 3RD DEG",
         "offenseDate": "2026-12-01T21:41:44",
