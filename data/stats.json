@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:35:17",
+  "generatedAt": "2026-12-02T03:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 881,
@@ -237,13 +237,13 @@
       "pct": 1.2
     },
     {
-      "name": "UNLAWFUL CAMPING",
+      "name": "RECKLESS DRIVING",
       "count": 22,
       "pct": 1.1
     },
     {
-      "name": "RECKLESS DRIVING",
-      "count": 21,
+      "name": "UNLAWFUL CAMPING",
+      "count": 22,
       "pct": 1.1
     },
     {
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 269,
-      "pct": 13.6
+      "count": 270,
+      "pct": 13.7
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 43,
-      "pct": 23.4
+      "pct": 23.2
     },
     {
       "name": "B",
       "count": 32,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 10.9
+      "pct": 10.8
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 27,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "F",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.1
+      "count": 3,
+      "pct": 1.6
     },
     {
       "name": "WSH",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 18.1,
-    "currentLongestDaysHeld": 538.4
+    "currentMedianDaysHeld": 18.2,
+    "currentLongestDaysHeld": 538.5
   },
   "bond": {
     "withBond": 125,
     "noBond": 60,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3941450
+    "totalBond": 3942450
   },
   "chargesPerBooking": 2.2
 }

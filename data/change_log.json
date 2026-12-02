@@ -4,13 +4,24 @@
     "inmateNumber": "303914",
     "name": "BENSON, BRET LAYNE",
     "bookedAt": "2026-12-02T02:57:26",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": null,
-    "bondTotal": 1000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DUI",
         "offenseDate": "2026-12-02T03:02:54",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00995432",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-12-02T03:05:18",
         "arrestingAgency": null,
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T00995432",
