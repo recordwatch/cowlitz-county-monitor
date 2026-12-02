@@ -16,7 +16,7 @@
         "warrantNumber": "171000566",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       }
     ],
@@ -44,10 +44,22 @@
     "inmateNumber": "8309",
     "name": "BARNES, BRADLEY RYAN",
     "bookedAt": "2026-12-01T15:43:30",
-    "location": "1-PENDING BOOKING",
+    "location": "B23",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "INDECENT EXPOSURE",
+        "offenseDate": "2026-12-01T16:26:02",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0372930",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-01T16:15:20",
     "releasedAt": null,
@@ -84,7 +96,7 @@
     "inmateNumber": "30041",
     "name": "AGPAOA, FRANKLIN ROBERT LORENZO",
     "bookedAt": "2026-12-01T15:31:40",
-    "location": "1-PENDING BOOKING",
+    "location": "A25",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [

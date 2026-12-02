@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:55:17",
+  "generatedAt": "2026-12-01T17:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 876,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 584,
-      "pct": 29.8
+      "count": 585,
+      "pct": 29.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -389,28 +389,28 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 38,
-      "pct": 21.3
+      "count": 39,
+      "pct": 21.7
     },
     {
       "name": "B",
-      "count": 31,
-      "pct": 17.4
+      "count": 32,
+      "pct": 17.8
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 10.1
+      "pct": 10
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.2
+      "pct": 6.1
     },
     {
       "name": "E",
       "count": 26,
-      "pct": 14.6
+      "pct": 14.4
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 15.2
+      "pct": 15
     },
     {
       "name": "H",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.9
+      "pct": 7.8
     }
   ],
   "stay": {
