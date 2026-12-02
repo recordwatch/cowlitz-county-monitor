@@ -1,5 +1,19 @@
 [
   {
+    "id": "355980-20261201223320",
+    "inmateNumber": "355980",
+    "name": "REVETRIA, GIOVANNI LORENZO",
+    "bookedAt": "2026-12-01T22:33:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T23:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "94423-20261201212424",
     "inmateNumber": "94423",
     "name": "HUDSON, JESSICA MARIE",
