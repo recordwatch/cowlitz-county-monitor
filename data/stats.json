@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T18:15:19",
+  "generatedAt": "2026-12-01T18:35:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 876,
-    "bookingsObserved": 710,
+    "bookingsTracked": 877,
+    "bookingsObserved": 711,
     "releasesObserved": 695,
-    "inCustody": 181,
-    "uniquePeople": 786
+    "inCustody": 182,
+    "uniquePeople": 787
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 12,
+      "booked": 13,
       "released": 10
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 262,
+      "count": 263,
       "pct": 13.4
     },
     {
@@ -223,7 +223,7 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 35,
+      "count": 36,
       "pct": 1.8
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 333,
-      "pct": 38.2,
+      "pct": 38.1,
       "label": "Longview Police"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 124,
-      "pct": 14.2,
+      "count": 125,
+      "pct": 14.3,
       "label": "Kelso Police"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 585,
-      "pct": 29.9
+      "pct": 29.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 255,
-      "pct": 13
+      "count": 257,
+      "pct": 13.1
     },
     {
       "name": "DOC COURT",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 18.1,
+    "currentMedianDaysHeld": 18.2,
     "currentLongestDaysHeld": 538.1
   },
   "bond": {
-    "withBond": 120,
+    "withBond": 121,
     "noBond": 61,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3921950
+    "totalBond": 3923450
   },
   "chargesPerBooking": 2.2
 }
