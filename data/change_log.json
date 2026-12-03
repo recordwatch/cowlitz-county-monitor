@@ -4,10 +4,22 @@
     "inmateNumber": "165402",
     "name": "WATT, ARIEL IRENE",
     "bookedAt": "2026-12-03T09:21:42",
-    "location": "1-PENDING BOOKING",
+    "location": "D24",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "INDECENT EXPOSURE",
+        "offenseDate": "2026-12-03T09:28:10",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0441963",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T09:55:17",
     "releasedAt": null,
