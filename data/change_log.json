@@ -1,5 +1,19 @@
 [
   {
+    "id": "165402-20261203092142",
+    "inmateNumber": "165402",
+    "name": "WATT, ARIEL IRENE",
+    "bookedAt": "2026-12-03T09:21:42",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T09:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "54340-20261203025954",
     "inmateNumber": "54340",
     "name": "VATH, VANNY",
@@ -8607,7 +8621,7 @@
     "bookedAt": "2026-11-16T15:18:55",
     "location": "C15",
     "arrestingAgency": "WSP",
-    "bondTotal": 4000,
+    "bondTotal": 40000,
     "charges": [
       {
         "description": "POSSESSION OF STOLEN VEHICLE",
@@ -8617,8 +8631,8 @@
         "warrantNumber": "2610074008",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 40000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
