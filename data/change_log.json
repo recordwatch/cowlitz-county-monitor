@@ -1,5 +1,42 @@
 [
   {
+    "id": "54340-20261203025954",
+    "inmateNumber": "54340",
+    "name": "VATH, VANNY",
+    "bookedAt": "2026-12-03T02:59:54",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-03T03:02:20",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0448832",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-12-03T03:01:28",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0448832",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T03:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362316-20261203001200",
     "inmateNumber": "362316",
     "name": "FOLETT, TARISA MARIE",
