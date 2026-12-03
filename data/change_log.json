@@ -4,7 +4,7 @@
     "inmateNumber": "163920",
     "name": "CLARK, TYRICK JAMES",
     "bookedAt": "2026-12-02T16:17:19",
-    "location": "1-PENDING BOOKING",
+    "location": "A12",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -1083,7 +1083,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 25000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
