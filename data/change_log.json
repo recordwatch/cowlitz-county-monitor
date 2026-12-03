@@ -180,7 +180,7 @@
         "offenseDate": "2026-12-03T00:20:39",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6a0448830",
+        "warrantNumber": "6A0448830",
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
@@ -425,7 +425,7 @@
     "bookedAt": "2026-12-02T11:54:42",
     "location": "INTAKE H1",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "ASSAULT 3RD",
@@ -435,8 +435,8 @@
         "warrantNumber": "2610077108",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 25000
       },
       {
         "description": "DUI",
@@ -499,7 +499,7 @@
     "bookedAt": "2026-12-02T10:48:58",
     "location": "B25",
     "arrestingAgency": "CCSO",
-    "bondTotal": 3000,
+    "bondTotal": 23000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -509,8 +509,8 @@
         "warrantNumber": "2410008108",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       },
       {
         "description": "DWLS 3RD",
@@ -4486,10 +4486,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0891259",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 2ND",
@@ -4497,10 +4497,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0891260",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -6186,7 +6186,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "B22",
+    "location": "A15",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
