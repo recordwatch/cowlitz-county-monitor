@@ -504,7 +504,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2110091108",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -530,7 +530,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395346",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
