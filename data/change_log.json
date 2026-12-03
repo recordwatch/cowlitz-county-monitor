@@ -4,7 +4,7 @@
     "inmateNumber": "21031",
     "name": "PETITT, RONNIE DEAN",
     "bookedAt": "2026-12-03T10:03:47",
-    "location": "1-PENDING BOOKING",
+    "location": "A11",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -30,10 +30,22 @@
     "inmateNumber": "34208",
     "name": "CHAMP, JOSHUA JAMES",
     "bookedAt": "2026-12-03T09:59:12",
-    "location": "1-PENDING BOOKING",
+    "location": "C10",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-03T10:13:17",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0446723",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T10:35:21",
     "releasedAt": null,
@@ -596,7 +608,7 @@
     "inmateNumber": "355980",
     "name": "REVETRIA, GIOVANNI LORENZO",
     "bookedAt": "2026-12-01T22:33:20",
-    "location": "D16",
+    "location": "D21",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -3563,10 +3575,21 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0384768",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
+      },
+      {
+        "description": "DISORDERLY CONDUCT",
+        "offenseDate": "2026-12-03T10:08:58",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0433114",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -18563,7 +18586,7 @@
     "inmateNumber": "307862",
     "name": "OKUTSU, SAVANNAH RAE",
     "bookedAt": "2026-10-26T19:17:14",
-    "location": "D12",
+    "location": "D16",
     "arrestingAgency": "CCSO",
     "bondTotal": 10000,
     "charges": [
