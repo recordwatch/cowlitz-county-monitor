@@ -561,9 +561,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T08:15:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T12:35:17",
     "baseline": false
   },
   {
@@ -3490,7 +3490,7 @@
         "arrestingAgency": "CCCD",
         "court": "DOC COURT",
         "warrantNumber": "2410044208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -3618,9 +3618,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-24T23:55:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T12:35:17",
     "baseline": false
   },
   {
@@ -3979,7 +3979,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "2510092108",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -4908,18 +4908,18 @@
     "charges": [
       {
         "description": "DOC HOLD",
-        "offenseDate": "2026-11-22T00:38:52",
+        "offenseDate": "2026-11-21T23:03:19",
         "arrestingAgency": "KEPD",
         "court": "DOC COURT",
         "warrantNumber": "111002664",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
-        "offenseDate": "2026-11-22T00:35:20",
+        "offenseDate": "2026-11-21T23:03:19",
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0433112",
@@ -5882,7 +5882,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC CONTRACT COURT",
         "warrantNumber": "1810096208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
