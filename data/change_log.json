@@ -1,13 +1,324 @@
 [
   {
+    "id": "163920-20261202161719",
+    "inmateNumber": "163920",
+    "name": "CLARK, TYRICK JAMES",
+    "bookedAt": "2026-12-02T16:17:19",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "205466-20261202155741",
+    "inmateNumber": "205466",
+    "name": "HANSEN, JORDAN HENRY RUSSELL",
+    "bookedAt": "2026-12-02T15:57:41",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DFW",
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-02T16:21:27",
+        "arrestingAgency": "DFW",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0614792",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2500
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-02T16:22:20",
+        "arrestingAgency": "DFW",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0614792",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "IIL VIO-IGNITION INTERLK DRIVER LIC",
+        "offenseDate": "2026-12-02T16:23:31",
+        "arrestingAgency": "DFW",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0614792",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "56850-20261202154137",
+    "inmateNumber": "56850",
+    "name": "GARHART, JORDAN JACOB WALLACE",
+    "bookedAt": "2026-12-02T15:41:37",
+    "location": "INTAKE H3",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-02T15:52:47",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2410054108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "287743-20261202152920",
+    "inmateNumber": "287743",
+    "name": "ALBERT, AJ",
+    "bookedAt": "2026-12-02T15:29:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "LONGVIEW DISORDERLY CONDUCT",
+        "offenseDate": "2026-12-02T15:38:57",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0280049",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "331671-20261202132438",
+    "inmateNumber": "331671",
+    "name": "BEAN, MATTHEW KENNETH EDWARD",
+    "bookedAt": "2026-12-02T13:24:38",
+    "location": "B21",
+    "arrestingAgency": "CCCD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-02T13:51:13",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0665210",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-02T13:50:09",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0863074",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "141316-20261202120011",
+    "inmateNumber": "141316",
+    "name": "RENIE, DAVID LEE",
+    "bookedAt": "2026-12-02T12:00:11",
+    "location": "A10",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-02T13:04:47",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2410071808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "362288-20261202115442",
+    "inmateNumber": "362288",
+    "name": "PURSE, JUSTIN DAVID",
+    "bookedAt": "2026-12-02T11:54:42",
+    "location": "INTAKE H1",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2026-12-02T12:57:09",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-02T12:58:23",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "HIT RUN UNATTENDED",
+        "offenseDate": "2026-12-02T12:57:53",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "360827-20261202104952",
+    "inmateNumber": "360827",
+    "name": "ADDICKS, TIMOTHY LUKE",
+    "bookedAt": "2026-12-02T10:49:52",
+    "location": "C23",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-02T11:21:28",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610066508",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "18883-20261202104858",
+    "inmateNumber": "18883",
+    "name": "WRIGHT, CASEY ALLAN",
+    "bookedAt": "2026-12-02T10:48:58",
+    "location": "B25",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-02T11:05:20",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2410008108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-02T11:23:51",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "3A0352237",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 3000
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-02T11:25:23",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "3A0352237",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T16:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "118115-20261202084241",
     "inmateNumber": "118115",
     "name": "MCELROY, JAMIE SENBAD",
     "bookedAt": "2026-12-02T08:42:41",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H7",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-02T08:45:11",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2110091108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-02T09:15:25",
     "releasedAt": null,
@@ -18,7 +329,7 @@
     "inmateNumber": "322078",
     "name": "CLEVELAND, JAMES JAVON",
     "bookedAt": "2026-12-02T07:36:04",
-    "location": "INTAKE H6",
+    "location": "B12",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -97,9 +408,9 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T03:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T16:55:21",
     "baseline": false
   },
   {
@@ -118,7 +429,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0187657",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -135,19 +446,8 @@
     "bookedAt": "2026-12-01T21:24:24",
     "location": "E22",
     "arrestingAgency": "CCSO",
-    "bondTotal": 12000,
+    "bondTotal": 4500,
     "charges": [
-      {
-        "description": "INTRODUCE CONTR SUB TO JAIL",
-        "offenseDate": "2026-12-01T22:47:01",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
       {
         "description": "THEFT 3RD DEG",
         "offenseDate": "2026-12-01T21:41:44",
@@ -160,15 +460,26 @@
         "bondAmount": null
       },
       {
+        "description": "INTRODUCE CONTR SUB TO JAIL",
+        "offenseDate": "2026-12-01T22:47:01",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610077008",
+        "disposition": null,
+        "billingAgency": "SUPR",
+        "bondType": "Secured",
+        "bondAmount": 2500
+      },
+      {
         "description": "DUI",
         "offenseDate": "2026-12-01T21:33:30",
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6a0145858",
+        "warrantNumber": "6A0145858",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 5000
+        "bondAmount": 1000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -177,20 +488,20 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0145859",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 5000
+        "bondAmount": 1000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-12-01T21:31:51",
         "arrestingAgency": "CCSO",
         "court": "CASTLE ROCK MUNICIPAL COURT",
-        "warrantNumber": "6a0205593",
-        "disposition": null,
-        "billingAgency": null,
+        "warrantNumber": "6A0205593",
+        "disposition": "Per. Recogn.",
+        "billingAgency": "CRPD",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -252,9 +563,9 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T19:35:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T16:55:21",
     "baseline": false
   },
   {
@@ -289,9 +600,9 @@
         "bondAmount": 500
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T18:35:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T16:55:21",
     "baseline": false
   },
   {
@@ -310,7 +621,7 @@
         "court": "STATE WORK RELEASE",
         "warrantNumber": "171000566",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -336,7 +647,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2510057008",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -361,8 +672,8 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0372930",
-        "disposition": null,
-        "billingAgency": null,
+        "disposition": "Guilty",
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -429,9 +740,9 @@
     "inmateNumber": "293948",
     "name": "MATTSON, TAMMY LEE",
     "bookedAt": "2026-12-01T13:17:18",
-    "location": "INTAKE H5",
+    "location": "D25",
     "arrestingAgency": "KEPD",
-    "bondTotal": 4500,
+    "bondTotal": 4000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -442,7 +753,7 @@
         "disposition": null,
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 4000
       },
       {
         "description": "INDECENT EXPOSURE",
@@ -452,8 +763,8 @@
         "warrantNumber": "6A0395344",
         "disposition": null,
         "billingAgency": "KEPD",
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "MAL MISCH 3RD > $50",
@@ -463,8 +774,8 @@
         "warrantNumber": "6A0395344",
         "disposition": null,
         "billingAgency": "KEPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
@@ -474,8 +785,8 @@
         "warrantNumber": "6A0395344",
         "disposition": null,
         "billingAgency": "KEPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "RESISTING ARREST",
@@ -485,8 +796,8 @@
         "warrantNumber": "6A0395344",
         "disposition": null,
         "billingAgency": "KEPD",
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "DISORDERLY CONDUCT (KELSO)",
@@ -494,10 +805,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395345",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -512,7 +823,7 @@
     "bookedAt": "2026-12-01T12:03:51",
     "location": "D21",
     "arrestingAgency": "CCSO",
-    "bondTotal": 5000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -523,7 +834,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 5000
+        "bondAmount": 2000
       }
     ],
     "status": "in_custody",
@@ -585,8 +896,8 @@
         "warrantNumber": "6A0418201",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -635,10 +946,10 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0338182",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -1077,7 +1388,7 @@
     "inmateNumber": "25969",
     "name": "NELSON, BILLY JEAN",
     "bookedAt": "2026-11-30T13:18:45",
-    "location": "B10",
+    "location": "G-G01",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -1880,7 +2191,7 @@
     "inmateNumber": "347416",
     "name": "LOPEZ RAMOS, ERIN ORLANDO",
     "bookedAt": "2026-11-28T12:18:37",
-    "location": "B21",
+    "location": "G-G15",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -1984,7 +2295,7 @@
     "inmateNumber": "313651",
     "name": "FESKENS, TANNER JORDAN",
     "bookedAt": "2026-11-28T10:00:00",
-    "location": "B23",
+    "location": "G-G13",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -2499,7 +2810,7 @@
     "inmateNumber": "9117",
     "name": "LARSEN, TERENCE MICHAEL",
     "bookedAt": "2026-11-26T21:56:30",
-    "location": "C12",
+    "location": "B23",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -2710,7 +3021,7 @@
     "inmateNumber": "123345",
     "name": "CARSTEN, BLAKE ALLEN",
     "bookedAt": "2026-11-26T08:23:40",
-    "location": "C12",
+    "location": "B11",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -2732,7 +3043,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279017",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -3494,7 +3805,7 @@
     "inmateNumber": "352673",
     "name": "COONROD, ZACHARY LEE",
     "bookedAt": "2026-11-24T09:02:09",
-    "location": "B21",
+    "location": "G-G11",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -3897,7 +4208,7 @@
     "inmateNumber": "362085",
     "name": "JOHNSON, JESSE SHAWN",
     "bookedAt": "2026-11-23T09:28:36",
-    "location": "B20",
+    "location": "G-G05",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -4268,7 +4579,7 @@
     "inmateNumber": "341775",
     "name": "ALEX, CARLOS AKININO",
     "bookedAt": "2026-11-22T00:28:18",
-    "location": "B21",
+    "location": "G-G09",
     "arrestingAgency": "LVPD",
     "bondTotal": 600,
     "charges": [
@@ -5687,7 +5998,7 @@
     "bookedAt": "2026-11-20T09:20:07",
     "location": "B22",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
+    "bondTotal": 200000,
     "charges": [
       {
         "description": "FELONY HARASSMENT",
@@ -5697,8 +6008,8 @@
         "warrantNumber": "2510043808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 200000
       },
       {
         "description": "ROBBERY 2ND DEGREE",
@@ -5708,7 +6019,7 @@
         "warrantNumber": "2510043908",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       },
       {
@@ -5717,7 +6028,7 @@
         "arrestingAgency": "CCCD",
         "court": "DOC COURT",
         "warrantNumber": "2610022508",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -5730,7 +6041,7 @@
         "warrantNumber": "2610022508",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       },
       {
@@ -5741,7 +6052,7 @@
         "warrantNumber": "2610022508",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       },
       {
@@ -5752,7 +6063,7 @@
         "warrantNumber": "2610037708",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -6085,9 +6396,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-19T21:55:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T16:55:21",
     "baseline": false
   },
   {
@@ -8134,7 +8445,7 @@
     "inmateNumber": "33020",
     "name": "WOODS, JASON CLYDE",
     "bookedAt": "2026-11-16T20:00:23",
-    "location": "G-G16",
+    "location": "G-G27",
     "arrestingAgency": "CCSO",
     "bondTotal": 2000,
     "charges": [
@@ -8489,7 +8800,7 @@
     "inmateNumber": "6842",
     "name": "STURGILL, MICHAEL DEAN",
     "bookedAt": "2026-11-16T10:48:26",
-    "location": "G-G47",
+    "location": "G-G21",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -9216,9 +9527,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-14T00:35:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T16:55:21",
     "baseline": false
   },
   {
@@ -9330,7 +9641,7 @@
     "inmateNumber": "305438",
     "name": "BROWN, ROBERT GUY",
     "bookedAt": "2026-11-13T15:01:58",
-    "location": "B20",
+    "location": "G-G03",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -9729,7 +10040,7 @@
     "inmateNumber": "311762",
     "name": "STEWART, JACK HADLEY",
     "bookedAt": "2026-11-12T16:00:47",
-    "location": "G-G12",
+    "location": "G-G47",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -10018,7 +10329,7 @@
     "inmateNumber": "27942",
     "name": "COOLEY, KENNETH BOYD",
     "bookedAt": "2026-11-11T20:39:45",
-    "location": "G-G25",
+    "location": "G-G22",
     "arrestingAgency": "LVPD",
     "bondTotal": 19000,
     "charges": [
@@ -10243,7 +10554,7 @@
     "inmateNumber": "205300",
     "name": "TOMASELLI, JOSEPH BRAYDEN",
     "bookedAt": "2026-11-11T15:15:16",
-    "location": "G-G22",
+    "location": "B12",
     "arrestingAgency": "LVPD",
     "bondTotal": 16000,
     "charges": [
