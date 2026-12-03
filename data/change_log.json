@@ -6,7 +6,7 @@
     "bookedAt": "2026-12-03T00:12:00",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -16,8 +16,8 @@
         "warrantNumber": "6a0448830",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -9716,7 +9716,7 @@
     "inmateNumber": "305438",
     "name": "BROWN, ROBERT GUY",
     "bookedAt": "2026-11-13T15:01:58",
-    "location": "G-G03",
+    "location": "G-G16",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -33760,7 +33760,7 @@
     "inmateNumber": "29234",
     "name": "ROUTT, MARIE ANN",
     "bookedAt": "2026-06-29T11:48:59",
-    "location": "E12",
+    "location": "E13",
     "arrestingAgency": "CCSO",
     "bondTotal": 50000,
     "charges": [
