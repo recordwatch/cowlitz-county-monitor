@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T13:35:21",
+  "generatedAt": "2026-12-03T13:55:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 898,
-    "bookingsObserved": 732,
-    "releasesObserved": 720,
-    "inCustody": 178,
+    "bookingsTracked": 899,
+    "bookingsObserved": 733,
+    "releasesObserved": 719,
+    "inCustody": 180,
     "uniquePeople": 806
   },
   "bookingsByDay": [
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 7,
-      "released": 13
+      "booked": 8,
+      "released": 12
     }
   ],
   "topCharges": [
@@ -173,7 +173,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 137,
+      "count": 138,
       "pct": 6.9
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "CCCD",
       "count": 96,
-      "pct": 10.8,
+      "pct": 10.7,
       "label": "Cowlitz County Corrections"
     },
     {
       "name": "DOC",
-      "count": 56,
-      "pct": 6.3,
+      "count": 57,
+      "pct": 6.4,
       "label": "Dept. of Corrections"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 115,
+      "count": 116,
       "pct": 5.8
     },
     {
@@ -383,19 +383,19 @@
     {
       "name": "OTHER - OUT OF COUNTY",
       "count": 11,
-      "pct": 0.6
+      "pct": 0.5
     }
   ],
   "housingUnits": [
     {
       "name": "A",
       "count": 40,
-      "pct": 22.5
+      "pct": 22.3
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 16.9
+      "pct": 16.8
     },
     {
       "name": "C",
@@ -405,7 +405,7 @@
     {
       "name": "D",
       "count": 9,
-      "pct": 5.1
+      "pct": 5
     },
     {
       "name": "E",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 30,
-      "pct": 16.9
+      "pct": 16.8
     },
     {
       "name": "H",
@@ -429,17 +429,17 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.7
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.9
+      "pct": 7.8
     }
   ],
   "stay": {
-    "releasedCount": 720,
+    "releasedCount": 719,
     "medianDays": 2,
     "meanDays": 12.8,
     "buckets": [
@@ -457,7 +457,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 146
+        "count": 145
       },
       {
         "label": "1–3 months",
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 17.8,
+    "currentMedianDaysHeld": 17.6,
     "currentLongestDaysHeld": 539.9
   },
   "bond": {
     "withBond": 121,
-    "noBond": 57,
+    "noBond": 59,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4128950

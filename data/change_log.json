@@ -1,5 +1,31 @@
 [
   {
+    "id": "322078-20261203131848",
+    "inmateNumber": "322078",
+    "name": "CLEVELAND, JAMES JAVON",
+    "bookedAt": "2026-12-03T13:18:48",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-03T13:21:43",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2610006508",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T13:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "91424-20261203110358",
     "inmateNumber": "91424",
     "name": "MCKENNA, KENDRA MICHELLE",
@@ -318,7 +344,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0280049",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -344,10 +370,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0665210",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -355,10 +381,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0863074",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -5372,7 +5398,7 @@
     "inmateNumber": "32626",
     "name": "JOHNSON, DENNIS KEVIN",
     "bookedAt": "2026-11-21T06:21:55",
-    "location": "D11",
+    "location": "INTAKE H5",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -5388,9 +5414,9 @@
         "bondAmount": null
       }
     ],
-    "status": "released",
+    "status": "in_custody",
     "firstSeen": "2026-11-21T06:55:15",
-    "releasedAt": "2026-12-03T13:35:21",
+    "releasedAt": null,
     "baseline": false
   },
   {
