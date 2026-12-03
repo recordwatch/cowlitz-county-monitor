@@ -23592,15 +23592,15 @@
         "bondAmount": null
       },
       {
-        "description": "POSS W/INTENT",
+        "description": "CONSPIRE/ATTEMPT TO VUCSA",
         "offenseDate": "2026-10-16T00:45:06",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610068308",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "Secured",
-        "bondAmount": 100000
+        "bondAmount": null
       },
       {
         "description": "CONSPIRE/ATTEMPT TO VUCSA",
@@ -23608,9 +23608,9 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610068308",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "SUPR",
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       },
       {
