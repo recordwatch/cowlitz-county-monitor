@@ -115,7 +115,7 @@
     "inmateNumber": "287743",
     "name": "ALBERT, AJ",
     "bookedAt": "2026-12-02T15:29:20",
-    "location": "B25",
+    "location": "B24",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -14244,7 +14244,7 @@
     "inmateNumber": "359576",
     "name": "CONNER, JOHN LUCKY MICHAEL",
     "bookedAt": "2026-11-04T12:35:58",
-    "location": "B23",
+    "location": "B25",
     "arrestingAgency": "LVPD",
     "bondTotal": 25000,
     "charges": [
