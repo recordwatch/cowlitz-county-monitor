@@ -1,5 +1,19 @@
 [
   {
+    "id": "352976-20261203145655",
+    "inmateNumber": "352976",
+    "name": "RADMACHER, WINTER MARIE",
+    "bookedAt": "2026-12-03T14:56:55",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T15:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "26963-20261203143842",
     "inmateNumber": "26963",
     "name": "BATCHELOR KUBACKI, JARED DANTE",
@@ -16,7 +30,7 @@
         "warrantNumber": "5A0549011",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       }
     ],
@@ -571,7 +585,7 @@
     "inmateNumber": "118115",
     "name": "MCELROY, JAMIE SENBAD",
     "bookedAt": "2026-12-02T08:42:41",
-    "location": "INTAKE H7",
+    "location": "C12",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -2500,7 +2514,7 @@
     "inmateNumber": "211058",
     "name": "COX, ANTHONY LEON",
     "bookedAt": "2026-11-28T10:00:00",
-    "location": "G-G38",
+    "location": "G-G27",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -8661,7 +8675,7 @@
     "inmateNumber": "33020",
     "name": "WOODS, JASON CLYDE",
     "bookedAt": "2026-11-16T20:00:23",
-    "location": "G-G27",
+    "location": "G-G47",
     "arrestingAgency": "CCSO",
     "bondTotal": 2000,
     "charges": [
@@ -10282,7 +10296,7 @@
     "inmateNumber": "29621",
     "name": "KROLL, SHIRA AUDREY",
     "bookedAt": "2026-11-12T15:51:28",
-    "location": "E10",
+    "location": "E20",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
