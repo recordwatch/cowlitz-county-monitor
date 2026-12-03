@@ -1,5 +1,57 @@
 [
   {
+    "id": "362316-20261203001200",
+    "inmateNumber": "362316",
+    "name": "FOLETT, TARISA MARIE",
+    "bookedAt": "2026-12-03T00:12:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-03T00:20:39",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0448830",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T00:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "11408-20261203000811",
+    "inmateNumber": "11408",
+    "name": "HAWN, JOHNNY LEE",
+    "bookedAt": "2026-12-03T00:08:11",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-03T00:18:46",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0448831",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T00:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "163920-20261202161719",
     "inmateNumber": "163920",
     "name": "CLARK, TYRICK JAMES",
