@@ -121,7 +121,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "RESISTING ARREST",
@@ -132,7 +132,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -4243,7 +4243,7 @@
     "inmateNumber": "362083",
     "name": "BULLINGTON, MICHAEL DON C",
     "bookedAt": "2026-11-23T10:47:24",
-    "location": "A15",
+    "location": "A14",
     "arrestingAgency": "LVPD",
     "bondTotal": 35000,
     "charges": [
