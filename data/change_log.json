@@ -1998,7 +1998,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 2500
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW USE PUBLIC",
