@@ -7584,7 +7584,7 @@
     "inmateNumber": "11991",
     "name": "CLARK, JEREMY ALEN",
     "bookedAt": "2026-11-18T00:07:53",
-    "location": "A14",
+    "location": "B20",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
@@ -8420,7 +8420,7 @@
     "inmateNumber": "37041",
     "name": "FANCHER, RYAN CHRISTOPHER",
     "bookedAt": "2026-11-16T23:31:35",
-    "location": "A12",
+    "location": "A13",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -19310,7 +19310,7 @@
     "inmateNumber": "35776",
     "name": "REID, SAMUEL BRYCE",
     "bookedAt": "2026-10-25T08:09:44",
-    "location": "A14",
+    "location": "B20",
     "arrestingAgency": "KEPD",
     "bondTotal": 20000,
     "charges": [
