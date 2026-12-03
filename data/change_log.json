@@ -1,10 +1,50 @@
 [
   {
+    "id": "21031-20261203100347",
+    "inmateNumber": "21031",
+    "name": "PETITT, RONNIE DEAN",
+    "bookedAt": "2026-12-03T10:03:47",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-03T10:06:30",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0192931",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T10:35:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "34208-20261203095912",
+    "inmateNumber": "34208",
+    "name": "CHAMP, JOSHUA JAMES",
+    "bookedAt": "2026-12-03T09:59:12",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T10:35:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "165402-20261203092142",
     "inmateNumber": "165402",
     "name": "WATT, ARIEL IRENE",
     "bookedAt": "2026-12-03T09:21:42",
-    "location": "D24",
+    "location": "D23",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
@@ -477,10 +517,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395346",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -975,9 +1015,9 @@
         "bondAmount": 2000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T12:55:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T10:35:21",
     "baseline": false
   },
   {
