@@ -93,7 +93,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0448832",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -104,7 +104,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0448832",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -130,7 +130,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0448830",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -156,7 +156,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0448831",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -182,7 +182,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0254555",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -193,7 +193,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0405468",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -219,7 +219,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0614792",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 2500
       },
@@ -230,7 +230,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0614792",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -241,7 +241,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0614792",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -267,7 +267,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2410054108",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -293,7 +293,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0280049",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -319,7 +319,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0665210",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -330,7 +330,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0863074",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -356,7 +356,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2410071808",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
