@@ -32,6 +32,49 @@ function writeJSON(file, data) {
   fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
 }
 
+// Booking times are stored as "YYYY-MM-DDTHH:MM:SS" (Pacific local).
+const VALID_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
+
+// One-time repair of bookings split in two before the inmate-number match
+// existed: the county corrected the booking time, so the old record was
+// released (falsely) and a duplicate was booked in the same run. Each pair is
+// merged into the original record: earliest firstSeen and baseline from the
+// original; booking time, status, release, charges and location from the
+// corrected one. The duplicate row is removed. Runs every time but only acts
+// while both rows exist and still look like a split, so it's safe to repeat.
+// Pairs: [original id, duplicate id], found by audit on 2026-12-02.
+const SPLIT_BOOKINGS = [
+  ['30681-20261130193923', '30681-20261130190000'],
+  ['102249-20261128103105', '102249-20261128100000'],
+];
+
+function repairCorrectedBookings(log) {
+  for (const [origId, dupId] of SPLIT_BOOKINGS) {
+    const orig = log.find(e => e.id === origId);
+    const dup = log.find(e => e.id === dupId);
+    if (!orig || !dup) continue;
+    const looksSplit = orig.inmateNumber === dup.inmateNumber &&
+      orig.status === 'released' && orig.releasedAt === dup.firstSeen &&
+      dup.bookedAt < orig.firstSeen;
+    if (!looksSplit) {
+      console.error(`  REPAIR SKIPPED: ${origId} / ${dupId} no longer look like one booking split in two`);
+      continue;
+    }
+    Object.assign(orig, {
+      name: dup.name,
+      bookedAt: dup.bookedAt,
+      location: dup.location,
+      arrestingAgency: dup.arrestingAgency || orig.arrestingAgency,
+      bondTotal: dup.bondTotal ?? orig.bondTotal,
+      charges: dup.charges.length ? dup.charges : orig.charges,
+      status: dup.status,
+      releasedAt: dup.releasedAt,
+    });
+    log.splice(log.indexOf(dup), 1);
+    console.log(`  REPAIRED: merged ${dupId} into ${origId} (corrected booking time, false release removed)`);
+  }
+}
+
 async function run() {
   const now = nowLocalIso();
   console.log(`[${now}] Running scrape...`);
@@ -49,8 +92,19 @@ async function run() {
     process.exit(1);
   }
 
+  repairCorrectedBookings(log);
+
+  // When the previous run finished. A booking time at or before it was already
+  // on the page last run, so a changed time on a known person is a correction.
+  const prevRunAt = readJSON(STATUS_FILE, {}).lastUpdated || null;
+
   const byId = new Map(log.map(e => [e.id, e]));
   const wasInCustody = log.filter(e => e.status === 'in_custody');
+  // The inmate number is per person and a person has one open booking, so
+  // people already in custody are also matched by number. Otherwise a booking
+  // time the county corrects changes the id and logs a false release plus a
+  // duplicate booking (happened 2026-11-28 and 2026-12-01).
+  const inCustodyByNumber = new Map(wasInCustody.map(e => [e.inmateNumber, e]));
 
   if (inmates.length === 0 || (wasInCustody.length > 20 && inmates.length < wasInCustody.length * MIN_ROSTER_RATIO)) {
     console.error(`Got ${inmates.length} inmates (expected ~${wasInCustody.length}) — skipping diff to avoid false releases.`);
@@ -61,10 +115,28 @@ async function run() {
   let newCount = 0;
 
   for (const inmate of inmates) {
-    if (currentIds.has(inmate.id)) continue;
-    currentIds.add(inmate.id);
+    let existing = byId.get(inmate.id);
+    if (!existing) {
+      const open = inCustodyByNumber.get(inmate.inmateNumber);
+      if (open && !VALID_TIME.test(inmate.bookedAt || '')) {
+        // A blank or unparseable time is not evidence of a new booking: keep
+        // the booking we have and its last good time.
+        console.log(`  BOOKING TIME UNREADABLE: ${inmate.inmateNumber} shows ${JSON.stringify(inmate.bookedAt)}; keeping ${open.bookedAt}`);
+        existing = open;
+      } else if (open && prevRunAt && inmate.bookedAt <= prevRunAt) {
+        // Same person, a time that was already past at our last run: the
+        // county corrected the booking we already have. A time after our last
+        // run means they were released and booked again in between, so that
+        // falls through to a new booking (and the old one is released below).
+        console.log(`  BOOKING TIME CORRECTED: ${inmate.inmateNumber} ${open.bookedAt} -> ${inmate.bookedAt}`);
+        open.bookedAt = inmate.bookedAt;
+        existing = open;
+      }
+    }
+    const key = existing ? existing.id : inmate.id;
+    if (currentIds.has(key)) continue;
+    currentIds.add(key);
 
-    const existing = byId.get(inmate.id);
     if (!existing) {
       console.log(`  NEW: ${inmate.name} (${inmate.inmateNumber})`);
       const entry = {

@@ -20,6 +20,14 @@ and cell; each inmate's profile and charges sit in a hidden modal
 ## Key facts / gotchas
 - The roster's "Number" is a **per-person** inmate number, reused across
   bookings. A booking's `id` is `<inmateNumber>-<bookedAt digits>`.
+- The county sometimes corrects a booking time after posting it. People
+  already in custody are also matched by inmate number: a new time at or
+  before the previous run (`status.json` `lastUpdated`) updates `bookedAt` in
+  place (the `id` keeps the original time); a time after it is a new booking
+  and the old one is released. A blank or unparseable time keeps the booking
+  and its last good time. Before this (fixed 2026-12-03) a correction logged a
+  false release plus a duplicate; the two cases are merged by
+  `repairCorrectedBookings()` in `scrape.js`.
 - No release feed exists. `releasedAt` = the scrape where the person first
   went missing, so it's accurate to ~30 min (one run interval).
 - No demographics (age/sex/race/height) are published.
