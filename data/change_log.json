@@ -41,7 +41,7 @@
     "inmateNumber": "205466",
     "name": "HANSEN, JORDAN HENRY RUSSELL",
     "bookedAt": "2026-12-02T15:57:41",
-    "location": "B23",
+    "location": "B25",
     "arrestingAgency": "DFW",
     "bondTotal": 2500,
     "charges": [
@@ -1411,7 +1411,7 @@
     "inmateNumber": "25969",
     "name": "NELSON, BILLY JEAN",
     "bookedAt": "2026-11-30T13:18:45",
-    "location": "G-G01",
+    "location": "G-G06",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -3044,7 +3044,7 @@
     "inmateNumber": "123345",
     "name": "CARSTEN, BLAKE ALLEN",
     "bookedAt": "2026-11-26T08:23:40",
-    "location": "B11",
+    "location": "B10",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -10577,7 +10577,7 @@
     "inmateNumber": "205300",
     "name": "TOMASELLI, JOSEPH BRAYDEN",
     "bookedAt": "2026-11-11T15:15:16",
-    "location": "B12",
+    "location": "B10",
     "arrestingAgency": "LVPD",
     "bondTotal": 16000,
     "charges": [
@@ -14244,7 +14244,7 @@
     "inmateNumber": "359576",
     "name": "CONNER, JOHN LUCKY MICHAEL",
     "bookedAt": "2026-11-04T12:35:58",
-    "location": "B25",
+    "location": "B23",
     "arrestingAgency": "LVPD",
     "bondTotal": 25000,
     "charges": [
