@@ -4,7 +4,7 @@
     "inmateNumber": "322078",
     "name": "CLEVELAND, JAMES JAVON",
     "bookedAt": "2026-12-03T13:18:48",
-    "location": "1-PENDING BOOKING",
+    "location": "B12",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -207,10 +207,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0448831",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -432,7 +432,7 @@
         "offenseDate": "2026-12-02T12:57:09",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610077108",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
@@ -443,7 +443,7 @@
         "offenseDate": "2026-12-02T12:58:23",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610077108",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
@@ -454,7 +454,7 @@
         "offenseDate": "2026-12-02T12:57:53",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610077108",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
@@ -473,7 +473,7 @@
     "bookedAt": "2026-12-02T10:49:52",
     "location": "C23",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -483,8 +483,8 @@
         "warrantNumber": "2610066508",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -6295,7 +6295,7 @@
     "bookedAt": "2026-11-20T04:52:06",
     "location": "A11",
     "arrestingAgency": "WSP",
-    "bondTotal": 4000,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "DUI",
@@ -6314,10 +6314,10 @@
         "arrestingAgency": "WSP",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0494654",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
