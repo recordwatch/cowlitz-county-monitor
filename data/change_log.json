@@ -275,7 +275,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0437470",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -286,7 +286,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0437471",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -312,7 +312,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0105159",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 2000
       },
@@ -323,7 +323,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0105159",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -334,7 +334,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0377340",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -345,7 +345,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0427143",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -356,7 +356,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0427143",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -27100,7 +27100,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0431685",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": null
