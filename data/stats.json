@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T21:15:25",
+  "generatedAt": "2026-12-03T21:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 909,
-    "bookingsObserved": 743,
+    "bookingsTracked": 911,
+    "bookingsObserved": 745,
     "releasesObserved": 726,
-    "inCustody": 183,
-    "uniquePeople": 814
+    "inCustody": 185,
+    "uniquePeople": 816
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 18,
+      "booked": 20,
       "released": 19
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "DUI",
-      "count": 130,
+      "count": 131,
       "pct": 6.5
     },
     {
@@ -232,13 +232,13 @@
       "pct": 1.2
     },
     {
-      "name": "CRIM TRESPASS 1ST",
+      "name": "RECKLESS DRIVING",
       "count": 23,
       "pct": 1.1
     },
     {
-      "name": "RECKLESS DRIVING",
-      "count": 22,
+      "name": "CRIM TRESPASS 1ST",
+      "count": 23,
       "pct": 1.1
     },
     {
@@ -327,17 +327,17 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 612,
+      "count": 613,
       "pct": 30.4
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 573,
-      "pct": 28.5
+      "pct": 28.4
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 270,
+      "count": 271,
       "pct": 13.4
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 42,
-      "pct": 23.3
+      "pct": 23.1
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 16.7
+      "count": 31,
+      "pct": 17
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.1
+      "pct": 11
     },
     {
       "name": "D",
@@ -410,17 +410,17 @@
     {
       "name": "E",
       "count": 27,
-      "pct": 15
+      "pct": 14.8
     },
     {
       "name": "F",
       "count": 5,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "G",
       "count": 29,
-      "pct": 16.1
+      "pct": 15.9
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 1,
-      "pct": 0.6
+      "count": 2,
+      "pct": 1.1
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.8
+      "pct": 7.7
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 17.4,
+    "currentMedianDaysHeld": 17.3,
     "currentLongestDaysHeld": 540.2
   },
   "bond": {
     "withBond": 122,
-    "noBond": 61,
+    "noBond": 63,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4169450
