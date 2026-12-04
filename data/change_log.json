@@ -1349,7 +1349,7 @@
     "inmateNumber": "293948",
     "name": "MATTSON, TAMMY LEE",
     "bookedAt": "2026-12-01T13:17:18",
-    "location": "INTAKE H8",
+    "location": "D23",
     "arrestingAgency": "KEPD",
     "bondTotal": 4000,
     "charges": [
@@ -4362,7 +4362,7 @@
     "inmateNumber": "352673",
     "name": "COONROD, ZACHARY LEE",
     "bookedAt": "2026-11-24T09:02:09",
-    "location": "G-G11",
+    "location": "G-G12",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -5136,7 +5136,7 @@
     "inmateNumber": "341775",
     "name": "ALEX, CARLOS AKININO",
     "bookedAt": "2026-11-22T00:28:18",
-    "location": "G-G09",
+    "location": "G-G14",
     "arrestingAgency": "LVPD",
     "bondTotal": 600,
     "charges": [
