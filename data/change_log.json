@@ -1,5 +1,42 @@
 [
   {
+    "id": "361606-20261203160903",
+    "inmateNumber": "361606",
+    "name": "SPLAINE, JUSTIN TYLOR",
+    "bookedAt": "2026-12-03T16:09:03",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WDPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-03T16:14:32",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0437470",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION DISTANCE",
+        "offenseDate": "2026-12-03T16:13:01",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0437471",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T16:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "2614-20261203152924",
     "inmateNumber": "2614",
     "name": "MITCHELL, BILLY RAY",
@@ -135,7 +172,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -400,7 +437,7 @@
     "inmateNumber": "56850",
     "name": "GARHART, JORDAN JACOB WALLACE",
     "bookedAt": "2026-12-02T15:41:37",
-    "location": "A16",
+    "location": "A15",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
