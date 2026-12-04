@@ -2893,7 +2893,7 @@
     "inmateNumber": "347416",
     "name": "LOPEZ RAMOS, ERIN ORLANDO",
     "bookedAt": "2026-11-28T12:18:37",
-    "location": "G-G15",
+    "location": "G-G30",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -4592,7 +4592,7 @@
     "inmateNumber": "316417",
     "name": "BLAKE, BRETT RYAN",
     "bookedAt": "2026-11-23T16:29:19",
-    "location": "A16",
+    "location": "G-G36",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
@@ -4777,7 +4777,7 @@
     "inmateNumber": "362083",
     "name": "BULLINGTON, MICHAEL DON C",
     "bookedAt": "2026-11-23T10:47:24",
-    "location": "A14",
+    "location": "G-G38",
     "arrestingAgency": "LVPD",
     "bondTotal": 35000,
     "charges": [
@@ -14663,7 +14663,7 @@
     "inmateNumber": "359486",
     "name": "MAYER, BRIAN ALLAN",
     "bookedAt": "2026-11-05T00:37:04",
-    "location": "A24",
+    "location": "A20",
     "arrestingAgency": "CCSO",
     "bondTotal": 75000,
     "charges": [
