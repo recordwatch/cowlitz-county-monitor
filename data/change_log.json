@@ -7409,6 +7409,17 @@
     "bondTotal": null,
     "charges": [
       {
+        "description": "FUGITIVE FRM JUSTICE",
+        "offenseDate": "2026-12-03T17:43:22",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-11-18T22:23:14",
         "arrestingAgency": "KEPD",

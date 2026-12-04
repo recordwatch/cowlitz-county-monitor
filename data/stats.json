@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:55:18",
+  "generatedAt": "2026-12-03T18:15:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 906,
@@ -332,8 +332,8 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 572,
-      "pct": 28.5
+      "count": 573,
+      "pct": 28.6
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -469,7 +469,7 @@
       }
     ],
     "currentMedianDaysHeld": 17.8,
-    "currentLongestDaysHeld": 540
+    "currentLongestDaysHeld": 540.1
   },
   "bond": {
     "withBond": 119,
