@@ -5,9 +5,21 @@
     "name": "HARRINGTON, MARK WILLIAM",
     "bookedAt": "2026-12-03T20:30:35",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-03T21:22:40",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T21:35:17",
     "releasedAt": null,
@@ -96,7 +108,7 @@
     "inmateNumber": "126195",
     "name": "MOE, BRANDON JAMES",
     "bookedAt": "2026-12-03T19:00:00",
-    "location": "1-PENDING BOOKING",
+    "location": "A11",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
