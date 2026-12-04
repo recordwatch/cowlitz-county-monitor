@@ -1,5 +1,31 @@
 [
   {
+    "id": "111242-20261204135313",
+    "inmateNumber": "111242",
+    "name": "LEWIS, PERRY LEE",
+    "bookedAt": "2026-12-04T13:53:13",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-04T13:56:05",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "011008878",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T14:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362367-20261204122028",
     "inmateNumber": "362367",
     "name": "HANKS, DAVID GLEN",
