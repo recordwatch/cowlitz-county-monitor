@@ -170,7 +170,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "5A0363830",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -195,8 +195,8 @@
         "offenseDate": "2026-12-03T20:10:56",
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "5a0422232",
-        "disposition": null,
+        "warrantNumber": "5A0422232",
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -381,7 +381,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610047708",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -6631,7 +6631,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "A14",
+    "location": "A15",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
@@ -17837,7 +17837,7 @@
     "inmateNumber": "122933",
     "name": "KNIGHT, TYSON MICHAEL",
     "bookedAt": "2026-10-29T21:18:35",
-    "location": "A15",
+    "location": "A14",
     "arrestingAgency": "CRPD",
     "bondTotal": 2500,
     "charges": [
