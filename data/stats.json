@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T17:15:17",
+  "generatedAt": "2026-12-03T17:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 904,
-    "bookingsObserved": 738,
+    "bookingsTracked": 905,
+    "bookingsObserved": 739,
     "releasesObserved": 726,
-    "inCustody": 178,
-    "uniquePeople": 809
+    "inCustody": 179,
+    "uniquePeople": 810
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 13,
+      "booked": 14,
       "released": 19
     }
   ],
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 41,
-      "pct": 23.7
+      "pct": 23.6
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 15.6
+      "count": 28,
+      "pct": 16.1
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.6
+      "pct": 11.5
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 24,
-      "pct": 13.9
+      "pct": 13.8
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "H",
@@ -430,12 +430,12 @@
     {
       "name": "INTAKE",
       "count": 2,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 8.1
+      "pct": 8
     }
   ],
   "stay": {
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 119,
-    "noBond": 59,
+    "noBond": 60,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4163950

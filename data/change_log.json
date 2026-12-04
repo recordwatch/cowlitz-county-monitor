@@ -1,5 +1,19 @@
 [
   {
+    "id": "362337-20261203165833",
+    "inmateNumber": "362337",
+    "name": "FRENCH, BARI KATHERINE",
+    "bookedAt": "2026-12-03T16:58:33",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T17:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "361606-20261203160903",
     "inmateNumber": "361606",
     "name": "SPLAINE, JUSTIN TYLOR",
@@ -107,7 +121,7 @@
     "inmateNumber": "26963",
     "name": "BATCHELOR KUBACKI, JARED DANTE",
     "bookedAt": "2026-12-03T14:38:42",
-    "location": "1-PENDING BOOKING",
+    "location": "B21",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
