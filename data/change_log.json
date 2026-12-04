@@ -4,10 +4,22 @@
     "inmateNumber": "362367",
     "name": "HANKS, DAVID GLEN",
     "bookedAt": "2026-12-04T12:20:28",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "location": "A26",
+    "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-04T12:26:04",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "CR35216251",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-04T12:55:18",
     "releasedAt": null,
@@ -4595,7 +4607,7 @@
     "inmateNumber": "312532",
     "name": "PORTER, KENTON DAVID",
     "bookedAt": "2026-11-23T12:50:28",
-    "location": "A14",
+    "location": "C12",
     "arrestingAgency": "WDPD",
     "bondTotal": 8500,
     "charges": [
