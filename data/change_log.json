@@ -1,5 +1,31 @@
 [
   {
+    "id": "238081-20261204001740",
+    "inmateNumber": "238081",
+    "name": "REINDERS, MAKENZIE JEAN",
+    "bookedAt": "2026-12-04T00:17:40",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-04T00:21:18",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00887295",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T00:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "204275-20261203234721",
     "inmateNumber": "204275",
     "name": "GILSTRAP, PAUL TYSON",

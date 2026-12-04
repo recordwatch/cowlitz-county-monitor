@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T00:35:20",
+  "generatedAt": "2026-12-04T00:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 912,
-    "bookingsObserved": 746,
+    "bookingsTracked": 913,
+    "bookingsObserved": 747,
     "releasesObserved": 726,
-    "inCustody": 186,
-    "uniquePeople": 817
+    "inCustody": 187,
+    "uniquePeople": 818
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -177,14 +177,14 @@
       "pct": 6.8
     },
     {
-      "name": "THEFT 3RD DEG",
+      "name": "DUI",
       "count": 133,
       "pct": 6.6
     },
     {
-      "name": "DUI",
-      "count": 132,
-      "pct": 6.5
+      "name": "THEFT 3RD DEG",
+      "count": 133,
+      "pct": 6.6
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 44,
-      "pct": 4.9,
+      "count": 45,
+      "pct": 5,
       "label": "Washington State Patrol"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 272,
+      "count": 273,
       "pct": 13.5
     },
     {
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 17.4,
+    "currentMedianDaysHeld": 17.3,
     "currentLongestDaysHeld": 540.3
   },
   "bond": {
     "withBond": 124,
-    "noBond": 62,
+    "noBond": 63,
     "medianBond": 3750,
     "maxBond": 500000,
     "totalBond": 4170950
