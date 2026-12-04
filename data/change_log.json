@@ -1,13 +1,53 @@
 [
   {
+    "id": "2614-20261203152924",
+    "inmateNumber": "2614",
+    "name": "MITCHELL, BILLY RAY",
+    "bookedAt": "2026-12-03T15:29:24",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T16:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "27567-20261203150946",
+    "inmateNumber": "27567",
+    "name": "HARPER, RICKY LEE",
+    "bookedAt": "2026-12-03T15:09:46",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T16:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "352976-20261203145655",
     "inmateNumber": "352976",
     "name": "RADMACHER, WINTER MARIE",
     "bookedAt": "2026-12-03T14:56:55",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-03T15:45:41",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0379458",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T15:35:19",
     "releasedAt": null,
@@ -253,9 +293,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T00:55:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T16:15:20",
     "baseline": false
   },
   {
@@ -338,9 +378,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T16:55:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T16:15:20",
     "baseline": false
   },
   {
@@ -390,9 +430,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T16:55:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T16:15:20",
     "baseline": false
   },
   {
@@ -427,9 +467,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T16:55:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T16:15:20",
     "baseline": false
   },
   {
@@ -463,7 +503,7 @@
     "inmateNumber": "362288",
     "name": "PURSE, JUSTIN DAVID",
     "bookedAt": "2026-12-02T11:54:42",
-    "location": "INTAKE H1",
+    "location": "C12",
     "arrestingAgency": "LVPD",
     "bondTotal": 25000,
     "charges": [
@@ -4543,9 +4583,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-23T00:35:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T16:15:20",
     "baseline": false
   },
   {
@@ -17521,7 +17561,7 @@
     "inmateNumber": "8501",
     "name": "JONES, NATHANIEL NED",
     "bookedAt": "2026-10-29T12:57:05",
-    "location": "D13",
+    "location": "D12",
     "arrestingAgency": "CCSO",
     "bondTotal": 3500,
     "charges": [
@@ -31994,7 +32034,7 @@
     "inmateNumber": "4131",
     "name": "WATSON, DEANA CORTERA",
     "bookedAt": "2026-08-30T10:07:47",
-    "location": "D12",
+    "location": "D13",
     "arrestingAgency": "CCSO",
     "bondTotal": 7000,
     "charges": [
