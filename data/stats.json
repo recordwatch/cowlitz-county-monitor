@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:15:19",
+  "generatedAt": "2026-12-04T02:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 914,
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 133,
+      "count": 134,
       "pct": 6.6
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 348,
+      "count": 349,
       "pct": 38.4,
       "label": "Longview Police"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 614,
+      "count": 615,
       "pct": 30.4
     },
     {
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 43,
-      "pct": 23
+      "pct": 22.9
     },
     {
       "name": "B",
       "count": 31,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "C",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 28,
-      "pct": 15
+      "pct": 14.9
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 15.5
+      "pct": 15.4
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.6
+      "count": 4,
+      "pct": 2.1
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.5
+      "pct": 7.4
     }
   ],
   "stay": {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 540.4
   },
   "bond": {
-    "withBond": 124,
-    "noBond": 64,
-    "medianBond": 3750,
+    "withBond": 125,
+    "noBond": 63,
+    "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4170950
+    "totalBond": 4171950
   },
   "chargesPerBooking": 2.2
 }
