@@ -1,5 +1,19 @@
 [
   {
+    "id": "362367-20261204122028",
+    "inmateNumber": "362367",
+    "name": "HANKS, DAVID GLEN",
+    "bookedAt": "2026-12-04T12:20:28",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T12:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "101436-20261204014230",
     "inmateNumber": "101436",
     "name": "BROWN, HARRY LEE Jr",
@@ -46,9 +60,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T00:55:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T12:55:18",
     "baseline": false
   },
   {
@@ -72,9 +86,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T00:35:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T12:55:18",
     "baseline": false
   },
   {
