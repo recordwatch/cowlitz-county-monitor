@@ -1,5 +1,19 @@
 [
   {
+    "id": "344723-20261203190000",
+    "inmateNumber": "344723",
+    "name": "SINCLAIR, ZANE GORDON",
+    "bookedAt": "2026-12-03T19:00:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T20:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362338-20261203171100",
     "inmateNumber": "362338",
     "name": "RAITANO, SHANE LEE",
@@ -56,7 +70,7 @@
     "inmateNumber": "361606",
     "name": "SPLAINE, JUSTIN TYLOR",
     "bookedAt": "2026-12-03T16:09:03",
-    "location": "INTAKE H3",
+    "location": "F10",
     "arrestingAgency": "WDPD",
     "bondTotal": 1500,
     "charges": [
@@ -93,7 +107,7 @@
     "inmateNumber": "2614",
     "name": "MITCHELL, BILLY RAY",
     "bookedAt": "2026-12-03T15:29:24",
-    "location": "B21",
+    "location": "A11",
     "arrestingAgency": "KEPD",
     "bondTotal": 3500,
     "charges": [
@@ -163,7 +177,7 @@
     "inmateNumber": "27567",
     "name": "HARPER, RICKY LEE",
     "bookedAt": "2026-12-03T15:09:46",
-    "location": "B21",
+    "location": "B20",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -408,7 +422,7 @@
     "inmateNumber": "362316",
     "name": "FOLLET, TARISA MARIE",
     "bookedAt": "2026-12-03T00:12:00",
-    "location": "INTAKE H6",
+    "location": "E11",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
