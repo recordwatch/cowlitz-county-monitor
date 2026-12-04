@@ -4,20 +4,20 @@
     "inmateNumber": "95686",
     "name": "HARRINGTON, MARK WILLIAM",
     "bookedAt": "2026-12-03T20:30:35",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DUI",
         "offenseDate": "2026-12-03T21:22:40",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": null,
+        "warrantNumber": "6a0439152",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -30,7 +30,7 @@
     "inmateNumber": "337219",
     "name": "SMITH, ALAIA RAVEN",
     "bookedAt": "2026-12-03T20:24:08",
-    "location": "INTAKE H8",
+    "location": "E14",
     "arrestingAgency": null,
     "bondTotal": null,
     "charges": [
@@ -56,7 +56,7 @@
     "inmateNumber": "237456",
     "name": "WHITE, DONNY E",
     "bookedAt": "2026-12-03T20:15:53",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "WSP",
     "bondTotal": null,
     "charges": [
@@ -64,11 +64,11 @@
         "description": "DUI",
         "offenseDate": "2026-12-03T20:21:49",
         "arrestingAgency": "WSP",
-        "court": null,
-        "warrantNumber": null,
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00995433",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       }
     ],
@@ -1349,7 +1349,7 @@
     "inmateNumber": "293948",
     "name": "MATTSON, TAMMY LEE",
     "bookedAt": "2026-12-01T13:17:18",
-    "location": "E14",
+    "location": "INTAKE H8",
     "arrestingAgency": "KEPD",
     "bondTotal": 4000,
     "charges": [
