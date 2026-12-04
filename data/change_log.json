@@ -1,11 +1,25 @@
 [
   {
+    "id": "362338-20261203171100",
+    "inmateNumber": "362338",
+    "name": "RAITANO, SHANE LEE",
+    "bookedAt": "2026-12-03T17:11:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T17:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362337-20261203165833",
     "inmateNumber": "362337",
     "name": "FRENCH, BARI KATHERINE",
     "bookedAt": "2026-12-03T16:58:33",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
