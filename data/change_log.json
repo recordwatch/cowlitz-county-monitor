@@ -118,7 +118,7 @@
         "arrestingAgency": null,
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0247732",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -3476,9 +3476,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-26T21:15:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T09:15:22",
     "baseline": false
   },
   {
