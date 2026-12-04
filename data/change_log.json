@@ -1,5 +1,19 @@
 [
   {
+    "id": "9611-20261204144608",
+    "inmateNumber": "9611",
+    "name": "ATKINSON, KEVIN WAYNE",
+    "bookedAt": "2026-12-04T14:46:08",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T15:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "111242-20261204135313",
     "inmateNumber": "111242",
     "name": "LEWIS, PERRY LEE",
@@ -1639,9 +1653,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T08:25:12",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T15:35:17",
     "baseline": false
   },
   {
@@ -5137,9 +5151,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-22T18:55:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T15:35:17",
     "baseline": false
   },
   {
@@ -7445,9 +7459,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-19T12:15:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T15:35:17",
     "baseline": false
   },
   {
