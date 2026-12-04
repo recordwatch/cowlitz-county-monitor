@@ -1,10 +1,24 @@
 [
   {
+    "id": "101436-20261204014230",
+    "inmateNumber": "101436",
+    "name": "BROWN, HARRY LEE JR",
+    "bookedAt": "2026-12-04T01:42:30",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T02:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "238081-20261204001740",
     "inmateNumber": "238081",
     "name": "REINDERS, MAKENZIE JEAN",
     "bookedAt": "2026-12-04T00:17:40",
-    "location": "1-PENDING BOOKING",
+    "location": "E20",
     "arrestingAgency": "WSP",
     "bondTotal": null,
     "charges": [
