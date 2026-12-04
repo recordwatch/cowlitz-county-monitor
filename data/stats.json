@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T00:15:20",
+  "generatedAt": "2026-12-04T00:35:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 911,
-    "bookingsObserved": 745,
+    "bookingsTracked": 912,
+    "bookingsObserved": 746,
     "releasesObserved": 726,
-    "inCustody": 185,
-    "uniquePeople": 816
+    "inCustody": 186,
+    "uniquePeople": 817
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 20,
+      "booked": 21,
       "released": 19
     },
     {
@@ -217,14 +217,14 @@
       "pct": 2.1
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "CRIM TRESPASS 2ND",
       "count": 38,
       "pct": 1.9
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 37,
-      "pct": 1.8
+      "name": "RESISTING ARREST",
+      "count": 38,
+      "pct": 1.9
     },
     {
       "name": "FELONY HARASSMENT",
@@ -266,19 +266,19 @@
     {
       "name": "LVPD",
       "count": 348,
-      "pct": 38.5,
+      "pct": 38.4,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 168,
-      "pct": 18.6,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 128,
-      "pct": 14.1,
+      "count": 129,
+      "pct": 14.2,
       "label": "Kelso Police"
     },
     {
@@ -342,13 +342,13 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 264,
+      "count": 265,
       "pct": 13.1
     },
     {
       "name": "DOC COURT",
       "count": 116,
-      "pct": 5.8
+      "pct": 5.7
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 43,
-      "pct": 23.2
+      "pct": 23.1
     },
     {
       "name": "B",
       "count": 31,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "C",
-      "count": 20,
-      "pct": 10.8
+      "count": 21,
+      "pct": 11.3
     },
     {
       "name": "D",
       "count": 9,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "name": "E",
       "count": 27,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "H",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.6
+      "pct": 7.5
     }
   ],
   "stay": {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 540.3
   },
   "bond": {
-    "withBond": 123,
+    "withBond": 124,
     "noBond": 62,
-    "medianBond": 4000,
+    "medianBond": 3750,
     "maxBond": 500000,
-    "totalBond": 4170450
+    "totalBond": 4170950
   },
   "chargesPerBooking": 2.2
 }

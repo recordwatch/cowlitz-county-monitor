@@ -1,5 +1,31 @@
 [
   {
+    "id": "204275-20261203234721",
+    "inmateNumber": "204275",
+    "name": "GILSTRAP, PAUL TYSON",
+    "bookedAt": "2026-12-03T23:47:21",
+    "location": "C11",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-12-03T23:48:52",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0401277",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T00:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "95686-20261203203035",
     "inmateNumber": "95686",
     "name": "HARRINGTON, MARK WILLIAM",
