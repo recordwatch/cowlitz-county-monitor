@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:35:17",
+  "generatedAt": "2026-12-03T18:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 906,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 171,
-      "pct": 8.5
+      "count": 172,
+      "pct": 8.6
     },
     {
       "name": "DOC HOLD",
@@ -178,8 +178,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 131,
-      "pct": 6.5
+      "count": 132,
+      "pct": 6.6
     },
     {
       "name": "DUI",
@@ -327,22 +327,22 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 610,
+      "count": 611,
       "pct": 30.4
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 573,
-      "pct": 28.6
+      "pct": 28.5
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 270,
-      "pct": 13.5
+      "pct": 13.4
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 259,
+      "count": 260,
       "pct": 12.9
     },
     {
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 41,
-      "pct": 23.4
+      "pct": 23.3
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "C",
@@ -405,12 +405,12 @@
     {
       "name": "D",
       "count": 8,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "E",
-      "count": 24,
-      "pct": 13.7
+      "count": 25,
+      "pct": 14.2
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "H",
