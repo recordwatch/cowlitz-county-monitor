@@ -136,7 +136,7 @@
     "bookedAt": "2026-12-03T20:15:53",
     "location": "INTAKE H3",
     "arrestingAgency": "WSP",
-    "bondTotal": null,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "DUI",
@@ -146,8 +146,8 @@
         "warrantNumber": "T00995433",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 3000
       }
     ],
     "status": "in_custody",
