@@ -175,9 +175,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T11:55:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T17:15:17",
     "baseline": false
   },
   {
@@ -8024,7 +8024,7 @@
     "inmateNumber": "358851",
     "name": "LEVAN, MIKHAIL QUINCY",
     "bookedAt": "2026-11-17T20:04:18",
-    "location": "B21",
+    "location": "B22",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -8569,9 +8569,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-17T03:35:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T17:15:17",
     "baseline": false
   },
   {
