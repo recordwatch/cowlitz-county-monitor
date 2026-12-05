@@ -4,10 +4,32 @@
     "inmateNumber": "9611",
     "name": "ATKINSON, KEVIN WAYNE",
     "bookedAt": "2026-12-04T14:46:08",
-    "location": "1-PENDING BOOKING",
+    "location": "A10",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1500,
+    "bondTotal": 3500,
     "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-04T15:24:54",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0402269",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "MAL MISCH 3RD > $50",
+        "offenseDate": "2026-12-04T15:25:50",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0402269",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-04T15:22:59",
@@ -41,7 +63,7 @@
     "inmateNumber": "111242",
     "name": "LEWIS, PERRY LEE",
     "bookedAt": "2026-12-04T13:53:13",
-    "location": "1-PENDING BOOKING",
+    "location": "A26",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -239,9 +261,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T20:55:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T16:15:19",
     "baseline": false
   },
   {
