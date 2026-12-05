@@ -1,5 +1,42 @@
 [
   {
+    "id": "283794-20261205010718",
+    "inmateNumber": "283794",
+    "name": "SHUMWAY, WILLIAM RUSSELL",
+    "bookedAt": "2026-12-05T01:07:18",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-05T01:20:55",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0348216",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "MAKE FALSE STATEMENT",
+        "offenseDate": "2026-12-05T01:21:31",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0348216",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T01:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "98776-20261204232804",
     "inmateNumber": "98776",
     "name": "PARSONS, TREVOR COLLIN",

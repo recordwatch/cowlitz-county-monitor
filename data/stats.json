@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T01:35:16",
+  "generatedAt": "2026-12-05T01:55:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 920,
-    "bookingsObserved": 754,
+    "bookingsTracked": 921,
+    "bookingsObserved": 755,
     "releasesObserved": 747,
-    "inCustody": 173,
-    "uniquePeople": 823
+    "inCustody": 174,
+    "uniquePeople": 824
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 276,
+      "count": 277,
       "pct": 13.6
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 168,
-      "pct": 18.4,
+      "count": 169,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "DOC",
       "count": 59,
-      "pct": 6.5,
+      "pct": 6.4,
       "label": "Dept. of Corrections"
     },
     {
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 276,
-      "pct": 13.6
+      "count": 278,
+      "pct": 13.7
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 21.4,
+    "currentMedianDaysHeld": 20.4,
     "currentLongestDaysHeld": 541.4
   },
   "bond": {
-    "withBond": 118,
+    "withBond": 119,
     "noBond": 55,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4161450
+    "totalBond": 4163450
   },
   "chargesPerBooking": 2.2
 }
