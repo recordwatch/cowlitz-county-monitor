@@ -1,5 +1,31 @@
 [
   {
+    "id": "13803-20261205121821",
+    "inmateNumber": "13803",
+    "name": "WYNN, BROOKE ANN",
+    "bookedAt": "2026-12-05T12:18:21",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-05T12:24:03",
+        "arrestingAgency": "KEPD",
+        "court": null,
+        "warrantNumber": "6A0314731",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T12:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "22700-20261205105330",
     "inmateNumber": "22700",
     "name": "BRECH, ROGER GENE",

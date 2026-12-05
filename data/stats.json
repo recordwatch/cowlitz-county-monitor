@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T12:35:17",
+  "generatedAt": "2026-12-05T12:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 929,
-    "bookingsObserved": 763,
+    "bookingsTracked": 930,
+    "bookingsObserved": 764,
     "releasesObserved": 753,
-    "inCustody": 176,
-    "uniquePeople": 831
+    "inCustody": 177,
+    "uniquePeople": 832
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 9,
+      "booked": 10,
       "released": 6
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 278,
+      "count": 279,
       "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
       "count": 175,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "DUI",
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 130,
-      "pct": 14.1,
+      "count": 131,
+      "pct": 14.2,
       "label": "Kelso Police"
     },
     {
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 19.5,
+    "currentMedianDaysHeld": 19.4,
     "currentLongestDaysHeld": 541.8
   },
   "bond": {
     "withBond": 121,
-    "noBond": 55,
+    "noBond": 56,
     "medianBond": 3500,
     "maxBond": 500000,
     "totalBond": 4166950
