@@ -4,7 +4,7 @@
     "inmateNumber": "22700",
     "name": "BRECH, ROGER GENE",
     "bookedAt": "2026-12-05T10:53:30",
-    "location": "INTAKE H2",
+    "location": "A25",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -5343,7 +5343,7 @@
     "inmateNumber": "362085",
     "name": "JOHNSON, JESSE SHAWN",
     "bookedAt": "2026-11-23T09:28:36",
-    "location": "G-G05",
+    "location": "G-G18",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
