@@ -1,5 +1,31 @@
 [
   {
+    "id": "101819-20261205141805",
+    "inmateNumber": "101819",
+    "name": "ROSEN, CODY LANE",
+    "bookedAt": "2026-12-05T14:18:05",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DFW",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-05T14:19:28",
+        "arrestingAgency": "DFW",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0598725",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T14:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "13803-20261205121821",
     "inmateNumber": "13803",
     "name": "WYNN, BROOKE ANN",
@@ -221,7 +247,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "OBSTRUCTION OF ENFORCE OF GAMBLING",
@@ -232,7 +258,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
