@@ -56,10 +56,22 @@
     "inmateNumber": "70582",
     "name": "ANDERSON, TANNER NICKOLAS",
     "bookedAt": "2026-12-05T10:00:00",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H6",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T10:25:17",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "PC0001934",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-05T10:55:16",
     "releasedAt": null,
@@ -70,7 +82,7 @@
     "inmateNumber": "356181",
     "name": "TORRES, EMILIO ANDRES",
     "bookedAt": "2026-12-05T10:00:00",
-    "location": "1-PENDING BOOKING",
+    "location": "A12",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
