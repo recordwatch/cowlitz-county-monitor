@@ -1,5 +1,33 @@
 [
   {
+    "id": "54256-20261205034235",
+    "inmateNumber": "54256",
+    "name": "BLOOD, DANE ADRIAN",
+    "bookedAt": "2026-12-05T03:42:35",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T04:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "49470-20261205033513",
+    "inmateNumber": "49470",
+    "name": "MACKEY, DANIEL JOSEPH",
+    "bookedAt": "2026-12-05T03:35:13",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T04:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "283794-20261205010718",
     "inmateNumber": "283794",
     "name": "SHUMWAY, WILLIAM RUSSELL",

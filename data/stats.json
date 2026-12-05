@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T03:55:17",
+  "generatedAt": "2026-12-05T04:15:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 921,
-    "bookingsObserved": 755,
+    "bookingsTracked": 923,
+    "bookingsObserved": 757,
     "releasesObserved": 747,
-    "inCustody": 174,
-    "uniquePeople": 824
+    "inCustody": 176,
+    "uniquePeople": 826
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 1,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -266,19 +266,19 @@
     {
       "name": "LVPD",
       "count": 352,
-      "pct": 38.5,
+      "pct": 38.4,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 169,
+      "count": 170,
       "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 129,
-      "pct": 14.1,
+      "count": 130,
+      "pct": 14.2,
       "label": "Kelso Police"
     },
     {
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 20.5,
+    "currentMedianDaysHeld": 19.4,
     "currentLongestDaysHeld": 541.5
   },
   "bond": {
     "withBond": 119,
-    "noBond": 55,
+    "noBond": 57,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4163450
