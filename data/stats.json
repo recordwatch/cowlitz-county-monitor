@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T15:35:18",
+  "generatedAt": "2026-12-05T15:55:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 931,
-    "bookingsObserved": 765,
+    "bookingsTracked": 932,
+    "bookingsObserved": 766,
     "releasesObserved": 754,
-    "inCustody": 177,
-    "uniquePeople": 833
+    "inCustody": 178,
+    "uniquePeople": 834
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 11,
+      "booked": 12,
       "released": 7
     }
   ],
@@ -172,14 +172,14 @@
       "pct": 8.5
     },
     {
-      "name": "DUI",
+      "name": "DOC HOLD",
       "count": 141,
       "pct": 6.9
     },
     {
-      "name": "DOC HOLD",
-      "count": 140,
-      "pct": 6.8
+      "name": "DUI",
+      "count": 141,
+      "pct": 6.9
     },
     {
       "name": "THEFT 3RD DEG",
@@ -214,7 +214,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 42,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -266,25 +266,25 @@
     {
       "name": "LVPD",
       "count": 352,
-      "pct": 38.1,
+      "pct": 38,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 170,
-      "pct": 18.4,
+      "count": 171,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 131,
-      "pct": 14.2,
+      "pct": 14.1,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
       "count": 105,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 118,
+      "count": 119,
       "pct": 5.8
     },
     {
@@ -404,8 +404,8 @@
     },
     {
       "name": "D",
-      "count": 7,
-      "pct": 4
+      "count": 8,
+      "pct": 4.5
     },
     {
       "name": "E",
@@ -414,8 +414,8 @@
     },
     {
       "name": "F",
-      "count": 7,
-      "pct": 4
+      "count": 6,
+      "pct": 3.4
     },
     {
       "name": "G",
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 19.5,
-    "currentLongestDaysHeld": 541.9
+    "currentMedianDaysHeld": 19.4,
+    "currentLongestDaysHeld": 542
   },
   "bond": {
     "withBond": 121,
-    "noBond": 56,
+    "noBond": 57,
     "medianBond": 3500,
     "maxBond": 500000,
     "totalBond": 4165950

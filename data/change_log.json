@@ -1,5 +1,31 @@
 [
   {
+    "id": "177483-20261205151206",
+    "inmateNumber": "177483",
+    "name": "BENSON, BRANDON LEE",
+    "bookedAt": "2026-12-05T15:12:06",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-05T15:13:50",
+        "arrestingAgency": "CCSO",
+        "court": "DOC COURT",
+        "warrantNumber": "1910084708",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T15:55:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "101819-20261205141805",
     "inmateNumber": "101819",
     "name": "ROSEN, CODY LANE",
@@ -4529,7 +4555,7 @@
     "inmateNumber": "360153",
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
-    "location": "F13",
+    "location": "D11",
     "arrestingAgency": "LVPD",
     "bondTotal": 20000,
     "charges": [
