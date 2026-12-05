@@ -1,10 +1,36 @@
 [
   {
+    "id": "22700-20261205105330",
+    "inmateNumber": "22700",
+    "name": "BRECH, ROGER GENE",
+    "bookedAt": "2026-12-05T10:53:30",
+    "location": "INTAKE H2",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T10:54:19",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0341813",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T11:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "91894-20261205100327",
     "inmateNumber": "91894",
     "name": "NYVALL, LINDSAY ROBIN",
     "bookedAt": "2026-12-05T10:03:27",
-    "location": "INTAKE H1",
+    "location": "E12",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -30,7 +56,7 @@
     "inmateNumber": "270164",
     "name": "ADAMS, JACOB EDWARD",
     "bookedAt": "2026-12-05T10:00:00",
-    "location": "1-PENDING BOOKING",
+    "location": "F21",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
