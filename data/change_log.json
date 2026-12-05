@@ -1,5 +1,53 @@
 [
   {
+    "id": "348631-20261205064951",
+    "inmateNumber": "348631",
+    "name": "BAUTISTA MATIAS, JOSUE",
+    "bookedAt": "2026-12-05T06:49:51",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WDPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2026-12-05T06:57:10",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0449513",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T06:56:29",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0449513",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "MAL MISCH 3RD > $50",
+        "offenseDate": "2026-12-05T06:58:22",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0449514",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T07:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "54256-20261205034235",
     "inmateNumber": "54256",
     "name": "BLOOD, DANE ADRIAN",
