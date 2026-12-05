@@ -1,5 +1,19 @@
 [
   {
+    "id": "65615-20261204183211",
+    "inmateNumber": "65615",
+    "name": "CURRY, RASHELLE ANN",
+    "bookedAt": "2026-12-04T18:32:11",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T19:15:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "9611-20261204144608",
     "inmateNumber": "9611",
     "name": "ATKINSON, KEVIN WAYNE",
