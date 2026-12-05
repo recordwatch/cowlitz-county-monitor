@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:15:22",
+  "generatedAt": "2026-12-05T04:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 923,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 277,
+      "count": 278,
       "pct": 13.6
     },
     {
@@ -178,8 +178,8 @@
     },
     {
       "name": "DUI",
-      "count": 135,
-      "pct": 6.6
+      "count": 136,
+      "pct": 6.7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -199,7 +199,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 58,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -337,12 +337,12 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 278,
+      "count": 280,
       "pct": 13.7
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 266,
+      "count": 267,
       "pct": 13.1
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 20.1
+      "pct": 20
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 12.1
+      "pct": 12
     },
     {
       "name": "D",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 30,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.7
+      "count": 4,
+      "pct": 2.3
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 541.5
   },
   "bond": {
-    "withBond": 119,
-    "noBond": 57,
-    "medianBond": 4000,
+    "withBond": 121,
+    "noBond": 55,
+    "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4163450
+    "totalBond": 4166450
   },
   "chargesPerBooking": 2.2
 }
