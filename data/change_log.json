@@ -1,5 +1,97 @@
 [
   {
+    "id": "91894-20261205100327",
+    "inmateNumber": "91894",
+    "name": "NYVALL, LINDSAY ROBIN",
+    "bookedAt": "2026-12-05T10:03:27",
+    "location": "INTAKE H1",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2026-12-05T10:08:31",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0457846",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T10:55:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "270164-20261205100000",
+    "inmateNumber": "270164",
+    "name": "ADAMS, JACOB EDWARD",
+    "bookedAt": "2026-12-05T10:00:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T10:22:57",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0594400",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T10:55:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "70582-20261205100000",
+    "inmateNumber": "70582",
+    "name": "ANDERSON, TANNER NICKOLAS",
+    "bookedAt": "2026-12-05T10:00:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T10:55:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "356181-20261205100000",
+    "inmateNumber": "356181",
+    "name": "TORRES, EMILIO ANDRES",
+    "bookedAt": "2026-12-05T10:00:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-05T10:23:13",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339708",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T10:55:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "348631-20261205064951",
     "inmateNumber": "348631",
     "name": "BAUTISTA MATAIS, JOSUE",
