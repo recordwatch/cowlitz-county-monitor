@@ -1,5 +1,42 @@
 [
   {
+    "id": "98776-20261204232804",
+    "inmateNumber": "98776",
+    "name": "PARSONS, TREVOR COLLIN",
+    "bookedAt": "2026-12-04T23:28:04",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2026-12-04T23:37:45",
+        "arrestingAgency": "WSP",
+        "court": "CLARK COUNTY DISTRICT COURT",
+        "warrantNumber": "T01019218",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-04T23:35:14",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01019218",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T00:15:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "320961-20261204185256",
     "inmateNumber": "320961",
     "name": "STANTON, RONALD RAY",
