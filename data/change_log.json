@@ -1,13 +1,51 @@
 [
   {
+    "id": "320961-20261204185256",
+    "inmateNumber": "320961",
+    "name": "STANTON, RONALD RAY",
+    "bookedAt": "2026-12-04T18:52:56",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PHYSICAL CONTROL - FELONY",
+        "offenseDate": "2026-12-04T19:02:52",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T19:35:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "65615-20261204183211",
     "inmateNumber": "65615",
     "name": "CURRY, RASHELLE ANN",
     "bookedAt": "2026-12-04T18:32:11",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-04T18:51:53",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0447738",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-04T19:15:17",
     "releasedAt": null,
@@ -327,9 +365,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T20:55:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T19:35:16",
     "baseline": false
   },
   {
