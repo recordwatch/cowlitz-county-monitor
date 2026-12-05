@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:15:23",
+  "generatedAt": "2026-12-05T00:35:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 920,
@@ -194,7 +194,7 @@
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
       "count": 62,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -208,8 +208,8 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 45,
-      "pct": 2.2
+      "count": 46,
+      "pct": 2.3
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 621,
-      "pct": 30.6
+      "pct": 30.5
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 274,
-      "pct": 13.5
+      "count": 276,
+      "pct": 13.6
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 20.3
+      "pct": 20.2
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.9
+      "pct": 16.8
     },
     {
       "name": "C",
@@ -405,12 +405,12 @@
     {
       "name": "D",
       "count": 7,
-      "pct": 4.1
+      "pct": 4
     },
     {
       "name": "E",
       "count": 26,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 30,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.2
+      "count": 3,
+      "pct": 1.7
     },
     {
       "name": "WSH",
@@ -476,7 +476,7 @@
     "noBond": 55,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4160450
+    "totalBond": 4161450
   },
   "chargesPerBooking": 2.2
 }
