@@ -4,7 +4,7 @@
     "inmateNumber": "99718",
     "name": "GATES, CODY JONATHAN",
     "bookedAt": "2026-12-05T16:27:10",
-    "location": "INTAKE H1",
+    "location": "INTAKE H5",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -30,7 +30,7 @@
     "inmateNumber": "245445",
     "name": "PEDRO, KIMBOY",
     "bookedAt": "2026-12-05T15:44:13",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -56,7 +56,7 @@
     "inmateNumber": "177483",
     "name": "BENSON, BRANDON LEE",
     "bookedAt": "2026-12-05T15:12:06",
-    "location": "1-PENDING BOOKING",
+    "location": "A10",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -82,7 +82,7 @@
     "inmateNumber": "101819",
     "name": "ROSEN, CODY LANE",
     "bookedAt": "2026-12-05T14:18:05",
-    "location": "1-PENDING BOOKING",
+    "location": "A11",
     "arrestingAgency": "DFW",
     "bondTotal": null,
     "charges": [
@@ -264,7 +264,7 @@
     "inmateNumber": "348631",
     "name": "BAUTISTA MATAIS, JOSUE",
     "bookedAt": "2026-12-05T06:49:51",
-    "location": "INTAKE H5",
+    "location": "INTAKE H3",
     "arrestingAgency": "WDPD",
     "bondTotal": 1500,
     "charges": [
