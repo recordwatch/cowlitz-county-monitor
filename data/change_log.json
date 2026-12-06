@@ -368,11 +368,11 @@
     "bondTotal": 1000,
     "charges": [
       {
-        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "description": "POSS W/INTENT",
         "offenseDate": "2026-12-05T04:01:47",
         "arrestingAgency": "KEPD",
-        "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "6A0442344",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -500,7 +500,7 @@
     "inmateNumber": "65615",
     "name": "CURRY, RASHELLE ANN",
     "bookedAt": "2026-12-04T18:32:11",
-    "location": "E11",
+    "location": "E14",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -575,9 +575,9 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T15:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-05T18:55:18",
     "baseline": false
   },
   {

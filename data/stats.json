@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T18:35:16",
+  "generatedAt": "2026-12-05T18:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 935,
     "bookingsObserved": 769,
-    "releasesObserved": 754,
-    "inCustody": 181,
+    "releasesObserved": 755,
+    "inCustody": 180,
     "uniquePeople": 836
   },
   "bookingsByDay": [
@@ -157,14 +157,14 @@
     {
       "date": "2026-12-05",
       "booked": 15,
-      "released": 7
+      "released": 8
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 281,
-      "pct": 13.7
+      "count": 280,
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
@@ -252,12 +252,12 @@
       "pct": 1.1
     },
     {
-      "name": "NVOL - WITHOUT ID",
-      "count": 20,
+      "name": "POSS W/INTENT",
+      "count": 21,
       "pct": 1
     },
     {
-      "name": "POSS W/INTENT",
+      "name": "NVOL - WITHOUT ID",
       "count": 20,
       "pct": 1
     }
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 574,
+      "count": 575,
       "pct": 28
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 268,
-      "pct": 13.1
+      "count": 267,
+      "pct": 13
     },
     {
       "name": "DOC COURT",
@@ -389,23 +389,23 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 36,
-      "pct": 20
+      "count": 35,
+      "pct": 19.6
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 16.7
+      "pct": 16.8
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.1
+      "pct": 11.2
     },
     {
       "name": "D",
       "count": 8,
-      "pct": 4.4
+      "pct": 4.5
     },
     {
       "name": "E",
@@ -415,12 +415,12 @@
     {
       "name": "F",
       "count": 6,
-      "pct": 3.3
+      "pct": 3.4
     },
     {
       "name": "G",
       "count": 29,
-      "pct": 16.1
+      "pct": 16.2
     },
     {
       "name": "H",
@@ -439,7 +439,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 754,
+    "releasedCount": 755,
     "medianDays": 2,
     "meanDays": 12.5,
     "buckets": [
@@ -449,7 +449,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 189
+        "count": 190
       },
       {
         "label": "3–7 days",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 19.1,
+    "currentMedianDaysHeld": 19.2,
     "currentLongestDaysHeld": 542.1
   },
   "bond": {
-    "withBond": 122,
+    "withBond": 121,
     "noBond": 59,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4168450
+    "totalBond": 4164950
   },
   "chargesPerBooking": 2.2
 }
