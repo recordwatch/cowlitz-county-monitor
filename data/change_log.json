@@ -9,6 +9,17 @@
     "bondTotal": 1500,
     "charges": [
       {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-06T09:53:26",
+        "arrestingAgency": "LVPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2610018208",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-12-06T09:01:16",
         "arrestingAgency": "LVPD",

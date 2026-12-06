@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:15:19",
+  "generatedAt": "2026-12-06T10:35:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 938,
@@ -172,19 +172,19 @@
       "pct": 8.5
     },
     {
+      "name": "DOC HOLD",
+      "count": 142,
+      "pct": 6.9
+    },
+    {
       "name": "DUI",
       "count": 142,
       "pct": 6.9
     },
     {
-      "name": "DOC HOLD",
-      "count": 141,
-      "pct": 6.8
-    },
-    {
       "name": "THEFT 3RD DEG",
       "count": 135,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -343,11 +343,11 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 267,
-      "pct": 13
+      "pct": 12.9
     },
     {
       "name": "DOC COURT",
-      "count": 119,
+      "count": 120,
       "pct": 5.8
     },
     {
