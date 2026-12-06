@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T09:15:22",
+  "generatedAt": "2026-12-06T09:35:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 937,
-    "bookingsObserved": 771,
+    "bookingsTracked": 938,
+    "bookingsObserved": 772,
     "releasesObserved": 759,
-    "inCustody": 178,
-    "uniquePeople": 838
+    "inCustody": 179,
+    "uniquePeople": 839
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 1,
+      "booked": 2,
       "released": 3
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 281,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
@@ -174,12 +174,12 @@
     {
       "name": "DOC HOLD",
       "count": 141,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "DUI",
       "count": 141,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "THEFT 3RD DEG",
@@ -188,13 +188,13 @@
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 67,
+      "count": 68,
       "pct": 3.3
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 62,
-      "pct": 3
+      "count": 63,
+      "pct": 3.1
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -223,8 +223,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 38,
-      "pct": 1.8
+      "count": 39,
+      "pct": 1.9
     },
     {
       "name": "DWLS 2ND",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 354,
-      "pct": 38,
+      "count": 355,
+      "pct": 38.1,
       "label": "Longview Police"
     },
     {
@@ -327,12 +327,12 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 627,
+      "count": 629,
       "pct": 30.5
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 575,
+      "count": 576,
       "pct": 27.9
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 542.7
   },
   "bond": {
-    "withBond": 123,
+    "withBond": 124,
     "noBond": 55,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4167450
+    "totalBond": 4168950
   },
   "chargesPerBooking": 2.2
 }
