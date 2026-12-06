@@ -1,5 +1,31 @@
 [
   {
+    "id": "355562-20261206083803",
+    "inmateNumber": "355562",
+    "name": "BIERLY, TITUS ALLEN",
+    "bookedAt": "2026-12-06T08:38:03",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "ILLEGAL POSS OF SHOPPING CART",
+        "offenseDate": "2026-12-06T08:39:02",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0203688",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T09:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "47655-20261205191613",
     "inmateNumber": "47655",
     "name": "ROCHTE, DANIEL LEWIS",
