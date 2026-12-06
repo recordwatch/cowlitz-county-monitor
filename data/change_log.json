@@ -1,5 +1,31 @@
 [
   {
+    "id": "99718-20261205162710",
+    "inmateNumber": "99718",
+    "name": "GATES, CODY JONATHAN",
+    "bookedAt": "2026-12-05T16:27:10",
+    "location": "INTAKE H1",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-05T16:34:51",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447741",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T17:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "245445-20261205154413",
     "inmateNumber": "245445",
     "name": "PEDRO, KIMBOY",
@@ -9,7 +35,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "ASSAULT 4TH DEGREE",
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-12-05T15:59:27",
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
@@ -4582,13 +4608,13 @@
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
     "location": "D11",
-    "arrestingAgency": "LVPD",
-    "bondTotal": 20000,
+    "arrestingAgency": "CCSO",
+    "bondTotal": 21500,
     "charges": [
       {
         "description": "FELONY HARASSMENT",
         "offenseDate": "2026-11-25T04:58:05",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
@@ -4599,7 +4625,7 @@
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-11-25T05:00:30",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
@@ -4610,13 +4636,35 @@
       {
         "description": "UNLAWFUL IMPRISONMMT",
         "offenseDate": "2026-11-25T04:59:48",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
+      },
+      {
+        "description": "MAL MISCH 3RD > $50",
+        "offenseDate": "2026-12-05T16:25:46",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339744",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-12-05T16:26:35",
+        "arrestingAgency": "CCSO",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0421092",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",

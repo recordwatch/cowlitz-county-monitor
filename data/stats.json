@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T16:55:17",
+  "generatedAt": "2026-12-05T17:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 933,
-    "bookingsObserved": 767,
+    "bookingsTracked": 934,
+    "bookingsObserved": 768,
     "releasesObserved": 754,
-    "inCustody": 179,
+    "inCustody": 180,
     "uniquePeople": 835
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 13,
+      "booked": 14,
       "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 280,
+      "count": 281,
       "pct": 13.7
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 49,
+      "count": 50,
       "pct": 2.4
     },
     {
@@ -213,12 +213,12 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 43,
-      "pct": 2.1
+      "count": 42,
+      "pct": 2
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 38,
+      "count": 39,
       "pct": 1.9
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "LVPD",
       "count": 352,
-      "pct": 38,
+      "pct": 37.9,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 171,
-      "pct": 18.4,
+      "count": 172,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 621,
+      "count": 623,
       "pct": 30.3
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 287,
+      "count": 288,
       "pct": 14
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 34,
-      "pct": 19.3
+      "pct": 19.2
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.5
+      "pct": 16.4
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.4
+      "pct": 11.3
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 28,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 16.5
+      "pct": 16.4
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.3
+      "count": 5,
+      "pct": 2.8
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 8
+      "pct": 7.9
     }
   ],
   "stay": {
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 19.3,
+    "currentMedianDaysHeld": 19.2,
     "currentLongestDaysHeld": 542
   },
   "bond": {
-    "withBond": 121,
+    "withBond": 122,
     "noBond": 58,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4165950
+    "totalBond": 4168450
   },
   "chargesPerBooking": 2.2
 }
