@@ -1,5 +1,31 @@
 [
   {
+    "id": "20479-20261206135318",
+    "inmateNumber": "20479",
+    "name": "INGRAM, AMY DEAN",
+    "bookedAt": "2026-12-06T13:53:18",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-06T14:01:41",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0200458",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T14:35:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "107087-20261206085432",
     "inmateNumber": "107087",
     "name": "MUNSON, TYRA MICKENZIE",
@@ -561,9 +587,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T01:55:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-06T14:35:21",
     "baseline": false
   },
   {
@@ -624,15 +650,15 @@
     "bondTotal": 1000,
     "charges": [
       {
-        "description": "DUI",
+        "description": "PHYSICAL CONTROL - FELONY",
         "offenseDate": "2026-12-04T19:02:52",
         "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",

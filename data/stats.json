@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T14:15:20",
+  "generatedAt": "2026-12-06T14:35:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 938,
-    "bookingsObserved": 772,
-    "releasesObserved": 761,
+    "bookingsTracked": 939,
+    "bookingsObserved": 773,
+    "releasesObserved": 762,
     "inCustody": 177,
-    "uniquePeople": 839
+    "uniquePeople": 840
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 2,
-      "released": 5
+      "booked": 3,
+      "released": 6
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 281,
-      "pct": 13.6
+      "count": 282,
+      "pct": 13.7
     },
     {
       "name": "DWLS 3RD",
@@ -178,8 +178,8 @@
     },
     {
       "name": "DUI",
-      "count": 142,
-      "pct": 6.9
+      "count": 141,
+      "pct": 6.8
     },
     {
       "name": "THEFT 3RD DEG",
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 355,
-      "pct": 38.1,
+      "count": 356,
+      "pct": 38.2,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 173,
-      "pct": 18.6,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 132,
-      "pct": 14.2,
+      "pct": 14.1,
       "label": "Kelso Police"
     },
     {
@@ -328,11 +328,11 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 630,
-      "pct": 30.6
+      "pct": 30.5
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 575,
+      "count": 576,
       "pct": 27.9
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 19.8
+      "pct": 19.9
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.4
+      "pct": 16.5
     },
     {
       "name": "C",
-      "count": 21,
-      "pct": 11.9
+      "count": 20,
+      "pct": 11.4
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 26,
-      "pct": 14.7
+      "pct": 14.8
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 16.4
+      "pct": 16.5
     },
     {
       "name": "H",
@@ -435,11 +435,11 @@
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.9
+      "pct": 8
     }
   ],
   "stay": {
-    "releasedCount": 761,
+    "releasedCount": 762,
     "medianDays": 2,
     "meanDays": 12.5,
     "buckets": [
@@ -449,7 +449,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 193
+        "count": 194
       },
       {
         "label": "3–7 days",
@@ -468,7 +468,7 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 20.1,
+    "currentMedianDaysHeld": 20.2,
     "currentLongestDaysHeld": 542.9
   },
   "bond": {
@@ -476,7 +476,7 @@
     "noBond": 52,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4169950
+    "totalBond": 4168950
   },
   "chargesPerBooking": 2.2
 }
