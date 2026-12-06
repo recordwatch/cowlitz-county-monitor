@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T16:15:19",
+  "generatedAt": "2026-12-05T16:35:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 932,
-    "bookingsObserved": 766,
+    "bookingsTracked": 933,
+    "bookingsObserved": 767,
     "releasesObserved": 754,
-    "inCustody": 178,
-    "uniquePeople": 834
+    "inCustody": 179,
+    "uniquePeople": 835
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 12,
+      "booked": 13,
       "released": 7
     }
   ],
@@ -213,8 +213,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 42,
-      "pct": 2
+      "count": 43,
+      "pct": 2.1
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -272,13 +272,13 @@
     {
       "name": "CCSO",
       "count": 171,
-      "pct": 18.5,
+      "pct": 18.4,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 131,
-      "pct": 14.1,
+      "count": 132,
+      "pct": 14.2,
       "label": "Kelso Police"
     },
     {
@@ -308,7 +308,7 @@
     {
       "name": "CRPD",
       "count": 19,
-      "pct": 2.1,
+      "pct": 2,
       "label": "Castle Rock Police"
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 267,
-      "pct": 13
+      "count": 268,
+      "pct": 13.1
     },
     {
       "name": "DOC COURT",
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 35,
-      "pct": 19.9
+      "count": 34,
+      "pct": 19.3
     },
     {
       "name": "B",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.7
+      "count": 4,
+      "pct": 2.3
     },
     {
       "name": "WSH",
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 19.4,
+    "currentMedianDaysHeld": 19.2,
     "currentLongestDaysHeld": 542
   },
   "bond": {
     "withBond": 121,
-    "noBond": 57,
+    "noBond": 58,
     "medianBond": 3500,
     "maxBond": 500000,
     "totalBond": 4165950

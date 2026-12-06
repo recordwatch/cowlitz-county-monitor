@@ -1,5 +1,31 @@
 [
   {
+    "id": "245445-20261205154413",
+    "inmateNumber": "245445",
+    "name": "PEDRO, KIMBOY",
+    "bookedAt": "2026-12-05T15:44:13",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-05T15:59:27",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0386569",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T16:35:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "177483-20261205151206",
     "inmateNumber": "177483",
     "name": "BENSON, BRANDON LEE",
@@ -4929,7 +4955,7 @@
     "inmateNumber": "362122",
     "name": "BREWER, NATHANIEL LEE",
     "bookedAt": "2026-11-24T11:57:01",
-    "location": "A24",
+    "location": "INTAKE H8",
     "arrestingAgency": "CCCD",
     "bondTotal": 50000,
     "charges": [
