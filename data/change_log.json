@@ -52,7 +52,7 @@
     "inmateNumber": "355562",
     "name": "BIERLY, TITUS ALLEN",
     "bookedAt": "2026-12-06T08:38:03",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
@@ -376,9 +376,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T10:55:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-06T10:15:19",
     "baseline": false
   },
   {
@@ -402,9 +402,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T10:55:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-06T10:15:19",
     "baseline": false
   },
   {
