@@ -1,5 +1,19 @@
 [
   {
+    "id": "339817-20261205174257",
+    "inmateNumber": "339817",
+    "name": "ARREOLA, JUAN MEJIA",
+    "bookedAt": "2026-12-05T17:42:57",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T18:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "99718-20261205162710",
     "inmateNumber": "99718",
     "name": "GATES, CODY JONATHAN",

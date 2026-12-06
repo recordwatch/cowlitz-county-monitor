@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T17:55:17",
+  "generatedAt": "2026-12-05T18:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 934,
-    "bookingsObserved": 768,
+    "bookingsTracked": 935,
+    "bookingsObserved": 769,
     "releasesObserved": 754,
-    "inCustody": 180,
-    "uniquePeople": 835
+    "inCustody": 181,
+    "uniquePeople": 836
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 14,
+      "booked": 15,
       "released": 7
     }
   ],
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 352,
-      "pct": 37.9,
+      "count": 353,
+      "pct": 38,
       "label": "Longview Police"
     },
     {
@@ -468,12 +468,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 19.2,
-    "currentLongestDaysHeld": 542
+    "currentMedianDaysHeld": 19.1,
+    "currentLongestDaysHeld": 542.1
   },
   "bond": {
     "withBond": 122,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 3500,
     "maxBond": 500000,
     "totalBond": 4168450
