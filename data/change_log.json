@@ -1,5 +1,31 @@
 [
   {
+    "id": "47655-20261205191613",
+    "inmateNumber": "47655",
+    "name": "ROCHTE, DANIEL LEWIS",
+    "bookedAt": "2026-12-05T19:16:13",
+    "location": "A16",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-12-05T19:27:07",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0348218",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T19:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "339817-20261205174257",
     "inmateNumber": "339817",
     "name": "ARREOLA, JUAN MEJIA",
@@ -791,9 +817,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T21:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-05T19:55:17",
     "baseline": false
   },
   {
@@ -5051,7 +5077,7 @@
     "inmateNumber": "362122",
     "name": "BREWER, NATHANIEL LEE",
     "bookedAt": "2026-11-24T11:57:01",
-    "location": "INTAKE H8",
+    "location": "A24",
     "arrestingAgency": "CCCD",
     "bondTotal": 50000,
     "charges": [

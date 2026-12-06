@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T19:35:16",
+  "generatedAt": "2026-12-05T19:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 935,
-    "bookingsObserved": 769,
-    "releasesObserved": 755,
+    "bookingsTracked": 936,
+    "bookingsObserved": 770,
+    "releasesObserved": 756,
     "inCustody": 180,
-    "uniquePeople": 836
+    "uniquePeople": 837
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 15,
-      "released": 8
+      "booked": 16,
+      "released": 9
     }
   ],
   "topCharges": [
@@ -218,8 +218,8 @@
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 40,
-      "pct": 1.9
+      "count": 41,
+      "pct": 2
     },
     {
       "name": "RESISTING ARREST",
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 172,
-      "pct": 18.5,
+      "count": 173,
+      "pct": 18.6,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -290,13 +290,13 @@
     {
       "name": "DOC",
       "count": 59,
-      "pct": 6.4,
+      "pct": 6.3,
       "label": "Dept. of Corrections"
     },
     {
       "name": "WSP",
       "count": 46,
-      "pct": 5,
+      "pct": 4.9,
       "label": "Washington State Patrol"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 288,
+      "count": 289,
       "pct": 14
     },
     {
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 36,
-      "pct": 20
+      "count": 38,
+      "pct": 21.1
     },
     {
       "name": "B",
@@ -409,8 +409,8 @@
     },
     {
       "name": "E",
-      "count": 28,
-      "pct": 15.6
+      "count": 27,
+      "pct": 15
     },
     {
       "name": "F",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",
@@ -439,7 +439,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 755,
+    "releasedCount": 756,
     "medianDays": 2,
     "meanDays": 12.5,
     "buckets": [
@@ -449,7 +449,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 190
+        "count": 191
       },
       {
         "label": "3–7 days",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 542.1
   },
   "bond": {
-    "withBond": 122,
-    "noBond": 58,
+    "withBond": 123,
+    "noBond": 57,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4167450
+    "totalBond": 4167950
   },
   "chargesPerBooking": 2.2
 }
