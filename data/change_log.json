@@ -4,7 +4,7 @@
     "inmateNumber": "107087",
     "name": "MUNSON, TYRA MICKENZIE",
     "bookedAt": "2026-12-06T08:54:32",
-    "location": "1-PENDING BOOKING",
+    "location": "D11",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -610,18 +610,18 @@
     "bookedAt": "2026-12-04T18:52:56",
     "location": "C11",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
-        "description": "PHYSICAL CONTROL - FELONY",
+        "description": "DUI",
         "offenseDate": "2026-12-04T19:02:52",
         "arrestingAgency": "LVPD",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -4755,7 +4755,7 @@
     "inmateNumber": "360153",
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
-    "location": "D11",
+    "location": "INTAKE H2",
     "arrestingAgency": "CCSO",
     "bondTotal": 21500,
     "charges": [
