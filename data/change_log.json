@@ -2243,9 +2243,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T10:15:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-06T05:55:17",
     "baseline": false
   },
   {
@@ -3680,9 +3680,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T11:35:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-06T05:55:17",
     "baseline": false
   },
   {
@@ -11465,9 +11465,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-12T16:35:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-06T05:55:17",
     "baseline": false
   },
   {

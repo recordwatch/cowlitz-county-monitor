@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T05:35:20",
+  "generatedAt": "2026-12-06T05:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 936,
     "bookingsObserved": 770,
-    "releasesObserved": 756,
-    "inCustody": 180,
+    "releasesObserved": 759,
+    "inCustody": 177,
     "uniquePeople": 837
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-06",
       "booked": 0,
-      "released": 0
+      "released": 3
     }
   ],
   "topCharges": [
@@ -389,57 +389,57 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 38,
-      "pct": 21.1
+      "count": 36,
+      "pct": 20.3
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 16.7
+      "pct": 16.9
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.1
+      "pct": 11.3
     },
     {
       "name": "D",
       "count": 8,
-      "pct": 4.4
+      "pct": 4.5
     },
     {
       "name": "E",
-      "count": 27,
-      "pct": 15
+      "count": 26,
+      "pct": 14.7
     },
     {
       "name": "F",
       "count": 6,
-      "pct": 3.3
+      "pct": 3.4
     },
     {
       "name": "G",
       "count": 29,
-      "pct": 16.1
+      "pct": 16.4
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.2
+      "pct": 2.3
     },
     {
       "name": "INTAKE",
       "count": 4,
-      "pct": 2.2
+      "pct": 2.3
     },
     {
       "name": "WSH",
       "count": 14,
-      "pct": 7.8
+      "pct": 7.9
     }
   ],
   "stay": {
-    "releasedCount": 756,
+    "releasedCount": 759,
     "medianDays": 2,
     "meanDays": 12.5,
     "buckets": [
@@ -453,11 +453,11 @@
       },
       {
         "label": "3–7 days",
-        "count": 67
+        "count": 68
       },
       {
         "label": "1–4 weeks",
-        "count": 154
+        "count": 156
       },
       {
         "label": "1–3 months",
@@ -468,15 +468,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 19.7,
+    "currentMedianDaysHeld": 19.8,
     "currentLongestDaysHeld": 542.5
   },
   "bond": {
-    "withBond": 123,
-    "noBond": 57,
+    "withBond": 122,
+    "noBond": 55,
     "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4167950
+    "totalBond": 4166950
   },
   "chargesPerBooking": 2.2
 }
