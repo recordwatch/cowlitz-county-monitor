@@ -1,5 +1,42 @@
 [
   {
+    "id": "354209-20261207021750",
+    "inmateNumber": "354209",
+    "name": "VASQUEZ, MARIO URIEL PORFIRIO",
+    "bookedAt": "2026-12-07T02:17:50",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "NVOL - WITHOUT ID",
+        "offenseDate": "2026-12-07T02:21:02",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00148413",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
+        "offenseDate": "2026-12-07T02:22:29",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00148413",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T02:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "183326-20261206233530",
     "inmateNumber": "183326",
     "name": "RAMOS, SERGIO",
