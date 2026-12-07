@@ -1,13 +1,62 @@
 [
   {
+    "id": "310955-20261206210323",
+    "inmateNumber": "310955",
+    "name": "BALDRIDGE, MERLE WARREN",
+    "bookedAt": "2026-12-06T21:03:23",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KAPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-06T21:15:10",
+        "arrestingAgency": "KAPD",
+        "court": "KALAMA MUNICIPAL COURT",
+        "warrantNumber": "6a0439988",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-06T21:19:25",
+        "arrestingAgency": "KAPD",
+        "court": "KALAMA MUNICIPAL COURT",
+        "warrantNumber": "6a0439988",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T21:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "43076-20261206204803",
     "inmateNumber": "43076",
     "name": "LISTRO, ANTHONY VINCENT",
     "bookedAt": "2026-12-06T20:48:03",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
-    "bondTotal": null,
-    "charges": [],
+    "location": "INTAKE H1",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-06T21:05:14",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0444733",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-06T21:35:18",
     "releasedAt": null,

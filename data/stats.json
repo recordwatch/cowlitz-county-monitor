@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T21:35:18",
+  "generatedAt": "2026-12-06T21:55:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 943,
-    "bookingsObserved": 777,
+    "bookingsTracked": 944,
+    "bookingsObserved": 778,
     "releasesObserved": 763,
-    "inCustody": 180,
-    "uniquePeople": 844
+    "inCustody": 181,
+    "uniquePeople": 845
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 7,
+      "booked": 8,
       "released": 7
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 176,
+      "count": 177,
       "pct": 8.5
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 47,
+      "count": 48,
       "pct": 2.3
     },
     {
@@ -227,6 +227,11 @@
       "pct": 1.9
     },
     {
+      "name": "CRIM TRESPASS 1ST",
+      "count": 24,
+      "pct": 1.2
+    },
+    {
       "name": "DWLS 2ND",
       "count": 24,
       "pct": 1.2
@@ -238,11 +243,6 @@
     },
     {
       "name": "RECKLESS DRIVING",
-      "count": 23,
-      "pct": 1.1
-    },
-    {
-      "name": "CRIM TRESPASS 1ST",
       "count": 23,
       "pct": 1.1
     },
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 357,
-      "pct": 38.1,
+      "count": 358,
+      "pct": 38.2,
       "label": "Longview Police"
     },
     {
@@ -313,8 +313,8 @@
     },
     {
       "name": "KAPD",
-      "count": 8,
-      "pct": 0.9,
+      "count": 9,
+      "pct": 1,
       "label": "KAPD"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 633,
+      "count": 634,
       "pct": 30.6
     },
     {
@@ -338,12 +338,12 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 291,
-      "pct": 14.1
+      "pct": 14
     },
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 268,
-      "pct": 13
+      "pct": 12.9
     },
     {
       "name": "DOC COURT",
@@ -366,14 +366,14 @@
       "pct": 0.7
     },
     {
-      "name": "DRUG COURT",
+      "name": "KALAMA MUNICIPAL COURT",
       "count": 14,
       "pct": 0.7
     },
     {
-      "name": "KALAMA MUNICIPAL COURT",
-      "count": 12,
-      "pct": 0.6
+      "name": "DRUG COURT",
+      "count": 14,
+      "pct": 0.7
     },
     {
       "name": "MENTAL HEALTH COURT",
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 37,
-      "pct": 20.7
+      "pct": 20.6
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "C",
@@ -410,17 +410,17 @@
     {
       "name": "E",
       "count": 25,
-      "pct": 14
+      "pct": 13.9
     },
     {
       "name": "F",
       "count": 6,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "G",
       "count": 29,
-      "pct": 16.2
+      "pct": 16.1
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.2
+      "count": 5,
+      "pct": 2.8
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 543.2
   },
   "bond": {
-    "withBond": 126,
+    "withBond": 127,
     "noBond": 54,
-    "medianBond": 3250,
+    "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 4170950
+    "totalBond": 4171950
   },
   "chargesPerBooking": 2.2
 }
