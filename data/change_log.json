@@ -1,5 +1,19 @@
 [
   {
+    "id": "283955-20261207145212",
+    "inmateNumber": "283955",
+    "name": "WORDEN, DEAN JEROME WESLEY",
+    "bookedAt": "2026-12-07T14:52:12",
+    "location": "INTAKE H3",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T15:35:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "356548-20261207142821",
     "inmateNumber": "356548",
     "name": "KREGER, JASON LEE",
@@ -123,9 +137,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T03:15:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T15:35:22",
     "baseline": false
   },
   {
@@ -286,9 +300,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T21:35:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T15:35:22",
     "baseline": false
   },
   {
@@ -508,9 +522,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T09:15:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T15:35:22",
     "baseline": false
   },
   {
@@ -644,7 +658,7 @@
     "inmateNumber": "177483",
     "name": "BENSON, BRANDON LEE",
     "bookedAt": "2026-12-05T15:12:06",
-    "location": "A10",
+    "location": "G-G03",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -1101,9 +1115,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T19:15:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T15:35:22",
     "baseline": false
   },
   {
@@ -1519,7 +1533,7 @@
     "inmateNumber": "2614",
     "name": "MITCHELL, BILLY RAY",
     "bookedAt": "2026-12-03T15:29:24",
-    "location": "A11",
+    "location": "G-G40",
     "arrestingAgency": "KEPD",
     "bondTotal": 3500,
     "charges": [
@@ -1886,7 +1900,7 @@
     "inmateNumber": "163920",
     "name": "CLARK, TYRICK JAMES",
     "bookedAt": "2026-12-02T16:17:19",
-    "location": "A12",
+    "location": "G-G16",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -1971,7 +1985,7 @@
     "inmateNumber": "56850",
     "name": "GARHART, JORDAN JACOB WALLACE",
     "bookedAt": "2026-12-02T15:41:37",
-    "location": "A15",
+    "location": "G-G01",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -3867,7 +3881,7 @@
     "inmateNumber": "213153",
     "name": "STILTNER, CHRISTOPHER LOREN",
     "bookedAt": "2026-11-28T19:41:33",
-    "location": "A14",
+    "location": "G-G32",
     "arrestingAgency": "CCSO",
     "bondTotal": 2250,
     "charges": [
@@ -4378,7 +4392,7 @@
     "inmateNumber": "240574",
     "name": "NELSON, DARRYL EDWARD",
     "bookedAt": "2026-11-27T20:21:15",
-    "location": "B20",
+    "location": "G-G07",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
