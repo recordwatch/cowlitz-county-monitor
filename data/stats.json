@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:35:20",
+  "generatedAt": "2026-12-06T18:55:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 941,
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 142,
+      "count": 143,
       "pct": 6.9
     },
     {
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 289,
-      "pct": 14
+      "count": 291,
+      "pct": 14.1
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -389,18 +389,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 36,
-      "pct": 20.3
+      "count": 37,
+      "pct": 20.8
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 16.4
+      "count": 30,
+      "pct": 16.9
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 26,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "F",
@@ -420,17 +420,17 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 543.1
   },
   "bond": {
-    "withBond": 125,
-    "noBond": 53,
-    "medianBond": 3500,
+    "withBond": 126,
+    "noBond": 52,
+    "medianBond": 3250,
     "maxBond": 500000,
-    "totalBond": 4169450
+    "totalBond": 4170950
   },
   "chargesPerBooking": 2.2
 }

@@ -4,10 +4,33 @@
     "inmateNumber": "362411",
     "name": "MANNING-RUIZ, JORDAN D'AIRE",
     "bookedAt": "2026-12-06T17:49:18",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-06T18:07:41",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0449358",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
+        "offenseDate": "2026-12-06T18:08:07",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0449358",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-06T18:35:20",
     "releasedAt": null,
@@ -511,7 +534,7 @@
     "inmateNumber": "348631",
     "name": "BAUTISTA MATAIS, JOSUE",
     "bookedAt": "2026-12-05T06:49:51",
-    "location": "INTAKE H3",
+    "location": "A16",
     "arrestingAgency": "WDPD",
     "bondTotal": 1500,
     "charges": [
@@ -659,7 +682,7 @@
     "inmateNumber": "98776",
     "name": "PARSONS, TREVOR COLLIN",
     "bookedAt": "2026-12-04T23:28:04",
-    "location": "INTAKE H3",
+    "location": "B20",
     "arrestingAgency": "WSP",
     "bondTotal": 2000,
     "charges": [
