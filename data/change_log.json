@@ -1,5 +1,31 @@
 [
   {
+    "id": "286808-20261207141237",
+    "inmateNumber": "286808",
+    "name": "TESTER, MICHAEL JOHN JR",
+    "bookedAt": "2026-12-07T14:12:37",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "FIREARM POSSESSION UNLAWFUL-2",
+        "offenseDate": "2026-12-07T14:16:19",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610027708",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T14:55:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "243594-20261207125053",
     "inmateNumber": "243594",
     "name": "HUGDAHL, TYLER JAMES",
@@ -32,8 +58,31 @@
     "bookedAt": "2026-12-07T11:18:34",
     "location": "INTAKE H1",
     "arrestingAgency": "WDPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-07T14:19:47",
+        "arrestingAgency": "WDPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2510183806",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-12-07T14:21:23",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0369508",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T11:55:19",
     "releasedAt": null,
@@ -4512,13 +4561,13 @@
     "name": "COGDILL, THOMAS EARL RUDOLPH",
     "bookedAt": "2026-11-27T11:28:10",
     "location": "A21",
-    "arrestingAgency": "CCSO",
+    "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-11-27T11:31:02",
-        "arrestingAgency": "CCSO",
+        "arrestingAgency": "DOC",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410072208",
         "disposition": null,
@@ -4529,10 +4578,21 @@
       {
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-11-27T11:34:53",
-        "arrestingAgency": "CCSO",
+        "arrestingAgency": "DOC",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410073608",
         "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-07T14:06:52",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2410073608",
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null

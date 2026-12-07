@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T14:35:19",
+  "generatedAt": "2026-12-07T14:55:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 950,
-    "bookingsObserved": 784,
+    "bookingsTracked": 951,
+    "bookingsObserved": 785,
     "releasesObserved": 783,
-    "inCustody": 167,
-    "uniquePeople": 849
+    "inCustody": 168,
+    "uniquePeople": 850
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 4,
+      "booked": 5,
       "released": 20
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 142,
-      "pct": 6.8
+      "count": 144,
+      "pct": 6.9
     },
     {
       "name": "THEFT 3RD DEG",
@@ -204,7 +204,7 @@
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
       "count": 51,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
@@ -223,7 +223,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 39,
+      "count": 40,
       "pct": 1.9
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 176,
-      "pct": 18.6,
+      "count": 175,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,13 +283,13 @@
     },
     {
       "name": "CCCD",
-      "count": 106,
-      "pct": 11.2,
+      "count": 107,
+      "pct": 11.3,
       "label": "Cowlitz County Corrections"
     },
     {
       "name": "DOC",
-      "count": 59,
+      "count": 60,
       "pct": 6.3,
       "label": "Dept. of Corrections"
     },
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 576,
+      "count": 577,
       "pct": 27.7
     },
     {
@@ -347,12 +347,12 @@
     },
     {
       "name": "DOC COURT",
-      "count": 120,
-      "pct": 5.8
+      "count": 122,
+      "pct": 5.9
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
-      "count": 74,
+      "count": 75,
       "pct": 3.6
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 543.9
   },
   "bond": {
-    "withBond": 121,
+    "withBond": 122,
     "noBond": 46,
-    "medianBond": 4000,
+    "medianBond": 3750,
     "maxBond": 500000,
-    "totalBond": 4051950
+    "totalBond": 4052450
   },
   "chargesPerBooking": 2.2
 }
