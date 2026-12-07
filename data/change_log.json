@@ -4,10 +4,22 @@
     "inmateNumber": "18465",
     "name": "BROWN, EVAN HOWARD",
     "bookedAt": "2026-12-06T19:00:00",
-    "location": "INTAKE H6",
+    "location": "D16",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-06T19:35:57",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5a0902495",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-06T19:55:21",
     "releasedAt": null,
@@ -633,7 +645,7 @@
     "inmateNumber": "49470",
     "name": "MACKEY, DANIEL JOSEPH",
     "bookedAt": "2026-12-05T03:35:13",
-    "location": "INTAKE H7",
+    "location": "C11",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -20030,7 +20042,7 @@
     "inmateNumber": "307862",
     "name": "OKUTSU, SAVANNAH RAE",
     "bookedAt": "2026-10-26T19:17:14",
-    "location": "D16",
+    "location": "INTAKE H7",
     "arrestingAgency": "CCSO",
     "bondTotal": 10000,
     "charges": [
