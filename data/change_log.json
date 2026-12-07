@@ -1,5 +1,19 @@
 [
   {
+    "id": "362411-20261206174918",
+    "inmateNumber": "362411",
+    "name": "MANNING-RUIZ, JORDAN D'AIRE",
+    "bookedAt": "2026-12-06T17:49:18",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T18:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "294851-20261206154723",
     "inmateNumber": "294851",
     "name": "LUKER, JASON MANDEL",
