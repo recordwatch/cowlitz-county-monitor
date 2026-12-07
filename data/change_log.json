@@ -197,9 +197,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T21:55:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T14:15:26",
     "baseline": false
   },
   {
@@ -397,17 +397,6 @@
         "bondAmount": null
       },
       {
-        "description": "OBSTRUCTING PUBLIC SERVANT",
-        "offenseDate": "2026-12-06T09:03:48",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0438959",
-        "disposition": null,
-        "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
-      },
-      {
         "description": "RESISTING ARREST",
         "offenseDate": "2026-12-06T09:02:34",
         "arrestingAgency": "LVPD",
@@ -415,8 +404,19 @@
         "warrantNumber": "6A0438959",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-06T09:03:48",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0438959",
+        "disposition": null,
+        "billingAgency": "LVPD",
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -471,9 +471,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T19:55:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T14:15:26",
     "baseline": false
   },
   {
@@ -649,9 +649,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T12:55:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T14:15:26",
     "baseline": false
   },
   {
@@ -975,9 +975,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T00:15:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T14:15:26",
     "baseline": false
   },
   {
@@ -1694,8 +1694,8 @@
         "warrantNumber": "6A0446723",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -7543,6 +7543,17 @@
         "warrantNumber": "1810096208",
         "disposition": "Guilty",
         "billingAgency": "WDOC",
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-07T13:33:40",
+        "arrestingAgency": "DOC",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0407330",
+        "disposition": "Guilty",
+        "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
       }
