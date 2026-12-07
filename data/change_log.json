@@ -54,10 +54,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0449781",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -97,9 +97,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T02:55:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T13:55:18",
     "baseline": false
   },
   {
@@ -160,9 +160,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T22:10:27",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T13:55:18",
     "baseline": false
   },
   {
@@ -217,10 +217,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0444733",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -286,9 +286,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T18:35:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T13:55:18",
     "baseline": false
   },
   {
@@ -434,15 +434,15 @@
     "bondTotal": 500,
     "charges": [
       {
-        "description": "ILLEGAL POSS OF SHOPPING CART",
+        "description": "LITTERING",
         "offenseDate": "2026-12-06T08:39:02",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0203688",
-        "disposition": null,
+        "disposition": "Amended",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -623,9 +623,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T14:55:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T13:55:18",
     "baseline": false
   },
   {
@@ -987,18 +987,18 @@
     "bookedAt": "2026-12-04T18:52:56",
     "location": "C11",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 20000,
     "charges": [
       {
-        "description": "DUI - FELONY",
+        "description": "PHYSICAL CONTROL - FELONY",
         "offenseDate": "2026-12-04T19:02:52",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610077408",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       }
     ],
     "status": "in_custody",
@@ -1021,10 +1021,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0447738",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -1032,10 +1032,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447746",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -22112,7 +22112,7 @@
         "arrestingAgency": "DOC",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0355470",
-        "disposition": "Per. Recogn.",
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": null
