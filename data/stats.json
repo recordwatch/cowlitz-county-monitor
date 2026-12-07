@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:15:19",
+  "generatedAt": "2026-12-07T02:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 946,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 282,
+      "count": 283,
       "pct": 13.6
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 634,
+      "count": 635,
       "pct": 30.6
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 576,
-      "pct": 27.8
+      "pct": 27.7
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -476,7 +476,7 @@
     "noBond": 54,
     "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 4175450
+    "totalBond": 4176450
   },
   "chargesPerBooking": 2.2
 }

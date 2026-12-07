@@ -910,7 +910,7 @@
     "bookedAt": "2026-12-04T18:32:11",
     "location": "E14",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
@@ -918,6 +918,17 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0447738",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-07T01:51:00",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447746",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
