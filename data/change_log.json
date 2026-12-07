@@ -1,10 +1,24 @@
 [
   {
+    "id": "356548-20261207142821",
+    "inmateNumber": "356548",
+    "name": "KREGER, JASON LEE",
+    "bookedAt": "2026-12-07T14:28:21",
+    "location": "INTAKE H6",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T15:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "286808-20261207141237",
     "inmateNumber": "286808",
     "name": "TESTER, MICHAEL JOHN JR",
     "bookedAt": "2026-12-07T14:12:37",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H6",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -39,7 +53,7 @@
         "offenseDate": "2026-12-07T12:54:24",
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": null,
+        "warrantNumber": "6A0357325",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
