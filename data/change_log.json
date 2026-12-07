@@ -140,10 +140,10 @@
         "arrestingAgency": "KAPD",
         "court": "KALAMA MUNICIPAL COURT",
         "warrantNumber": "6a0439988",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -151,10 +151,10 @@
         "arrestingAgency": "KAPD",
         "court": "KALAMA MUNICIPAL COURT",
         "warrantNumber": "6a0439988",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -751,7 +751,7 @@
     "bookedAt": "2026-12-05T06:49:51",
     "location": "A16",
     "arrestingAgency": "WDPD",
-    "bondTotal": 500,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DUI",
@@ -761,8 +761,8 @@
         "warrantNumber": "6A0449513",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 2000
       },
       {
         "description": "DWLS 2ND",
@@ -781,10 +781,10 @@
         "arrestingAgency": "WDPD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0449514",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
