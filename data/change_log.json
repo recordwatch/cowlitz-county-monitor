@@ -1,5 +1,19 @@
 [
   {
+    "id": "18465-20261206190000",
+    "inmateNumber": "18465",
+    "name": "BROWN, EVAN HOWARD",
+    "bookedAt": "2026-12-06T19:00:00",
+    "location": "INTAKE H6",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T19:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362411-20261206174918",
     "inmateNumber": "362411",
     "name": "MANNING-RUIZ, JORDAN D'AIRE",
