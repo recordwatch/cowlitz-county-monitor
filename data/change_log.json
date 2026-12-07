@@ -1,5 +1,31 @@
 [
   {
+    "id": "243594-20261207125053",
+    "inmateNumber": "243594",
+    "name": "HUGDAHL, TYLER JAMES",
+    "bookedAt": "2026-12-07T12:50:53",
+    "location": "INTAKE H8",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "VEHICLE PROWLING 2ND DEGREE",
+        "offenseDate": "2026-12-07T12:54:24",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T13:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "97369-20261207111834",
     "inmateNumber": "97369",
     "name": "WILLIAMS, TORI ANN",
@@ -108,9 +134,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T00:35:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T13:35:17",
     "baseline": false
   },
   {
@@ -280,21 +306,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "1A0530585",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
-      },
-      {
-        "description": "DWLS 3RD",
-        "offenseDate": "2026-12-06T16:50:57",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0441967",
-        "disposition": null,
-        "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 500
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -305,7 +320,18 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 1500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-06T16:50:57",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0441967",
+        "disposition": null,
+        "billingAgency": "LVPD",
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -850,7 +876,7 @@
     "bookedAt": "2026-12-05T03:35:13",
     "location": "C11",
     "arrestingAgency": "KEPD",
-    "bondTotal": 1000,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "POSS W/INTENT",
@@ -860,8 +886,8 @@
         "warrantNumber": "2610077508",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       }
     ],
     "status": "in_custody",
@@ -34646,7 +34672,7 @@
     "inmateNumber": "92185",
     "name": "WOOD, JAMES MICHAEL",
     "bookedAt": "2026-07-20T06:08:24",
-    "location": "WSH",
+    "location": "INTAKE H6",
     "arrestingAgency": "CCSO",
     "bondTotal": 150000,
     "charges": [
