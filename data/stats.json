@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:35:17",
+  "generatedAt": "2026-12-06T22:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 945,
@@ -404,8 +404,8 @@
     },
     {
       "name": "D",
-      "count": 9,
-      "pct": 4.9
+      "count": 10,
+      "pct": 5.5
     },
     {
       "name": "E",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.3
+      "count": 5,
+      "pct": 2.7
     },
     {
       "name": "WSH",
@@ -469,7 +469,7 @@
       }
     ],
     "currentMedianDaysHeld": 20.2,
-    "currentLongestDaysHeld": 543.2
+    "currentLongestDaysHeld": 543.3
   },
   "bond": {
     "withBond": 128,
