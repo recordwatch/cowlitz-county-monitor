@@ -1,5 +1,19 @@
 [
   {
+    "id": "97369-20261207111834",
+    "inmateNumber": "97369",
+    "name": "WILLIAMS, TORI ANN",
+    "bookedAt": "2026-12-07T11:18:34",
+    "location": "INTAKE H1",
+    "arrestingAgency": "WDPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T11:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "36827-20261207023931",
     "inmateNumber": "36827",
     "name": "MCSKIMMING, WHITNEY ANNE",
@@ -40,10 +54,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T00148413",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "NVOL - WITHOUT ID",
@@ -51,10 +65,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T00148413",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -77,10 +91,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0449825",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "MINOR POSS &-O CONSU",
@@ -88,10 +102,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0449826",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -114,7 +128,7 @@
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T00719184",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -221,7 +235,7 @@
     "bookedAt": "2026-12-06T17:49:18",
     "location": "INTAKE H3",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DUI",
@@ -242,8 +256,8 @@
         "warrantNumber": "6A0449358",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -577,7 +591,7 @@
         "arrestingAgency": "DFW",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "5A0598725",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -5105,7 +5119,7 @@
     "bookedAt": "2026-11-25T04:47:36",
     "location": "INTAKE H2",
     "arrestingAgency": "CCSO",
-    "bondTotal": 21500,
+    "bondTotal": 20500,
     "charges": [
       {
         "description": "FELONY HARASSMENT",
@@ -5146,10 +5160,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339744",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CRIM TRESPASS 2ND",

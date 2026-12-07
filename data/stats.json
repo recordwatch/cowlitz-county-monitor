@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T11:35:17",
+  "generatedAt": "2026-12-07T11:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 948,
-    "bookingsObserved": 782,
+    "bookingsTracked": 949,
+    "bookingsObserved": 783,
     "releasesObserved": 771,
-    "inCustody": 177,
+    "inCustody": 178,
     "uniquePeople": 849
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 2,
+      "booked": 3,
       "released": 8
     }
   ],
@@ -284,7 +284,7 @@
     {
       "name": "CCCD",
       "count": 106,
-      "pct": 11.3,
+      "pct": 11.2,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "WDPD",
-      "count": 27,
-      "pct": 2.9,
+      "count": 28,
+      "pct": 3,
       "label": "Woodland Police"
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 37,
-      "pct": 20.9
+      "pct": 20.8
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 11.9
+      "pct": 11.8
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 23,
-      "pct": 13
+      "pct": 12.9
     },
     {
       "name": "F",
@@ -420,17 +420,17 @@
     {
       "name": "G",
       "count": 28,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.4
+      "count": 7,
+      "pct": 3.9
     },
     {
       "name": "WSH",
@@ -473,10 +473,10 @@
   },
   "bond": {
     "withBond": 129,
-    "noBond": 48,
+    "noBond": 49,
     "medianBond": 3000,
     "maxBond": 500000,
-    "totalBond": 4176950
+    "totalBond": 4175450
   },
   "chargesPerBooking": 2.2
 }
