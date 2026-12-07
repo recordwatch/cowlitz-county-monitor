@@ -1,5 +1,42 @@
 [
   {
+    "id": "183326-20261206233530",
+    "inmateNumber": "183326",
+    "name": "RAMOS, SERGIO",
+    "bookedAt": "2026-12-06T23:35:30",
+    "location": "INTAKE H3",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-06T23:39:43",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0449825",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "MINOR POSS &-O CONSU",
+        "offenseDate": "2026-12-06T23:41:26",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0449826",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T00:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362419-20261206214052",
     "inmateNumber": "362419",
     "name": "GREEN, ROBERT T",
