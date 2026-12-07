@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:15:19",
+  "generatedAt": "2026-12-06T22:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 945,
@@ -173,13 +173,13 @@
     },
     {
       "name": "DUI",
-      "count": 143,
+      "count": 144,
       "pct": 6.9
     },
     {
       "name": "DOC HOLD",
       "count": 142,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "THEFT 3RD DEG",
@@ -266,13 +266,13 @@
     {
       "name": "LVPD",
       "count": 358,
-      "pct": 38.2,
+      "pct": 38.1,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 174,
-      "pct": 18.6,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 46,
-      "pct": 4.9,
+      "count": 47,
+      "pct": 5,
       "label": "Washington State Patrol"
     },
     {
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 291,
-      "pct": 14
+      "count": 292,
+      "pct": 14.1
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -389,28 +389,28 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 37,
-      "pct": 20.4
+      "count": 38,
+      "pct": 20.9
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "C",
-      "count": 22,
-      "pct": 12.2
+      "count": 21,
+      "pct": 11.5
     },
     {
       "name": "D",
       "count": 9,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "E",
       "count": 25,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 6,
+      "pct": 3.3
     },
     {
       "name": "WSH",

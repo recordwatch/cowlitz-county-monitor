@@ -4,10 +4,22 @@
     "inmateNumber": "362419",
     "name": "GREEN, ROBERT T",
     "bookedAt": "2026-12-06T21:40:52",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "location": "INTAKE H3",
+    "arrestingAgency": "WSP",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-06T21:57:21",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-06T22:10:27",
     "releasedAt": null,
@@ -55,7 +67,7 @@
     "inmateNumber": "43076",
     "name": "LISTRO, ANTHONY VINCENT",
     "bookedAt": "2026-12-06T20:48:03",
-    "location": "C12",
+    "location": "C10",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -5606,7 +5618,7 @@
     "inmateNumber": "312532",
     "name": "PORTER, KENTON DAVID",
     "bookedAt": "2026-11-23T12:50:28",
-    "location": "C10",
+    "location": "A14",
     "arrestingAgency": "WDPD",
     "bondTotal": 8500,
     "charges": [
