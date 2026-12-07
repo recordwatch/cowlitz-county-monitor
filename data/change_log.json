@@ -1,5 +1,31 @@
 [
   {
+    "id": "36827-20261207023931",
+    "inmateNumber": "36827",
+    "name": "MCSKIMMING, WHITNEY ANNE",
+    "bookedAt": "2026-12-07T02:39:31",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-07T02:40:16",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T03:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "354209-20261207021750",
     "inmateNumber": "354209",
     "name": "VASQUEZ, MARIO URIEL PORFIRIO",
@@ -9,6 +35,17 @@
     "bondTotal": 1000,
     "charges": [
       {
+        "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
+        "offenseDate": "2026-12-07T02:22:29",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00148413",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
         "description": "NVOL - WITHOUT ID",
         "offenseDate": "2026-12-07T02:21:02",
         "arrestingAgency": "CCSO",
@@ -17,18 +54,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
-      },
-      {
-        "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
-        "offenseDate": "2026-12-07T02:22:29",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": "T00148413",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",

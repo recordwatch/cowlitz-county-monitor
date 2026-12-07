@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T02:55:20",
+  "generatedAt": "2026-12-07T03:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 947,
-    "bookingsObserved": 781,
+    "bookingsTracked": 948,
+    "bookingsObserved": 782,
     "releasesObserved": 763,
-    "inCustody": 184,
-    "uniquePeople": 848
+    "inCustody": 185,
+    "uniquePeople": 849
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 135,
+      "count": 136,
       "pct": 6.5
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 358,
-      "pct": 38,
+      "count": 359,
+      "pct": 38.1,
       "label": "Longview Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 635,
+      "count": 636,
       "pct": 30.6
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 543.4
   },
   "bond": {
-    "withBond": 130,
+    "withBond": 131,
     "noBond": 54,
-    "medianBond": 2750,
+    "medianBond": 2500,
     "maxBond": 500000,
-    "totalBond": 4177450
+    "totalBond": 4178450
   },
   "chargesPerBooking": 2.2
 }
