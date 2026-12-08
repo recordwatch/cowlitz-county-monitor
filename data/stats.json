@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T16:55:24",
+  "generatedAt": "2026-12-07T17:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 956,
-    "bookingsObserved": 790,
+    "bookingsTracked": 957,
+    "bookingsObserved": 791,
     "releasesObserved": 787,
-    "inCustody": 169,
+    "inCustody": 170,
     "uniquePeople": 855
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 10,
+      "booked": 11,
       "released": 24
     }
   ],
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 361,
-      "pct": 38,
+      "count": 362,
+      "pct": 38.1,
       "label": "Longview Police"
     },
     {
@@ -289,20 +289,20 @@
     },
     {
       "name": "DOC",
-      "count": 61,
-      "pct": 6.4,
+      "count": 62,
+      "pct": 6.5,
       "label": "Dept. of Corrections"
     },
     {
       "name": "WSP",
       "count": 47,
-      "pct": 5,
+      "pct": 4.9,
       "label": "Washington State Patrol"
     },
     {
       "name": "WDPD",
       "count": 28,
-      "pct": 3,
+      "pct": 2.9,
       "label": "Woodland Police"
     },
     {
@@ -394,8 +394,8 @@
     },
     {
       "name": "B",
-      "count": 28,
-      "pct": 16.9
+      "count": 29,
+      "pct": 17.5
     },
     {
       "name": "C",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 7,
-      "pct": 4.2
+      "count": 6,
+      "pct": 3.6
     },
     {
       "name": "WSH",
@@ -468,12 +468,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.9,
+    "currentMedianDaysHeld": 21.7,
     "currentLongestDaysHeld": 544
   },
   "bond": {
     "withBond": 118,
-    "noBond": 51,
+    "noBond": 52,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4047950
