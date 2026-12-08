@@ -1,5 +1,31 @@
 [
   {
+    "id": "25396-20261208103952",
+    "inmateNumber": "25396",
+    "name": "BODINE, ADAM ROBERT",
+    "bookedAt": "2026-12-08T10:39:52",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-08T10:44:13",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0517571",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T11:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "61787-20261208101445",
     "inmateNumber": "61787",
     "name": "FOLGER, SARAH MARIE",
@@ -30,7 +56,7 @@
     "inmateNumber": "53673",
     "name": "WILLIAMSON, COLBY MICHAEL ALLEN",
     "bookedAt": "2026-12-08T09:43:13",
-    "location": "INTAKE H2",
+    "location": "A13",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -56,7 +82,7 @@
     "inmateNumber": "6000",
     "name": "WIXON, DAVID LEE JR",
     "bookedAt": "2026-12-08T09:36:28",
-    "location": "1-PENDING BOOKING",
+    "location": "A10",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -65,7 +91,7 @@
         "offenseDate": "2026-12-08T10:10:14",
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2510044308",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",

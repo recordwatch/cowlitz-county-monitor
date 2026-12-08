@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T10:55:30",
+  "generatedAt": "2026-12-08T11:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 971,
-    "bookingsObserved": 805,
+    "bookingsTracked": 972,
+    "bookingsObserved": 806,
     "releasesObserved": 792,
-    "inCustody": 179,
-    "uniquePeople": 867
+    "inCustody": 180,
+    "uniquePeople": 868
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 8,
+      "booked": 9,
       "released": 5
     }
   ],
@@ -172,12 +172,12 @@
       "pct": 8.5
     },
     {
-      "name": "DOC HOLD",
-      "count": 149,
-      "pct": 7
+      "name": "DUI",
+      "count": 150,
+      "pct": 7.1
     },
     {
-      "name": "DUI",
+      "name": "DOC HOLD",
       "count": 149,
       "pct": 7
     },
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 112,
-      "pct": 11.6,
+      "count": 113,
+      "pct": 11.7,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 647,
+      "count": 648,
       "pct": 30.6
     },
     {
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 33,
-      "pct": 18.8
+      "count": 35,
+      "pct": 19.8
     },
     {
       "name": "B",
@@ -400,17 +400,17 @@
     {
       "name": "C",
       "count": 22,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "D",
       "count": 10,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "E",
       "count": 23,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 33,
-      "pct": 18.8
+      "pct": 18.6
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.4
+      "count": 5,
+      "pct": 2.8
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.4
+      "pct": 7.3
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.5,
+    "currentMedianDaysHeld": 21.4,
     "currentLongestDaysHeld": 544.8
   },
   "bond": {
     "withBond": 122,
-    "noBond": 57,
+    "noBond": 58,
     "medianBond": 3750,
     "maxBond": 500000,
     "totalBond": 4054850
