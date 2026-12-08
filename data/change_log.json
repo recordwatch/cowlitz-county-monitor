@@ -1,9 +1,35 @@
 [
   {
+    "id": "105405-20261207202012",
+    "inmateNumber": "105405",
+    "name": "HELLEM, JOSEPH CLAYTON",
+    "bookedAt": "2026-12-07T20:20:12",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-07T20:27:35",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T20:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "341244-20261207194255",
     "inmateNumber": "341244",
     "name": "AHLQUIST, MATTHEW WILLIAM",
-    "bookedAt": "2026-12-07T19:42:55",
+    "bookedAt": "2026-12-07T19:00:00",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
@@ -59,7 +85,19 @@
     "location": "INTAKE H5",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-07T20:19:32",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00065266",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T20:15:19",
     "releasedAt": null,
@@ -96,7 +134,7 @@
     "inmateNumber": "277224",
     "name": "HUGDAHL, CAMERON JOSEPH",
     "bookedAt": "2026-12-07T16:46:04",
-    "location": "INTAKE H3",
+    "location": "C12",
     "arrestingAgency": "KEPD",
     "bondTotal": 1500,
     "charges": [
