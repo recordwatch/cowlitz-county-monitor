@@ -1,5 +1,19 @@
 [
   {
+    "id": "362461-20261208091929",
+    "inmateNumber": "362461",
+    "name": "MOORE, GREGORY ANTONEO",
+    "bookedAt": "2026-12-08T09:19:29",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WDPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T09:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "204275-20261208044854",
     "inmateNumber": "204275",
     "name": "GILSTRAP, PAUL TYSON",
@@ -21610,20 +21624,9 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510009408",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": "None",
-        "bondAmount": null
-      },
-      {
-        "description": "CONTEMPT OF COURT",
-        "offenseDate": "2026-10-25T10:03:41",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2510009408",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
         "bondAmount": null
       },
       {
@@ -21632,10 +21635,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510019308",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 30000
+        "bondAmount": null
       },
       {
         "description": "FELONY TELEPHONE HARASSMENT",
@@ -21643,7 +21646,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510019308",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -21654,7 +21657,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510019308",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -21665,7 +21668,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510019308",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -23281,15 +23284,15 @@
         "bondAmount": null
       },
       {
-        "description": "CONTEMPT OF COURT",
+        "description": "ATTEMPT TO ELUDE",
         "offenseDate": "2026-10-21T11:29:33",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610008408",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "Secured",
-        "bondAmount": 20000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",

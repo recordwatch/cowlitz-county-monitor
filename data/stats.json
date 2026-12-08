@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T09:35:17",
+  "generatedAt": "2026-12-08T09:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 966,
-    "bookingsObserved": 800,
+    "bookingsTracked": 967,
+    "bookingsObserved": 801,
     "releasesObserved": 790,
-    "inCustody": 176,
-    "uniquePeople": 862
+    "inCustody": 177,
+    "uniquePeople": 863
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 3,
+      "booked": 4,
       "released": 3
     }
   ],
@@ -188,8 +188,8 @@
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 69,
-      "pct": 3.3
+      "count": 67,
+      "pct": 3.2
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -278,13 +278,13 @@
     {
       "name": "KEPD",
       "count": 135,
-      "pct": 14.1,
+      "pct": 14,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
       "count": 110,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "WDPD",
-      "count": 28,
-      "pct": 2.9,
+      "count": 29,
+      "pct": 3,
       "label": "Woodland Police"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 583,
+      "count": 582,
       "pct": 27.6
     },
     {
@@ -343,7 +343,7 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 271,
-      "pct": 12.8
+      "pct": 12.9
     },
     {
       "name": "DOC COURT",
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 121,
-    "noBond": 55,
+    "noBond": 56,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4052450
