@@ -7078,9 +7078,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-22T00:15:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T06:15:24",
     "baseline": false
   },
   {
