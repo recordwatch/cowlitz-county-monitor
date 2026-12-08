@@ -4,7 +4,7 @@
     "inmateNumber": "204275",
     "name": "GILSTRAP, PAUL TYSON",
     "bookedAt": "2026-12-08T04:48:54",
-    "location": "INTAKE H3",
+    "location": "C13",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -7064,7 +7064,7 @@
         "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       },
       {
         "description": "THEFT 3RD DEG",
