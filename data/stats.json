@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:15:20",
+  "generatedAt": "2026-12-08T10:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 970,
@@ -198,8 +198,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 58,
-      "pct": 2.7
+      "count": 59,
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 111,
-      "pct": 11.5,
+      "count": 112,
+      "pct": 11.6,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "WDPD",
-      "count": 29,
-      "pct": 3,
+      "count": 28,
+      "pct": 2.9,
       "label": "Woodland Police"
     },
     {
@@ -352,8 +352,8 @@
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
-      "count": 77,
-      "pct": 3.6
+      "count": 78,
+      "pct": 3.7
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -389,18 +389,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 32,
-      "pct": 18.3
+      "count": 33,
+      "pct": 18.8
     },
     {
       "name": "B",
       "count": 27,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "C",
       "count": 22,
-      "pct": 12.6
+      "pct": 12.5
     },
     {
       "name": "D",
@@ -415,12 +415,12 @@
     {
       "name": "F",
       "count": 5,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "G",
       "count": 34,
-      "pct": 19.4
+      "pct": 19.3
     },
     {
       "name": "H",
@@ -430,7 +430,7 @@
     {
       "name": "INTAKE",
       "count": 5,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "WSH",

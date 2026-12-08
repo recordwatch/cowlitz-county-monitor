@@ -46,7 +46,7 @@
     "inmateNumber": "362461",
     "name": "MOORE, GREGORY ANTONEO",
     "bookedAt": "2026-12-08T09:19:29",
-    "location": "1-PENDING BOOKING",
+    "location": "A10",
     "arrestingAgency": "WDPD",
     "bondTotal": 2000,
     "charges": [
@@ -159,7 +159,7 @@
     "bookedAt": "2026-12-08T00:37:26",
     "location": "A11",
     "arrestingAgency": "LVPD",
-    "bondTotal": 2500,
+    "bondTotal": 1500,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -178,10 +178,10 @@
         "arrestingAgency": "LVPD",
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "5A0991866",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -2015,13 +2015,24 @@
     "name": "SPLAINE, JUSTIN TYLOR",
     "bookedAt": "2026-12-03T16:09:03",
     "location": "F10",
-    "arrestingAgency": "WDPD",
-    "bondTotal": 1500,
+    "arrestingAgency": "CCCD",
+    "bondTotal": 2500,
     "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-08T09:50:30",
+        "arrestingAgency": "CCCD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0359303",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-03T16:14:32",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0437470",
         "disposition": null,
@@ -2032,7 +2043,7 @@
       {
         "description": "PROTECTION ORDER VIOLATION DISTANCE",
         "offenseDate": "2026-12-03T16:13:01",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0437471",
         "disposition": null,
@@ -12415,7 +12426,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 100
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
