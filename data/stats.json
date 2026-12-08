@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T13:35:20",
+  "generatedAt": "2026-12-08T13:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 973,
-    "bookingsObserved": 807,
+    "bookingsTracked": 974,
+    "bookingsObserved": 808,
     "releasesObserved": 794,
-    "inCustody": 179,
-    "uniquePeople": 869
+    "inCustody": 180,
+    "uniquePeople": 870
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 10,
+      "booked": 11,
       "released": 7
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 289,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
@@ -172,19 +172,19 @@
       "pct": 8.5
     },
     {
+      "name": "DOC HOLD",
+      "count": 150,
+      "pct": 7.1
+    },
+    {
       "name": "DUI",
       "count": 150,
       "pct": 7.1
     },
     {
-      "name": "DOC HOLD",
-      "count": 149,
-      "pct": 7
-    },
-    {
       "name": "THEFT 3RD DEG",
-      "count": 138,
-      "pct": 6.5
+      "count": 139,
+      "pct": 6.6
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 367,
-      "pct": 38,
+      "count": 366,
+      "pct": 37.8,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 177,
-      "pct": 18.3,
+      "count": 178,
+      "pct": 18.4,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 135,
-      "pct": 14,
+      "pct": 13.9,
       "label": "Kelso Police"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 65,
-      "pct": 6.7,
+      "count": 66,
+      "pct": 6.8,
       "label": "Dept. of Corrections"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 649,
+      "count": 650,
       "pct": 30.7
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 127,
+      "count": 128,
       "pct": 6
     },
     {
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 35,
-      "pct": 19.6
+      "count": 36,
+      "pct": 20.1
     },
     {
       "name": "B",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",
@@ -468,15 +468,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.6,
+    "currentMedianDaysHeld": 21.5,
     "currentLongestDaysHeld": 544.9
   },
   "bond": {
-    "withBond": 121,
-    "noBond": 58,
+    "withBond": 123,
+    "noBond": 57,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4053350
+    "totalBond": 4118350
   },
   "chargesPerBooking": 2.2
 }

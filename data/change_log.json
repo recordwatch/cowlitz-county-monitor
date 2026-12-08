@@ -1,10 +1,36 @@
 [
   {
+    "id": "183979-20261208132013",
+    "inmateNumber": "183979",
+    "name": "NORRIS, JOHN ERIC LEE",
+    "bookedAt": "2026-12-08T13:20:13",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-08T13:23:36",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2510001908",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T13:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "87367-20261208123442",
     "inmateNumber": "87367",
     "name": "SHAFFER, DYLAN WALKER",
     "bookedAt": "2026-12-08T12:34:42",
-    "location": "INTAKE H2",
+    "location": "A22",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -224,24 +250,24 @@
     "name": "DILLS, JOSEPH ALLEN",
     "bookedAt": "2026-12-08T01:24:55",
     "location": "A15",
-    "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "arrestingAgency": "CCSO",
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
         "offenseDate": "2026-12-08T01:36:27",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610077708",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 50000
       },
       {
         "description": "FELONY HARASSMENT",
         "offenseDate": "2026-12-08T01:39:11",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610077708",
         "disposition": null,
@@ -252,7 +278,7 @@
       {
         "description": "INTERFERING DV REPORTING",
         "offenseDate": "2026-12-08T01:37:51",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610077708",
         "disposition": null,
@@ -514,7 +540,7 @@
     "bookedAt": "2026-12-07T16:16:59",
     "location": "INTAKE H6",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "FUGITIVE FRM JUSTICE",
@@ -524,8 +550,8 @@
         "warrantNumber": "2610077808",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 15000
       }
     ],
     "status": "in_custody",
@@ -570,7 +596,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0715779",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -3514,6 +3540,17 @@
         "bondAmount": null
       },
       {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-08T13:22:49",
+        "arrestingAgency": "KEPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0417667",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-01T03:22:37",
         "arrestingAgency": "KEPD",
@@ -5574,10 +5611,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0442542",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -12866,7 +12903,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       },
       {
         "description": "CARRY CONCEAL WEAPON",
