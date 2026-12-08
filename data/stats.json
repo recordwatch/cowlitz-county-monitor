@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T15:35:20",
+  "generatedAt": "2026-12-08T15:55:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 975,
-    "bookingsObserved": 809,
+    "bookingsTracked": 976,
+    "bookingsObserved": 810,
     "releasesObserved": 796,
-    "inCustody": 179,
-    "uniquePeople": 871
+    "inCustody": 180,
+    "uniquePeople": 872
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 12,
+      "booked": 13,
       "released": 9
     }
   ],
@@ -168,8 +168,13 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 181,
-      "pct": 8.5
+      "count": 182,
+      "pct": 8.6
+    },
+    {
+      "name": "DUI",
+      "count": 151,
+      "pct": 7.1
     },
     {
       "name": "DOC HOLD",
@@ -177,14 +182,9 @@
       "pct": 7.1
     },
     {
-      "name": "DUI",
-      "count": 150,
-      "pct": 7.1
-    },
-    {
       "name": "THEFT 3RD DEG",
       "count": 139,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -208,7 +208,7 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 48,
+      "count": 49,
       "pct": 2.3
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 366,
+      "count": 367,
       "pct": 37.8,
       "label": "Longview Police"
     },
@@ -284,7 +284,7 @@
     {
       "name": "CCCD",
       "count": 113,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "WSP",
       "count": 47,
-      "pct": 4.9,
+      "pct": 4.8,
       "label": "Washington State Patrol"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 650,
-      "pct": 30.7
+      "pct": 30.6
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 300,
-      "pct": 14.2
+      "count": 303,
+      "pct": 14.3
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 36,
-      "pct": 20.1
+      "pct": 20
     },
     {
       "name": "B",
       "count": 31,
-      "pct": 17.3
+      "pct": 17.2
     },
     {
       "name": "C",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 22,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 33,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 6,
+      "pct": 3.3
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.3
+      "pct": 7.2
     }
   ],
   "stay": {
@@ -468,15 +468,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.5,
-    "currentLongestDaysHeld": 544.9
+    "currentMedianDaysHeld": 21.4,
+    "currentLongestDaysHeld": 545
   },
   "bond": {
-    "withBond": 124,
+    "withBond": 125,
     "noBond": 55,
-    "medianBond": 4500,
+    "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4341350
+    "totalBond": 4342850
   },
   "chargesPerBooking": 2.2
 }

@@ -1,5 +1,53 @@
 [
   {
+    "id": "592-20261208150754",
+    "inmateNumber": "592",
+    "name": "DEWHITT, ROBIN SCOTT",
+    "bookedAt": "2026-12-08T15:07:54",
+    "location": "INTAKE H3",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-08T15:16:11",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0448925",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-08T15:16:46",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0448925",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-08T15:14:12",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0448925",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T15:55:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "242015-20261208145152",
     "inmateNumber": "242015",
     "name": "DETERING, SHAWNA LEE",
@@ -260,7 +308,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0357343",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -334,7 +382,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0494791",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -345,7 +393,7 @@
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "5A0991866",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "CRPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -356,7 +404,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279356",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -549,7 +597,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2310023908",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -649,7 +697,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2310500128",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -675,7 +723,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0212426",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
