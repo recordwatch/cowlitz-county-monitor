@@ -4,7 +4,7 @@
     "inmateNumber": "25396",
     "name": "BODINE, ADAM ROBERT",
     "bookedAt": "2026-12-08T10:39:52",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -16,13 +16,13 @@
         "warrantNumber": "5A0517571",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       }
     ],
-    "status": "released",
+    "status": "in_custody",
     "firstSeen": "2026-12-08T11:15:19",
-    "releasedAt": "2026-12-08T11:35:19",
+    "releasedAt": null,
     "baseline": false
   },
   {
@@ -30,7 +30,7 @@
     "inmateNumber": "61787",
     "name": "FOLGER, SARAH MARIE",
     "bookedAt": "2026-12-08T10:14:45",
-    "location": "1-PENDING BOOKING",
+    "location": "E14",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
@@ -108,7 +108,7 @@
     "inmateNumber": "350340",
     "name": "PHILLIPS, RANDY JOE",
     "bookedAt": "2026-12-08T09:26:30",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCCD",
     "bondTotal": 1000,
     "charges": [
@@ -117,7 +117,7 @@
         "offenseDate": "2026-12-08T10:45:55",
         "arrestingAgency": "CCCD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "5a0697793",
+        "warrantNumber": "5A0697793",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
