@@ -1,10 +1,58 @@
 [
   {
+    "id": "30561-20261208012455",
+    "inmateNumber": "30561",
+    "name": "DILLS, JOSEPH ALLEN",
+    "bookedAt": "2026-12-08T01:24:55",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-08T01:36:27",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "FELONY HARASSMENT",
+        "offenseDate": "2026-12-08T01:39:11",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "INTERFERING DV REPORTING",
+        "offenseDate": "2026-12-08T01:37:51",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T02:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "339711-20261208003726",
     "inmateNumber": "339711",
-    "name": "MOODY, MICHAEL VINCENT",
+    "name": "MOODY, MICHAEL VINCENT JR",
     "bookedAt": "2026-12-08T00:37:26",
-    "location": "INTAKE H3",
+    "location": "A11",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
