@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:35:19",
+  "generatedAt": "2026-12-08T01:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 964,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 287,
-      "pct": 13.6
+      "count": 288,
+      "pct": 13.7
     },
     {
       "name": "DWLS 3RD",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 644,
+      "count": 645,
       "pct": 30.6
     },
     {
@@ -476,7 +476,7 @@
     "noBond": 56,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4052450
+    "totalBond": 4053450
   },
   "chargesPerBooking": 2.2
 }

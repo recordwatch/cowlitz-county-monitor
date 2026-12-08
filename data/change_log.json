@@ -6,7 +6,7 @@
     "bookedAt": "2026-12-08T00:37:26",
     "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -25,6 +25,17 @@
         "arrestingAgency": "LVPD",
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "5A0991866",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-08T01:06:06",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0279356",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
