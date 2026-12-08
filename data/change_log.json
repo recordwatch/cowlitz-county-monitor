@@ -1,5 +1,19 @@
 [
   {
+    "id": "357628-20261207154232",
+    "inmateNumber": "357628",
+    "name": "TAYLOR, KALE MARTIN",
+    "bookedAt": "2026-12-07T15:42:32",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T16:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "283955-20261207145212",
     "inmateNumber": "283955",
     "name": "WORDEN, DEAN JEROME WESLEY",
@@ -21,7 +35,19 @@
     "location": "INTAKE H6",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-07T15:39:07",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610043408",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T15:15:19",
     "releasedAt": null,
@@ -2659,7 +2685,7 @@
     "inmateNumber": "293948",
     "name": "MATTSON, TAMMY LEE",
     "bookedAt": "2026-12-01T13:17:18",
-    "location": "D23",
+    "location": "D22",
     "arrestingAgency": "KEPD",
     "bondTotal": 4000,
     "charges": [
@@ -11607,7 +11633,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0418772",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -21139,7 +21165,7 @@
     "inmateNumber": "339276",
     "name": "PEARSON, COLBY THEODORE",
     "bookedAt": "2026-10-25T09:52:05",
-    "location": "F12",
+    "location": "B22",
     "arrestingAgency": "CCSO",
     "bondTotal": 30000,
     "charges": [
