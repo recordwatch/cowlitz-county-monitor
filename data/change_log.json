@@ -1,5 +1,31 @@
 [
   {
+    "id": "204275-20261208044854",
+    "inmateNumber": "204275",
+    "name": "GILSTRAP, PAUL TYSON",
+    "bookedAt": "2026-12-08T04:48:54",
+    "location": "INTAKE H3",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-08T04:58:58",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447735",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T05:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "30561-20261208012455",
     "inmateNumber": "30561",
     "name": "DILLS, JOSEPH ALLEN",
@@ -50,7 +76,7 @@
   {
     "id": "339711-20261208003726",
     "inmateNumber": "339711",
-    "name": "MOODY, MICHAEL VINCENT JR",
+    "name": "MOODY, MICHAEL VINCENT Jr",
     "bookedAt": "2026-12-08T00:37:26",
     "location": "A11",
     "arrestingAgency": "LVPD",
