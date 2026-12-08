@@ -58,7 +58,19 @@
     "location": "INTAKE H3",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-07T18:39:13",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2310023908",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T17:15:20",
     "releasedAt": null,
@@ -67,12 +79,24 @@
   {
     "id": "362445-20261207161659",
     "inmateNumber": "362445",
-    "name": "WOOD, ANGEL",
+    "name": "WOOD, ANGEL MARIE",
     "bookedAt": "2026-12-07T16:16:59",
     "location": "INTAKE H6",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "offenseDate": "2026-12-07T18:27:50",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T16:55:24",
     "releasedAt": null,
@@ -83,7 +107,7 @@
     "inmateNumber": "166267",
     "name": "MCCRANDALL, BILLIE JEAN",
     "bookedAt": "2026-12-07T15:46:54",
-    "location": "INTAKE H6",
+    "location": "E11",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
