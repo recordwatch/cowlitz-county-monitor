@@ -1,5 +1,19 @@
 [
   {
+    "id": "339711-20261208003726",
+    "inmateNumber": "339711",
+    "name": "MOODY, MICHAEL VINCENT",
+    "bookedAt": "2026-12-08T00:37:26",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T01:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "105405-20261207202012",
     "inmateNumber": "105405",
     "name": "HELLEM, JOSEPH CLAYTON",
