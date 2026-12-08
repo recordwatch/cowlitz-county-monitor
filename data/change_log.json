@@ -4,7 +4,7 @@
     "inmateNumber": "183979",
     "name": "NORRIS, JOHN ERIC LEE",
     "bookedAt": "2026-12-08T13:20:13",
-    "location": "1-PENDING BOOKING",
+    "location": "D25",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -347,7 +347,7 @@
     "bookedAt": "2026-12-07T20:20:12",
     "location": "A11",
     "arrestingAgency": "KEPD",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOL PREV CONVICTI",
@@ -357,8 +357,8 @@
         "warrantNumber": "2610077908",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 25000
       }
     ],
     "status": "in_custody",
@@ -666,7 +666,7 @@
     "bookedAt": "2026-12-07T14:28:21",
     "location": "B25",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 200000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -676,8 +676,8 @@
         "warrantNumber": "2610043408",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 200000
       }
     ],
     "status": "in_custody",
@@ -12917,9 +12917,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-11T23:30:33",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T14:15:26",
     "baseline": false
   },
   {
