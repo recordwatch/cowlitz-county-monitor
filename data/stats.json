@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T12:55:17",
+  "generatedAt": "2026-12-08T13:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 972,
-    "bookingsObserved": 806,
+    "bookingsTracked": 973,
+    "bookingsObserved": 807,
     "releasesObserved": 794,
-    "inCustody": 178,
-    "uniquePeople": 868
+    "inCustody": 179,
+    "uniquePeople": 869
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 9,
+      "booked": 10,
       "released": 7
     }
   ],
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 176,
-      "pct": 18.2,
+      "count": 177,
+      "pct": 18.3,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 582,
+      "count": 583,
       "pct": 27.5
     },
     {
@@ -390,37 +390,37 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 19.7
+      "pct": 19.6
     },
     {
       "name": "B",
-      "count": 30,
-      "pct": 16.9
+      "count": 31,
+      "pct": 17.3
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 11.8
+      "pct": 11.7
     },
     {
       "name": "D",
       "count": 9,
-      "pct": 5.1
+      "pct": 5
     },
     {
       "name": "E",
       "count": 24,
-      "pct": 13.5
+      "pct": 13.4
     },
     {
       "name": "F",
-      "count": 5,
-      "pct": 2.8
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "G",
       "count": 33,
-      "pct": 18.5
+      "pct": 18.4
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.2
+      "count": 5,
+      "pct": 2.8
     },
     {
       "name": "WSH",
@@ -469,11 +469,11 @@
       }
     ],
     "currentMedianDaysHeld": 21.6,
-    "currentLongestDaysHeld": 544.8
+    "currentLongestDaysHeld": 544.9
   },
   "bond": {
     "withBond": 121,
-    "noBond": 57,
+    "noBond": 58,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4053350
