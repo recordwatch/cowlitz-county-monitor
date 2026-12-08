@@ -4,7 +4,7 @@
     "inmateNumber": "25396",
     "name": "BODINE, ADAM ROBERT",
     "bookedAt": "2026-12-08T10:39:52",
-    "location": "INTAKE H3",
+    "location": "B20",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -108,7 +108,7 @@
     "inmateNumber": "350340",
     "name": "PHILLIPS, RANDY JOE",
     "bookedAt": "2026-12-08T09:26:30",
-    "location": "INTAKE H3",
+    "location": "B23",
     "arrestingAgency": "CCCD",
     "bondTotal": 1000,
     "charges": [
