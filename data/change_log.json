@@ -1,5 +1,31 @@
 [
   {
+    "id": "242015-20261208145152",
+    "inmateNumber": "242015",
+    "name": "DETERING, SHAWNA LEE",
+    "bookedAt": "2026-12-08T14:51:52",
+    "location": "INTAKE H2",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-08T14:54:48",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "1A0424973",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T15:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "183979-20261208132013",
     "inmateNumber": "183979",
     "name": "NORRIS, JOHN ERIC LEE",
@@ -602,9 +628,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T16:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T15:35:20",
     "baseline": false
   },
   {
@@ -753,7 +779,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2510183806",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -764,7 +790,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0369508",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -5278,7 +5304,7 @@
         "arrestingAgency": "DOC",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410072208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -5289,7 +5315,7 @@
         "arrestingAgency": "DOC",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410073608",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
