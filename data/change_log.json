@@ -30,7 +30,7 @@
     "inmateNumber": "341244",
     "name": "AHLQUIST, MATTHEW WILLIAM",
     "bookedAt": "2026-12-07T19:00:00",
-    "location": "1-PENDING BOOKING",
+    "location": "A12",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -56,7 +56,7 @@
     "inmateNumber": "330831",
     "name": "COLLUM, BRANDI JOANN",
     "bookedAt": "2026-12-07T19:00:00",
-    "location": "INTAKE H5",
+    "location": "E12",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -82,7 +82,7 @@
     "inmateNumber": "274946",
     "name": "HART ESTAY, JAIDEN JEANNE",
     "bookedAt": "2026-12-07T19:00:00",
-    "location": "INTAKE H5",
+    "location": "E12",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -8684,7 +8684,7 @@
     "bookedAt": "2026-11-19T19:48:49",
     "location": "A14",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 1500,
     "charges": [
       {
         "description": "DOC HOLD",
@@ -8718,6 +8718,28 @@
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-07T20:50:11",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0124074",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-07T20:51:18",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0124075",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
       },
       {
         "description": "LEGEND DRUG-POSS NO PRESC",
