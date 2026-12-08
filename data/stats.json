@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:15:19",
+  "generatedAt": "2026-12-08T01:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 964,
@@ -164,12 +164,12 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 287,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
-      "count": 178,
-      "pct": 8.5
+      "count": 180,
+      "pct": 8.6
     },
     {
       "name": "DUI",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 643,
+      "count": 644,
       "pct": 30.6
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
-      "count": 30,
-      "pct": 1.4
+      "count": 31,
+      "pct": 1.5
     },
     {
       "name": "DOC CONTRACT COURT",
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 32,
-      "pct": 18.2
+      "pct": 18.1
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.5
+      "pct": 16.4
     },
     {
       "name": "C",
@@ -405,12 +405,12 @@
     {
       "name": "D",
       "count": 10,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "E",
       "count": 23,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 34,
-      "pct": 19.3
+      "pct": 19.2
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 6,
+      "pct": 3.4
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.4
+      "pct": 7.3
     }
   ],
   "stay": {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 544.4
   },
   "bond": {
-    "withBond": 120,
-    "noBond": 57,
+    "withBond": 121,
+    "noBond": 56,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4050950
+    "totalBond": 4052450
   },
   "chargesPerBooking": 2.2
 }
