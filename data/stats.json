@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T16:35:17",
+  "generatedAt": "2026-12-07T16:55:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 955,
-    "bookingsObserved": 789,
+    "bookingsTracked": 956,
+    "bookingsObserved": 790,
     "releasesObserved": 787,
-    "inCustody": 168,
-    "uniquePeople": 854
+    "inCustody": 169,
+    "uniquePeople": 855
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 9,
+      "booked": 10,
       "released": 24
     }
   ],
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 640,
-      "pct": 30.6
+      "count": 641,
+      "pct": 30.7
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -404,8 +404,8 @@
     },
     {
       "name": "D",
-      "count": 9,
-      "pct": 5.4
+      "count": 10,
+      "pct": 6
     },
     {
       "name": "E",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 8,
-      "pct": 4.8
+      "count": 7,
+      "pct": 4.2
     },
     {
       "name": "WSH",
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 118,
-    "noBond": 50,
+    "noBond": 51,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4047950

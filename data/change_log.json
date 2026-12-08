@@ -1,5 +1,19 @@
 [
   {
+    "id": "362445-20261207161659",
+    "inmateNumber": "362445",
+    "name": "WOOD, ANGEL",
+    "bookedAt": "2026-12-07T16:16:59",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T16:55:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "166267-20261207154654",
     "inmateNumber": "166267",
     "name": "MCCRANDALL, BILLIE JEAN",
@@ -28,6 +42,17 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "VEHICLE PROWLING 2ND DEGREE",
+        "offenseDate": "2026-12-07T16:04:19",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0715779",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -107,7 +132,7 @@
     "inmateNumber": "286808",
     "name": "TESTER, MICHAEL JOHN JR",
     "bookedAt": "2026-12-07T14:12:37",
-    "location": "INTAKE H6",
+    "location": "D23",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
