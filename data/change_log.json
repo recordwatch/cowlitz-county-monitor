@@ -91,7 +91,7 @@
         "offenseDate": "2026-12-08T10:10:14",
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
-        "warrantNumber": "2510044308",
+        "warrantNumber": "2410044308",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
@@ -109,13 +109,13 @@
     "name": "PHILLIPS, RANDY JOE",
     "bookedAt": "2026-12-08T09:26:30",
     "location": "B23",
-    "arrestingAgency": "CCCD",
+    "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-12-08T10:45:55",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0697793",
         "disposition": null,
@@ -450,9 +450,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T17:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T12:55:17",
     "baseline": false
   },
   {
@@ -638,7 +638,7 @@
     "inmateNumber": "286808",
     "name": "TESTER, MICHAEL JOHN JR",
     "bookedAt": "2026-12-07T14:12:37",
-    "location": "D24",
+    "location": "B14",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -680,9 +680,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T13:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T12:55:17",
     "baseline": false
   },
   {

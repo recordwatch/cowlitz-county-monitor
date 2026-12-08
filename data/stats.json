@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T12:35:17",
+  "generatedAt": "2026-12-08T12:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 972,
     "bookingsObserved": 806,
-    "releasesObserved": 792,
-    "inCustody": 180,
+    "releasesObserved": 794,
+    "inCustody": 178,
     "uniquePeople": 868
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-08",
       "booked": 9,
-      "released": 5
+      "released": 7
     }
   ],
   "topCharges": [
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 366,
-      "pct": 37.9,
+      "count": 367,
+      "pct": 38,
       "label": "Longview Police"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 113,
-      "pct": 11.7,
+      "count": 112,
+      "pct": 11.6,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 19.4
+      "pct": 19.7
     },
     {
       "name": "B",
-      "count": 29,
-      "pct": 16.1
+      "count": 30,
+      "pct": 16.9
     },
     {
       "name": "C",
-      "count": 22,
-      "pct": 12.2
+      "count": 21,
+      "pct": 11.8
     },
     {
       "name": "D",
-      "count": 10,
-      "pct": 5.6
+      "count": 9,
+      "pct": 5.1
     },
     {
       "name": "E",
       "count": 24,
-      "pct": 13.3
+      "pct": 13.5
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 33,
-      "pct": 18.3
+      "pct": 18.5
     },
     {
       "name": "H",
@@ -429,27 +429,27 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.2
+      "pct": 7.3
     }
   ],
   "stay": {
-    "releasedCount": 792,
+    "releasedCount": 794,
     "medianDays": 2,
     "meanDays": 12.4,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 276
+        "count": 277
       },
       {
         "label": "1–3 days",
-        "count": 205
+        "count": 206
       },
       {
         "label": "3–7 days",
@@ -468,15 +468,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.5,
+    "currentMedianDaysHeld": 21.6,
     "currentLongestDaysHeld": 544.8
   },
   "bond": {
-    "withBond": 123,
+    "withBond": 121,
     "noBond": 57,
-    "medianBond": 3500,
+    "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4055850
+    "totalBond": 4053350
   },
   "chargesPerBooking": 2.2
 }
