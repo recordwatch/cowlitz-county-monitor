@@ -1,13 +1,78 @@
 [
   {
+    "id": "53673-20261208094313",
+    "inmateNumber": "53673",
+    "name": "WILLIAMSON, COLBY MICHAEL ALLEN",
+    "bookedAt": "2026-12-08T09:43:13",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T10:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "6000-20261208093628",
+    "inmateNumber": "6000",
+    "name": "WIXON, DAVID LEE JR",
+    "bookedAt": "2026-12-08T09:36:28",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T10:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "350340-20261208092630",
+    "inmateNumber": "350340",
+    "name": "PHILLIPS, RANDY JOE",
+    "bookedAt": "2026-12-08T09:26:30",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T10:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362461-20261208091929",
     "inmateNumber": "362461",
     "name": "MOORE, GREGORY ANTONEO",
     "bookedAt": "2026-12-08T09:19:29",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WDPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-08T09:29:28",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0295348",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "USE/POSS LOADED FIREARM IN VEHICLE",
+        "offenseDate": "2026-12-08T09:30:22",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0295349",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-08T09:55:17",
     "releasedAt": null,
@@ -1861,9 +1926,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T20:35:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T10:15:20",
     "baseline": false
   },
   {
@@ -3733,7 +3798,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "161023525",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -5362,7 +5427,7 @@
         "arrestingAgency": "LVPD",
         "court": "DOC COURT",
         "warrantNumber": "2610059508",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
