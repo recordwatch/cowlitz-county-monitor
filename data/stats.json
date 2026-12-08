@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:55:18",
+  "generatedAt": "2026-12-07T18:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 959,
@@ -172,13 +172,13 @@
       "pct": 8.5
     },
     {
-      "name": "DUI",
+      "name": "DOC HOLD",
       "count": 145,
       "pct": 6.9
     },
     {
-      "name": "DOC HOLD",
-      "count": 144,
+      "name": "DUI",
+      "count": 145,
       "pct": 6.9
     },
     {
@@ -343,12 +343,12 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 271,
-      "pct": 13
+      "pct": 12.9
     },
     {
       "name": "DOC COURT",
-      "count": 122,
-      "pct": 5.8
+      "count": 123,
+      "pct": 5.9
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -399,8 +399,8 @@
     },
     {
       "name": "C",
-      "count": 17,
-      "pct": 9.9
+      "count": 18,
+      "pct": 10.5
     },
     {
       "name": "D",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 12,
-      "pct": 7
+      "count": 11,
+      "pct": 6.4
     },
     {
       "name": "WSH",
@@ -468,8 +468,8 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.4,
-    "currentLongestDaysHeld": 544
+    "currentMedianDaysHeld": 21.5,
+    "currentLongestDaysHeld": 544.1
   },
   "bond": {
     "withBond": 119,

@@ -134,7 +134,19 @@
     "location": "INTAKE H3",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-07T17:34:03",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2310500128",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T16:15:20",
     "releasedAt": null,
@@ -197,7 +209,7 @@
     "inmateNumber": "286808",
     "name": "TESTER, MICHAEL JOHN JR",
     "bookedAt": "2026-12-07T14:12:37",
-    "location": "D23",
+    "location": "D24",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -771,7 +783,7 @@
     "inmateNumber": "99718",
     "name": "GATES, CODY JONATHAN",
     "bookedAt": "2026-12-05T16:27:10",
-    "location": "INTAKE H5",
+    "location": "C23",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -6022,7 +6034,7 @@
     "inmateNumber": "312532",
     "name": "PORTER, KENTON DAVID",
     "bookedAt": "2026-11-23T12:50:28",
-    "location": "A14",
+    "location": "A15",
     "arrestingAgency": "WDPD",
     "bondTotal": 8500,
     "charges": [
