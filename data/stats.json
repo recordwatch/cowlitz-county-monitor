@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T19:55:23",
+  "generatedAt": "2026-12-07T20:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 959,
-    "bookingsObserved": 793,
+    "bookingsTracked": 962,
+    "bookingsObserved": 796,
     "releasesObserved": 787,
-    "inCustody": 172,
-    "uniquePeople": 856
+    "inCustody": 175,
+    "uniquePeople": 859
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 13,
+      "booked": 16,
       "released": 24
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 286,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
@@ -172,14 +172,14 @@
       "pct": 8.4
     },
     {
-      "name": "DOC HOLD",
-      "count": 146,
+      "name": "DUI",
+      "count": 147,
       "pct": 7
     },
     {
-      "name": "DUI",
-      "count": 145,
-      "pct": 6.9
+      "name": "DOC HOLD",
+      "count": 147,
+      "pct": 7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -249,7 +249,7 @@
     {
       "name": "UNLAWFUL CAMPING",
       "count": 22,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "NVOL - WITHOUT ID",
@@ -266,25 +266,25 @@
     {
       "name": "LVPD",
       "count": 362,
-      "pct": 38,
+      "pct": 37.9,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 176,
-      "pct": 18.5,
+      "pct": 18.4,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 134,
-      "pct": 14.1,
+      "pct": 14,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
-      "count": 107,
-      "pct": 11.2,
+      "count": 110,
+      "pct": 11.5,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 296,
-      "pct": 14.1
+      "count": 298,
+      "pct": 14.2
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -347,8 +347,8 @@
     },
     {
       "name": "DOC COURT",
-      "count": 124,
-      "pct": 5.9
+      "count": 125,
+      "pct": 6
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 29,
-      "pct": 16.9
+      "pct": 16.7
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 16.9
+      "pct": 16.7
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 11.6
+      "pct": 11.5
     },
     {
       "name": "D",
       "count": 10,
-      "pct": 5.8
+      "pct": 5.7
     },
     {
       "name": "E",
       "count": 21,
-      "pct": 12.2
+      "pct": 12.1
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 34,
-      "pct": 19.8
+      "pct": 19.5
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 7,
-      "pct": 4.1
+      "count": 9,
+      "pct": 5.2
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.6
+      "pct": 7.5
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.5,
+    "currentMedianDaysHeld": 21.2,
     "currentLongestDaysHeld": 544.1
   },
   "bond": {
     "withBond": 119,
-    "noBond": 53,
+    "noBond": 56,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4049450

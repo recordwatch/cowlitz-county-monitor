@@ -1,5 +1,71 @@
 [
   {
+    "id": "341244-20261207194255",
+    "inmateNumber": "341244",
+    "name": "AHLQUIST, MATTHEW WILLIAM",
+    "bookedAt": "2026-12-07T19:42:55",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-07T19:45:34",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00407951",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T20:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "330831-20261207190000",
+    "inmateNumber": "330831",
+    "name": "COLLUM, BRANDI JOANN",
+    "bookedAt": "2026-12-07T19:00:00",
+    "location": "INTAKE H5",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-07T20:00:07",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "3A0696557",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T20:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "274946-20261207190000",
+    "inmateNumber": "274946",
+    "name": "HART ESTAY, JAIDEN JEANNE",
+    "bookedAt": "2026-12-07T19:00:00",
+    "location": "INTAKE H5",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T20:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "196-20261207164909",
     "inmateNumber": "196",
     "name": "DOANE, GREGORY ALLEN",
@@ -7,7 +73,19 @@
     "location": "INTAKE H3",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-07T19:24:58",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2010044908",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T17:35:17",
     "releasedAt": null,
