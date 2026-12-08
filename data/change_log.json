@@ -144,7 +144,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "2410044308",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -232,7 +232,7 @@
         "offenseDate": "2026-12-08T04:58:58",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0447735",
+        "warrantNumber": "6a0357343",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
