@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T16:15:20",
+  "generatedAt": "2026-12-07T16:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 954,
-    "bookingsObserved": 788,
+    "bookingsTracked": 955,
+    "bookingsObserved": 789,
     "releasesObserved": 787,
-    "inCustody": 167,
-    "uniquePeople": 853
+    "inCustody": 168,
+    "uniquePeople": 854
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 8,
+      "booked": 9,
       "released": 24
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 284,
+      "count": 285,
       "pct": 13.6
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "DUI",
       "count": 145,
-      "pct": 7
+      "pct": 6.9
     },
     {
       "name": "DOC HOLD",
@@ -183,8 +183,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 136,
-      "pct": 6.5
+      "count": 138,
+      "pct": 6.6
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -229,17 +229,17 @@
     {
       "name": "CRIM TRESPASS 1ST",
       "count": 24,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "DWLS 2ND",
       "count": 24,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "FELONY HARASSMENT",
       "count": 24,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "RECKLESS DRIVING",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 360,
+      "count": 361,
       "pct": 38,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 176,
-      "pct": 18.6,
+      "pct": 18.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 637,
-      "pct": 30.5
+      "count": 640,
+      "pct": 30.6
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -394,13 +394,13 @@
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 16.3
+      "count": 28,
+      "pct": 16.9
     },
     {
       "name": "C",
-      "count": 18,
-      "pct": 10.8
+      "count": 17,
+      "pct": 10.2
     },
     {
       "name": "D",
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 118,
-    "noBond": 49,
+    "noBond": 50,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4047950
