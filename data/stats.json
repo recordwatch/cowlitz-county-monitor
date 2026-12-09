@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:15:20",
+  "generatedAt": "2026-12-09T02:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 980,
@@ -399,8 +399,8 @@
     },
     {
       "name": "C",
-      "count": 21,
-      "pct": 11.7
+      "count": 22,
+      "pct": 12.3
     },
     {
       "name": "D",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 2.8
+      "count": 4,
+      "pct": 2.2
     },
     {
       "name": "WSH",

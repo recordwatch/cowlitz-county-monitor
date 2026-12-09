@@ -30,7 +30,7 @@
     "inmateNumber": "362493",
     "name": "RICH, JOSHUA ALLEN",
     "bookedAt": "2026-12-08T23:24:17",
-    "location": "INTAKE H3",
+    "location": "C12",
     "arrestingAgency": "CRPD",
     "bondTotal": 1500,
     "charges": [
@@ -2876,7 +2876,7 @@
     "inmateNumber": "56850",
     "name": "GARHART, JORDAN JACOB WALLACE",
     "bookedAt": "2026-12-02T15:41:37",
-    "location": "G-G01",
+    "location": "G-G08",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
