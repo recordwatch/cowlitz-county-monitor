@@ -62,11 +62,32 @@ export function bookingId(inmateNumber, bookedAt) {
   return `${inmateNumber}-${(bookedAt || '').replace(/\D/g, '')}`;
 }
 
+// Columns are read by position, so the headers are checked first (live page,
+// 2026-12-09). A changed roster header throws: the run fails with nothing
+// written. A changed charges header skips reading charges and is returned as
+// chargeHeaderError; scrape.js keeps the charges it already has.
+export const ROSTER_HEADERS = ['Name', '', 'Number', 'Booked At', 'Location', 'Victim Notification'];
+export const CHARGE_HEADERS = ['ChargeDescription', 'OffenseDate', 'ArrestingAgency', 'Court',
+  'Warrant/Citation #', 'Disposition', 'BillingAgency', 'BondType', 'BondAmount'];
+
+function headersOf($, table) {
+  return $(table).first().children('thead').find('th').toArray().map(th => clean($(th).text()));
+}
+
+function sameHeaders(found, expected) {
+  return found.length === expected.length && found.every((h, i) => h === expected[i]);
+}
+
 // Everything (roster, profile, charges) is in one static page: the table
 // rows plus a hidden Bootstrap modal per inmate (#Modal-tab-<number>).
 export function parseRoster(html) {
   const $ = cheerio.load(html);
   const inmates = [];
+  let chargeHeaderError = null;
+  const rosterHeaders = headersOf($, '#basic-btn');
+  if (!sameHeaders(rosterHeaders, ROSTER_HEADERS)) {
+    throw new Error(`Roster: column headers changed (expected ${JSON.stringify(ROSTER_HEADERS)}, got ${JSON.stringify(rosterHeaders)})`);
+  }
 
   $('#basic-btn tbody tr').each((_, row) => {
     const cells = $(row).find('td');
@@ -89,7 +110,12 @@ export function parseRoster(html) {
     });
 
     const charges = [];
-    modal.find(`#charges_${inmateNumber} tbody tr`).each((_, tr) => {
+    // #charges_<n> is the tab's div; the table is inside it.
+    const chargeTable = modal.find(`#charges_${inmateNumber} table`).first();
+    const chargeHeaders = chargeTable.length ? headersOf($, chargeTable) : CHARGE_HEADERS;
+    if (!sameHeaders(chargeHeaders, CHARGE_HEADERS)) {
+      chargeHeaderError ??= `Charges: column headers changed (expected ${JSON.stringify(CHARGE_HEADERS)}, got ${JSON.stringify(chargeHeaders)})`;
+    } else chargeTable.find('tbody tr').each((_, tr) => {
       // Use toArray(), not .map().get(): cheerio's map drops null results,
       // which would shift every column after an empty cell.
       const tds = $(tr).find('td').toArray().map(td => clean($(td).text()) || null);
@@ -119,7 +145,7 @@ export function parseRoster(html) {
     });
   });
 
-  return inmates;
+  return { inmates, chargeHeaderError };
 }
 
 // Set ROSTER_HTML_FILE to parse a saved copy of the page instead of
@@ -128,5 +154,7 @@ export async function fetchRoster() {
   const html = process.env.ROSTER_HTML_FILE
     ? fs.readFileSync(process.env.ROSTER_HTML_FILE, 'utf-8')
     : await getWithRetry(ROSTER_URL);
-  return parseRoster(html);
+  const { inmates, chargeHeaderError } = parseRoster(html);
+  if (chargeHeaderError) console.error(`${chargeHeaderError}; keeping the charges we already have`);
+  return inmates;
 }

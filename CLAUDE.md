@@ -35,8 +35,24 @@ and cell; each inmate's profile and charges sit in a hidden modal
   see those bookings happen. History hides their "booked" lines.
 - Timestamps are Pacific local, `YYYY-MM-DDTHH:MM:SS` (same format as the
   roster), so they sort as strings.
-- Safety: if the roster comes back empty or < 50% of the previous in-custody
-  count, the run exits non-zero without marking anyone released.
+- Safety: if the roster comes back empty, or more than 10% **and** more than
+  5 of the people in custody last run are missing from it by inmate number,
+  the run exits non-zero without marking anyone released (was a 50% head
+  count drop until 2026-12-09; backtest of 4,479 runs 2026-10-10..12-09: at
+  most 7 of 177 people, 4.0%, left between two runs). Counting missing
+  numbers also catches shifted columns under an unchanged header and junk
+  new rows that hide losses. A trip writes nothing, so it repeats every run
+  until handled: for a real large drop, run the workflow by hand with
+  `allow_large_drop` checked (`ALLOW_LARGE_DROP=1`). An empty roster is
+  never accepted.
+- Column headers are checked before any table is read (`ROSTER_HEADERS`,
+  `CHARGE_HEADERS` in `scrapers/cowlitz.js`, added 2026-12-09), because
+  columns are read by position. A changed roster header fails the run with
+  nothing written. A changed charges header logs the error and keeps the
+  charges we have. The charges id (`#charges_<n>`) is on the tab's div; the
+  table is inside it.
+- Tests: `npm test` (parser header checks, and end-to-end runs of
+  `scrape.js` against built pages in a throwaway `DATA_DIR`).
 - Cheerio's `.map().get()` drops `null` values — use `.toArray().map()` when
   empty cells matter.
 
