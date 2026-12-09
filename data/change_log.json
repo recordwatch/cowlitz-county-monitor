@@ -1841,10 +1841,10 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610077508",
-        "disposition": null,
+        "disposition": "Not Filed",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 20000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -8745,7 +8745,7 @@
         "arrestingAgency": "CCCD",
         "court": "DOC COURT",
         "warrantNumber": "2010141208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -8756,7 +8756,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2010141208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "None",
         "bondAmount": null
@@ -13413,7 +13413,7 @@
     "bookedAt": "2026-11-11T15:15:16",
     "location": "B10",
     "arrestingAgency": "LVPD",
-    "bondTotal": 16000,
+    "bondTotal": 9000,
     "charges": [
       {
         "description": "MALICIOUS MISCHIEF-2",
@@ -13476,10 +13476,10 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0365203",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 7000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -13487,7 +13487,7 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0365203",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
@@ -13498,7 +13498,7 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0365203",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
