@@ -126,10 +126,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447670",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -152,7 +152,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447668",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
@@ -173,15 +173,26 @@
     "bondTotal": 1500,
     "charges": [
       {
+        "description": "DUI",
+        "offenseDate": "2026-12-08T15:14:12",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0448925",
+        "disposition": "Per. Recogn.",
+        "billingAgency": "LVPD",
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-08T15:16:11",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0448925",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -189,20 +200,9 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0448925",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
-      },
-      {
-        "description": "DUI",
-        "offenseDate": "2026-12-08T15:14:12",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0448925",
-        "disposition": null,
-        "billingAgency": "LVPD",
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -281,7 +281,7 @@
     "bookedAt": "2026-12-08T12:34:42",
     "location": "A22",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "RAPE OF A CHILD 1",
@@ -291,8 +291,8 @@
         "warrantNumber": "2610078008",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 15000
       }
     ],
     "status": "in_custody",
@@ -419,10 +419,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0697793",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -1417,8 +1417,8 @@
         "warrantNumber": "6A0438959",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1500
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
@@ -2749,8 +2749,8 @@
         "warrantNumber": "6A0446723",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
