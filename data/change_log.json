@@ -52,7 +52,7 @@
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "6A0447212",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "CRPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -89,7 +89,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447670",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -115,7 +115,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447668",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -141,7 +141,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0448925",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -152,7 +152,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0448925",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -163,7 +163,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0448925",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -226,7 +226,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2510001908",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -278,7 +278,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0517571",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -304,7 +304,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0348429",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -330,7 +330,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2610009108",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -356,7 +356,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2410044308",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -382,7 +382,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0697793",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -1831,7 +1831,7 @@
     "inmateNumber": "49470",
     "name": "MACKEY, DANIEL JOSEPH",
     "bookedAt": "2026-12-05T03:35:13",
-    "location": "C11",
+    "location": "A15",
     "arrestingAgency": "KEPD",
     "bondTotal": 20000,
     "charges": [
@@ -4927,7 +4927,7 @@
     "inmateNumber": "7955",
     "name": "ROULETTE, RICHARD STEVEN",
     "bookedAt": "2026-11-28T14:24:46",
-    "location": "C13",
+    "location": "A11",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
