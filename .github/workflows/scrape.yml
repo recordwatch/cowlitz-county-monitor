@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
+    inputs:
+      allow_large_drop:
+        description: 'Accept a roster drop the safety check would stop (more than 10% and 5 people missing)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,6 +39,8 @@ jobs:
       - name: Run scraper
         id: scrape
         continue-on-error: true
+        env:
+          ALLOW_LARGE_DROP: ${{ inputs.allow_large_drop && '1' || '' }}
         run: node scrape.js
 
       - name: Record scraper health
