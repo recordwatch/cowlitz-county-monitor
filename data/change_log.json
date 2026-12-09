@@ -1,5 +1,19 @@
 [
   {
+    "id": "362490-20261208174917",
+    "inmateNumber": "362490",
+    "name": "SIREN, KESE",
+    "bookedAt": "2026-12-08T17:49:17",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T18:35:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "592-20261208150754",
     "inmateNumber": "592",
     "name": "DEWHITT, ROBIN SCOTT",
