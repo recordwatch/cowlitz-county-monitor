@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:35:18",
+  "generatedAt": "2026-12-08T16:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 976,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 650,
-      "pct": 30.6
+      "count": 653,
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 303,
-      "pct": 14.3
+      "count": 300,
+      "pct": 14.1
     },
     {
       "name": "KELSO MUNICIPAL COURT",
