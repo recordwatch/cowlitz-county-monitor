@@ -20,6 +20,11 @@ confirmed, noting the date and evidence.
 1. **Reappearance** (added 2026-12-09): the first real `REAPPEARED` line in a
    run log. Check that booking keeps its earlier release in
    `releaseReversals` and has no duplicate record.
+2. **Release labels** (added 2026-12-09): the first run after the merge
+   should log `LABELED: <n> earlier releases` (804, plus any releases before
+   the merge) with the row count unchanged apart from that run's new
+   bookings; the run after it should log no `LABELED` line, and every
+   released record should have `releaseSource: 'detected'`.
 
 **Verified:**
 - 2026-12-09: Layout guard (header checks, 10% missing-by-number check, PR #5).
@@ -57,7 +62,10 @@ and cell; each inmate's profile and charges sit in a hidden modal
   false release plus a duplicate; the two cases are merged by
   `repairCorrectedBookings()` in `scrape.js`.
 - No release feed exists. `releasedAt` = the scrape where the person first
-  went missing, so it's accurate to ~30 min (one run interval).
+  went missing, so it's accurate to ~30 min (one run interval). Every
+  release is labeled `releaseSource: 'detected'` (added 2026-12-09; the 804
+  releases before that were labeled by `labelDetectedReleases()` in
+  `scrape.js`, which only acts while an unlabeled release exists).
 - No demographics (age/sex/race/height) are published.
 - Entries present on the very first scrape have `baseline: true` — we didn't
   see those bookings happen. History hides their "booked" lines.
@@ -81,9 +89,9 @@ and cell; each inmate's profile and charges sit in a hidden modal
   table is inside it.
 - Reappearance: if a booking marked released is listed again, it goes back
   to `in_custody`, the run logs `REAPPEARED`, and the undone release is kept
-  in `releaseReversals` (`{ releasedAt, reversedAt }`, oldest first; added
-  2026-12-09, same as Clark). Before that the release was silently erased.
-  0 reversals in the data then.
+  in `releaseReversals` (`{ releasedAt, releaseSource, reversedAt }`, oldest
+  first; added 2026-12-09, same as Clark). Before that the release was
+  silently erased. 0 reversals in the data then.
 - Tests: `npm test` (parser header checks, the guard and reappearance:
   end-to-end runs of `scrape.js` against built pages in a throwaway
   `DATA_DIR`).
