@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:35:19",
+  "generatedAt": "2026-12-08T17:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 976,
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 178,
-      "pct": 18.4,
+      "count": 177,
+      "pct": 18.2,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 113,
-      "pct": 11.6,
+      "count": 114,
+      "pct": 11.8,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -328,12 +328,12 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 653,
-      "pct": 30.8
+      "pct": 30.7
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 583,
-      "pct": 27.5
+      "pct": 27.4
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -409,8 +409,8 @@
     },
     {
       "name": "E",
-      "count": 23,
-      "pct": 12.8
+      "count": 24,
+      "pct": 13.4
     },
     {
       "name": "F",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.2
+      "count": 3,
+      "pct": 1.7
     },
     {
       "name": "WSH",

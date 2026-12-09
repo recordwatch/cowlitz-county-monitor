@@ -52,7 +52,7 @@
     "inmateNumber": "242015",
     "name": "DETERING, SHAWNA LEE",
     "bookedAt": "2026-12-08T14:51:52",
-    "location": "INTAKE H2",
+    "location": "E11",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -739,19 +739,30 @@
     "name": "KREGER, JASON LEE",
     "bookedAt": "2026-12-07T14:28:21",
     "location": "B25",
-    "arrestingAgency": "CCSO",
+    "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-12-07T15:39:07",
-        "arrestingAgency": "CCSO",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610043408",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 200000
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 2ND",
+        "offenseDate": "2026-12-08T17:07:17",
+        "arrestingAgency": "CCCD",
+        "court": "CLARK COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610081306",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
