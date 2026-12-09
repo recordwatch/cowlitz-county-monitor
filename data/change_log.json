@@ -41,7 +41,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2410015606",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -63,7 +63,7 @@
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "6A0447212",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "CRPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
