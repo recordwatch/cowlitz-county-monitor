@@ -196,3 +196,40 @@ test('still in custody: no REAPPEARED line, no releaseReversals field', () => {
   assert.doesNotMatch(r.out, /REAPPEARED/);
   assert.ok(r.after.every(e => !('releaseReversals' in e)));
 });
+
+// ── Release label: every release is 'detected' (no release feed) ─────────────
+
+test('label: a new release is labeled detected', () => {
+  const r = scrapeWith(10, page(people(1, 9)));
+  assert.equal(r.code, 0, r.out);
+  const e = r.after.find(x => x.inmateNumber === '100010');
+  assert.equal(e.status, 'released');
+  assert.equal(e.releaseSource, 'detected');
+  assert.ok(r.after.filter(x => x.status === 'in_custody').every(x => !('releaseSource' in x)));
+});
+
+test('label: earlier unlabeled releases get detected once; labeled ones are left alone', () => {
+  const seed = log => {
+    log.push({ ...log[0], id: '900001-20261101100000', inmateNumber: '900001', status: 'released', releasedAt: '2026-11-02T08:00:00' });
+    log.push({ ...log[0], id: '900002-20261101100000', inmateNumber: '900002', status: 'released', releasedAt: '2026-11-03T08:00:00', releaseSource: 'detected' });
+  };
+  const r = scrapeWith(10, page(people(1, 10)), {}, seed);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /LABELED: 1 earlier releases/);
+  assert.equal(r.rows, 12);
+  assert.ok(r.after.filter(x => x.status === 'released').every(x => x.releaseSource === 'detected'));
+  // Second run on already-labeled data: nothing to label.
+  const again = scrapeWith(10, page(people(1, 10)), {}, log => {
+    seed(log);
+    log.forEach(x => { if (x.status === 'released') x.releaseSource = 'detected'; });
+  });
+  assert.doesNotMatch(again.out, /LABELED/);
+});
+
+test('label: reappearance keeps the label in releaseReversals and drops it from the booking', () => {
+  const r = scrapeWith(10, page(people(1, 10)), {}, releaseFirst(0));
+  const e = r.after.find(x => x.inmateNumber === '100001');
+  assert.equal(e.status, 'in_custody');
+  assert.ok(!('releaseSource' in e));
+  assert.equal(e.releaseReversals[0].releaseSource, 'detected');
+});

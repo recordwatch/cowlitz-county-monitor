@@ -80,6 +80,21 @@ function repairCorrectedBookings(log) {
   }
 }
 
+// Cowlitz has no release feed: every release time is our scrape time, so
+// every release is labeled 'detected'. Releases recorded before the label
+// existed (2026-12-09) get it here. Runs every time but only acts while an
+// unlabeled release exists, so it's safe to repeat.
+function labelDetectedReleases(log) {
+  let labeled = 0;
+  for (const e of log) {
+    if (e.status === 'released' && !e.releaseSource) {
+      e.releaseSource = 'detected';
+      labeled++;
+    }
+  }
+  if (labeled) console.log(`  LABELED: ${labeled} earlier releases as releaseSource 'detected'`);
+}
+
 async function run() {
   const now = nowLocalIso();
   console.log(`[${now}] Running scrape...`);
@@ -98,6 +113,7 @@ async function run() {
   }
 
   repairCorrectedBookings(log);
+  labelDetectedReleases(log);
 
   // When the previous run finished. A booking time at or before it was already
   // on the page last run, so a changed time on a known person is a correction.
@@ -170,7 +186,7 @@ async function run() {
     if (existing.status === 'released') {
       console.log(`  REAPPEARED: ${existing.name} (${existing.inmateNumber}), release at ${existing.releasedAt} undone`);
       existing.releaseReversals = [...(existing.releaseReversals || []),
-        { releasedAt: existing.releasedAt, reversedAt: now }];
+        { releasedAt: existing.releasedAt, releaseSource: existing.releaseSource ?? null, reversedAt: now }];
     }
 
     // Still in custody: refresh fields that change during a stay (cell moves,
@@ -178,6 +194,7 @@ async function run() {
     // flaky render never wipes good data.
     existing.status = 'in_custody';
     existing.releasedAt = null;
+    delete existing.releaseSource;
     existing.name = inmate.name;
     existing.location = inmate.location;
     existing.arrestingAgency = inmate.arrestingAgency || existing.arrestingAgency;
@@ -193,6 +210,7 @@ async function run() {
     console.log(`  RELEASED: ${entry.name} (${entry.inmateNumber})`);
     entry.status = 'released';
     entry.releasedAt = now;
+    entry.releaseSource = 'detected';
     releasedCount++;
   }
 
