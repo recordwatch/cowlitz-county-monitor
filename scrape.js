@@ -165,6 +165,14 @@ async function run() {
       continue;
     }
 
+    // Listed again after we marked them released: undo the release, but keep
+    // a record of it in releaseReversals instead of erasing it (as Clark does).
+    if (existing.status === 'released') {
+      console.log(`  REAPPEARED: ${existing.name} (${existing.inmateNumber}), release at ${existing.releasedAt} undone`);
+      existing.releaseReversals = [...(existing.releaseReversals || []),
+        { releasedAt: existing.releasedAt, reversedAt: now }];
+    }
+
     // Still in custody: refresh fields that change during a stay (cell moves,
     // added charges, bond set). Keep old charges if the page shows none, so a
     // flaky render never wipes good data.
