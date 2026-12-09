@@ -79,7 +79,7 @@ test('charges headers changed: no charges read, error returned, roster still par
 
 // ── End to end: the real scrape.js against built pages in a temp DATA_DIR ────
 
-function scrapeWith(n, html, env = {}) {
+function scrapeWith(n, html, env = {}, seed) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cowlitz-test-'));
   const log = Array.from({ length: n }, (_, i) => ({
     id: `${100001 + i}-20261203201500`, inmateNumber: String(100001 + i), name: `LAST${i + 1}, FIRST`,
@@ -87,6 +87,7 @@ function scrapeWith(n, html, env = {}) {
     charges: [{ description: 'OLD CHARGE' }], status: 'in_custody', firstSeen: '2026-12-03T20:47:00',
     releasedAt: null, baseline: false,
   }));
+  if (seed) seed(log);
   fs.mkdirSync(path.join(dir, 'data'));
   fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(log));
   fs.writeFileSync(path.join(dir, 'data/status.json'), JSON.stringify({ inCustody: n, lastUpdated: '2026-12-09T10:00:00' }));
@@ -162,4 +163,36 @@ test('empty roster or a maintenance page -> stops', () => {
   const r = scrapeWith(8, '<html><body>Site maintenance</body></html>');
   assert.equal(r.code, 1);
   assert.match(r.out, /Roster: column headers changed/);
+});
+
+// ── Reappearance: a released booking listed again ────────────────────────────
+
+const releaseFirst = (...idx) => log => idx.forEach(i => Object.assign(log[i], { status: 'released', releasedAt: '2026-12-08T14:05:00' }));
+
+test('reappearance: release undone, kept in releaseReversals, logged, no duplicate', () => {
+  const r = scrapeWith(10, page(people(1, 10)), {}, releaseFirst(0));
+  assert.equal(r.code, 0, r.out);
+  assert.equal(r.rows, 10);
+  const e = r.after.find(x => x.inmateNumber === '100001');
+  assert.equal(e.status, 'in_custody');
+  assert.equal(e.releasedAt, null);
+  assert.equal(e.releaseReversals.length, 1);
+  assert.equal(e.releaseReversals[0].releasedAt, '2026-12-08T14:05:00');
+  assert.match(e.releaseReversals[0].reversedAt, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/);
+  assert.match(r.out, /REAPPEARED: LAST1, FIRST \(100001\), release at 2026-12-08T14:05:00 undone/);
+});
+
+test('reappearance twice: earlier reversal kept, new one added after it', () => {
+  const r = scrapeWith(10, page(people(1, 10)), {}, log => {
+    releaseFirst(0)(log);
+    log[0].releaseReversals = [{ releasedAt: '2026-12-05T09:00:00', reversedAt: '2026-12-05T09:30:00' }];
+  });
+  const e = r.after.find(x => x.inmateNumber === '100001');
+  assert.deepEqual(e.releaseReversals.map(x => x.releasedAt), ['2026-12-05T09:00:00', '2026-12-08T14:05:00']);
+});
+
+test('still in custody: no REAPPEARED line, no releaseReversals field', () => {
+  const r = scrapeWith(10, page(people(1, 10)));
+  assert.doesNotMatch(r.out, /REAPPEARED/);
+  assert.ok(r.after.every(e => !('releaseReversals' in e)));
 });

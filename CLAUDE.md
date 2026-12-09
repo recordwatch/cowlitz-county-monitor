@@ -1,5 +1,33 @@
 # Cowlitz Jail Roster — Project Context
 
+## Standing rules (every session, before any work)
+1. Always paste the full, real diff (`git diff` output). Never a summary.
+2. Never commit until the user replies "commit".
+3. A release time must come from a value that actually parses. Cowlitz has
+   no release feed, so every `releasedAt` is our scrape time (detected).
+4. Test edge cases and list the actual cases run: blank, unparseable, small
+   populations, reappearance (a released booking listed again), rebuild/error
+   pages.
+5. Flag anything uncertain and ask, instead of deciding silently.
+6. `git pull` before auditing, so the checkout matches deployed `main`.
+7. Do data repairs inside the scraper (idempotent, only acting while the bad
+   rows still exist), never as hand edits to `data/`: the cron commits data
+   every run. After a repair merges, check the next run kept the counts.
+
+## Pending verification
+Built and merged but not yet seen in production. Remove an item once it's
+confirmed, noting the date and evidence.
+1. **Reappearance** (added 2026-12-09): the first real `REAPPEARED` line in a
+   run log. Check that booking keeps its earlier release in
+   `releaseReversals` and has no duplicate record.
+
+**Verified:**
+- 2026-12-09: Layout guard (header checks, 10% missing-by-number check, PR #5).
+  First run after the merge (run 48379607505, 18:55 UTC): success, 0 new,
+  0 released, 176 in custody, no guard or header messages.
+- 2026-12-03: Booking-time correction repair (PR #4). Run at 11:15 UTC went
+  895 to 893 rows with both `REPAIRED` lines; the next run logged none.
+
 ## What it is
 A public jail roster monitor for Cowlitz County, WA, modeled on the Kitsap
 monitor (`recordwatch/ksco-scraper`). Scrapes the Corrections Dept. roster every
@@ -51,8 +79,14 @@ and cell; each inmate's profile and charges sit in a hidden modal
   nothing written. A changed charges header logs the error and keeps the
   charges we have. The charges id (`#charges_<n>`) is on the tab's div; the
   table is inside it.
-- Tests: `npm test` (parser header checks, and end-to-end runs of
-  `scrape.js` against built pages in a throwaway `DATA_DIR`).
+- Reappearance: if a booking marked released is listed again, it goes back
+  to `in_custody`, the run logs `REAPPEARED`, and the undone release is kept
+  in `releaseReversals` (`{ releasedAt, reversedAt }`, oldest first; added
+  2026-12-09, same as Clark). Before that the release was silently erased.
+  0 reversals in the data then.
+- Tests: `npm test` (parser header checks, the guard and reappearance:
+  end-to-end runs of `scrape.js` against built pages in a throwaway
+  `DATA_DIR`).
 - Cheerio's `.map().get()` drops `null` values — use `.toArray().map()` when
   empty cells matter.
 
