@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-08T23:55:18",
+  "generatedAt": "2026-12-09T00:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 978,
-    "bookingsObserved": 812,
+    "bookingsTracked": 979,
+    "bookingsObserved": 813,
     "releasesObserved": 800,
-    "inCustody": 178,
-    "uniquePeople": 874
+    "inCustody": 179,
+    "uniquePeople": 875
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-09",
-      "booked": 13,
-      "released": 17
-    },
     {
       "date": "2026-11-10",
       "booked": 20,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 15,
+      "booked": 16,
       "released": 13
+    },
+    {
+      "date": "2026-12-09",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -168,17 +168,17 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 182,
+      "count": 183,
       "pct": 8.6
     },
     {
-      "name": "DUI",
+      "name": "DOC HOLD",
       "count": 151,
       "pct": 7.1
     },
     {
-      "name": "DOC HOLD",
-      "count": 150,
+      "name": "DUI",
+      "count": 151,
       "pct": 7.1
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 49,
+      "count": 50,
       "pct": 2.3
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 369,
-      "pct": 38,
+      "pct": 37.9,
       "label": "Longview Police"
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "CRPD",
-      "count": 19,
-      "pct": 2,
+      "count": 20,
+      "pct": 2.1,
       "label": "Castle Rock Police"
     },
     {
@@ -338,7 +338,7 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 301,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -347,8 +347,8 @@
     },
     {
       "name": "DOC COURT",
-      "count": 128,
-      "pct": 6
+      "count": 129,
+      "pct": 6.1
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -357,7 +357,7 @@
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
-      "count": 31,
+      "count": 33,
       "pct": 1.5
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 34,
-      "pct": 19.1
+      "pct": 19
     },
     {
       "name": "B",
       "count": 32,
-      "pct": 18
+      "pct": 17.9
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 11.8
+      "pct": 11.7
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 22,
-      "pct": 12.4
+      "pct": 12.3
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 33,
-      "pct": 18.5
+      "pct": 18.4
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.2
+      "count": 5,
+      "pct": 2.8
     },
     {
       "name": "WSH",
@@ -468,15 +468,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 22,
+    "currentMedianDaysHeld": 21.9,
     "currentLongestDaysHeld": 545.3
   },
   "bond": {
-    "withBond": 126,
+    "withBond": 127,
     "noBond": 52,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4317850
+    "totalBond": 4319350
   },
   "chargesPerBooking": 2.2
 }

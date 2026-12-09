@@ -1,5 +1,53 @@
 [
   {
+    "id": "362493-20261208232417",
+    "inmateNumber": "362493",
+    "name": "RICH, JOSHUA ALLEN",
+    "bookedAt": "2026-12-08T23:24:17",
+    "location": "INTAKE H3",
+    "arrestingAgency": "CRPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-08T23:43:50",
+        "arrestingAgency": "CRPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2410015606",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-08T23:41:30",
+        "arrestingAgency": "CRPD",
+        "court": "CASTLE ROCK MUNICIPAL COURT",
+        "warrantNumber": "6A0447212",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-08T23:42:20",
+        "arrestingAgency": "CRPD",
+        "court": "CASTLE ROCK MUNICIPAL COURT",
+        "warrantNumber": "6A0447212",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T00:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "158832-20261208204804",
     "inmateNumber": "158832",
     "name": "ROBB, ALEXANDER LOGAN",
