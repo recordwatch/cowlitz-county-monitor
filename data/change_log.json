@@ -147,7 +147,7 @@
     "bondTotal": 500,
     "charges": [
       {
-        "description": "NVOL - WITHOUT ID",
+        "description": "NVOL - WITH ID",
         "offenseDate": "2026-12-08T18:17:01",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
@@ -155,7 +155,7 @@
         "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -10687,7 +10687,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610074508",
         "disposition": "Not Filed",
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -10698,7 +10698,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610074508",
         "disposition": "Not Filed",
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
       },
@@ -10709,7 +10709,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610074508",
         "disposition": "Not Filed",
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
       },
@@ -10720,7 +10720,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0200086",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -10731,7 +10731,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0180351",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -10742,7 +10742,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T00725253",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": 500
       }
