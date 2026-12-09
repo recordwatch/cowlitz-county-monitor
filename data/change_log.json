@@ -1,5 +1,19 @@
 [
   {
+    "id": "296004-20261209103514",
+    "inmateNumber": "296004",
+    "name": "BENNING, SYDNEY BEA",
+    "bookedAt": "2026-12-09T10:35:14",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T11:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362497-20261208235556",
     "inmateNumber": "362497",
     "name": "JACKSON, CHARMAINE JEROME",
