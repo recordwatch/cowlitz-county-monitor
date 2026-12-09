@@ -51,10 +51,10 @@
         "arrestingAgency": "CRPD",
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "6A0447212",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "CRPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -62,10 +62,10 @@
         "arrestingAgency": "CRPD",
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "6A0447212",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "CRPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -250,7 +250,7 @@
         "offenseDate": "2026-12-08T12:37:48",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610078008",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
