@@ -4,9 +4,9 @@
     "inmateNumber": "362490",
     "name": "SIREN, KESE",
     "bookedAt": "2026-12-08T17:49:17",
-    "location": "1-PENDING BOOKING",
+    "location": "B24",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "NVOL - WITHOUT ID",
@@ -17,7 +17,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
