@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:35:16",
+  "generatedAt": "2026-12-08T18:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 977,
@@ -253,7 +253,7 @@
     },
     {
       "name": "NVOL - WITHOUT ID",
-      "count": 21,
+      "count": 22,
       "pct": 1
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 653,
-      "pct": 30.7
+      "count": 654,
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 545.1
   },
   "bond": {
-    "withBond": 124,
-    "noBond": 56,
+    "withBond": 125,
+    "noBond": 55,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4317850
+    "totalBond": 4318850
   },
   "chargesPerBooking": 2.2
 }
