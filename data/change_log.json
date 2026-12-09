@@ -1,5 +1,31 @@
 [
   {
+    "id": "362497-20261208235556",
+    "inmateNumber": "362497",
+    "name": "JACKSON, CHARMAINE JEROME",
+    "bookedAt": "2026-12-08T23:55:56",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-08T23:56:40",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01019223",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T00:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362493-20261208232417",
     "inmateNumber": "362493",
     "name": "RICH, JOSHUA ALLEN",

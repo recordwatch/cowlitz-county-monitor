@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T00:15:20",
+  "generatedAt": "2026-12-09T00:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 979,
-    "bookingsObserved": 813,
+    "bookingsTracked": 980,
+    "bookingsObserved": 814,
     "releasesObserved": 800,
-    "inCustody": 179,
-    "uniquePeople": 875
+    "inCustody": 180,
+    "uniquePeople": 876
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 16,
+      "booked": 17,
       "released": 13
     },
     {
@@ -172,12 +172,12 @@
       "pct": 8.6
     },
     {
-      "name": "DOC HOLD",
-      "count": 151,
+      "name": "DUI",
+      "count": 152,
       "pct": 7.1
     },
     {
-      "name": "DUI",
+      "name": "DOC HOLD",
       "count": 151,
       "pct": 7.1
     },
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 47,
-      "pct": 4.8,
+      "count": 48,
+      "pct": 4.9,
       "label": "Washington State Patrol"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 655,
-      "pct": 30.8
+      "pct": 30.7
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 301,
-      "pct": 14.1
+      "count": 302,
+      "pct": 14.2
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -468,12 +468,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 21.9,
+    "currentMedianDaysHeld": 21.7,
     "currentLongestDaysHeld": 545.3
   },
   "bond": {
     "withBond": 127,
-    "noBond": 52,
+    "noBond": 53,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4319350
