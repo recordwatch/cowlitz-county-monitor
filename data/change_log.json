@@ -242,13 +242,13 @@
     "name": "SION, ERSON",
     "bookedAt": "2026-12-10T09:36:00",
     "location": "B24",
-    "arrestingAgency": "FD2",
+    "arrestingAgency": "CCSO",
     "bondTotal": 1500,
     "charges": [
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-10T09:37:48",
-        "arrestingAgency": "FD2",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339747",
         "disposition": null,
@@ -259,7 +259,7 @@
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
         "offenseDate": "2026-12-10T09:38:29",
-        "arrestingAgency": "FD2",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339747",
         "disposition": null,
@@ -418,10 +418,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T23:48:24",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-10T15:55:19",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "174313-20261209173044",
@@ -3341,10 +3342,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T00:55:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-10T15:55:19",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "11408-20261203000811",
@@ -16474,10 +16476,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-07T04:15:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-10T15:55:19",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "347296-20261107011337",
@@ -39359,7 +39362,7 @@
     "inmateNumber": "153369",
     "name": "SPENCER, ASHTON JAMES",
     "bookedAt": "2025-06-11T16:48:41",
-    "location": "B13",
+    "location": "F13",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
