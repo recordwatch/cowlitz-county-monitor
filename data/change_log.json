@@ -1,5 +1,45 @@
 [
   {
+    "id": "163510-20261210103918",
+    "inmateNumber": "163510",
+    "name": "MUYSKENS, DAVID JAMES",
+    "bookedAt": "2026-12-10T10:39:18",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-10T10:43:44",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0355475",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T11:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "50387-20261210103517",
+    "inmateNumber": "50387",
+    "name": "LEWELLEN, MORGAN CHRISTINE",
+    "bookedAt": "2026-12-10T10:35:17",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T11:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "9857-20261210100824",
     "inmateNumber": "9857",
     "name": "MCDONALD, CHRISTOPHER NOEL",
@@ -67,7 +107,7 @@
     "inmateNumber": "362516",
     "name": "BASILIO ESPINDOLA, FORTINO",
     "bookedAt": "2026-12-10T05:42:25",
-    "location": "A12",
+    "location": "INTAKE H3",
     "arrestingAgency": "WDPD",
     "bondTotal": 1000,
     "charges": [
