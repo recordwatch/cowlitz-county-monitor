@@ -1,5 +1,42 @@
 [
   {
+    "id": "319239-20261210052018",
+    "inmateNumber": "319239",
+    "name": "DALKE, HANNAH LEE",
+    "bookedAt": "2026-12-10T05:20:18",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-10T05:23:44",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00887307",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-10T05:24:12",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00887307",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T05:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "54847-20261210032218",
     "inmateNumber": "54847",
     "name": "LEE, JOSEPH EUGENE",

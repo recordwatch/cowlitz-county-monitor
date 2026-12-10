@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T05:35:21",
+  "generatedAt": "2026-12-10T05:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 985,
-    "bookingsObserved": 819,
+    "bookingsTracked": 986,
+    "bookingsObserved": 820,
     "releasesObserved": 816,
-    "inCustody": 169,
-    "uniquePeople": 879
+    "inCustody": 170,
+    "uniquePeople": 880
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -168,17 +168,17 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 185,
-      "pct": 8.6
+      "count": 186,
+      "pct": 8.7
     },
     {
-      "name": "DOC HOLD",
+      "name": "DUI",
       "count": 153,
       "pct": 7.1
     },
     {
-      "name": "DUI",
-      "count": 152,
+      "name": "DOC HOLD",
+      "count": 153,
       "pct": 7.1
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 48,
-      "pct": 4.9,
+      "count": 49,
+      "pct": 5,
       "label": "Washington State Patrol"
     },
     {
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 302,
-      "pct": 14.1
+      "count": 304,
+      "pct": 14.2
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 118,
-    "noBond": 51,
+    "noBond": 52,
     "medianBond": 3750,
     "maxBond": 500000,
     "totalBond": 4003750
