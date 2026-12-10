@@ -1,5 +1,19 @@
 [
   {
+    "id": "220164-20261210113304",
+    "inmateNumber": "220164",
+    "name": "RIETH, JENNIFER DIANE",
+    "bookedAt": "2026-12-10T11:33:04",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T12:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "28260-20261210105703",
     "inmateNumber": "28260",
     "name": "SMITH, NATHAN JAMES",
@@ -132,7 +146,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0414864",
         "disposition": "Not Filed",
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -196,7 +210,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2310044008",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -207,7 +221,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447762",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -233,7 +247,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447751",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -244,7 +258,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447751",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -255,7 +269,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447751",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -333,7 +347,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0916524",
         "disposition": "Amended",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -344,7 +358,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0401905",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
