@@ -1,5 +1,42 @@
 [
   {
+    "id": "341138-20261210093600",
+    "inmateNumber": "341138",
+    "name": "SION, ERSON",
+    "bookedAt": "2026-12-10T09:36:00",
+    "location": "INTAKE H6",
+    "arrestingAgency": "FD2",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-10T09:37:48",
+        "arrestingAgency": "FD2",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339747",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-10T09:38:29",
+        "arrestingAgency": "FD2",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339747",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T10:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362516-20261210054225",
     "inmateNumber": "362516",
     "name": "BASILIO ESPINDOLA, FORTINO",
@@ -207,18 +244,18 @@
     "bookedAt": "2026-12-09T10:35:14",
     "location": "E11",
     "arrestingAgency": "CCCD",
-    "bondTotal": 2000,
+    "bondTotal": 1000,
     "charges": [
       {
-        "description": "DWLS 3RD",
+        "description": "NVOL - WITH ID",
         "offenseDate": "2026-12-09T10:52:08",
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0916524",
-        "disposition": null,
+        "disposition": "Amended",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -13016,7 +13053,7 @@
     "bookedAt": "2026-11-13T15:01:58",
     "location": "G-G23",
     "arrestingAgency": "LVPD",
-    "bondTotal": 2000,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "DOC HOLD",
@@ -13046,10 +13083,10 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0418772",
-        "disposition": "Per. Recogn.",
+        "disposition": null,
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": null
+        "bondAmount": 1000
       },
       {
         "description": "FAIL TO COMPLY",
