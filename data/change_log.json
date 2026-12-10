@@ -36900,15 +36900,26 @@
         "bondAmount": null
       },
       {
-        "description": "RESIDENTAL BURGLARY ATTEMPT",
+        "description": "RESIDENTIAL BURGLARY",
         "offenseDate": "2026-07-28T21:53:53",
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610047808",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "Secured",
-        "bondAmount": 50000
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2026-07-28T21:55:50",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610047808",
+        "disposition": "Guilty",
+        "billingAgency": "SUPR",
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "DISORDERLY CONDUCT",
@@ -36916,29 +36927,18 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610047808",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
       },
       {
-        "description": "PROTECTION ORDER VIOLATION",
-        "offenseDate": "2026-07-28T21:55:50",
-        "arrestingAgency": "KEPD",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2610047808",
-        "disposition": null,
-        "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "RESISTING ARREST",
+        "description": "FELONY HARASSMENT",
         "offenseDate": "2026-07-28T21:56:24",
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610047808",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
