@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:35:19",
+  "generatedAt": "2026-12-10T13:55:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 994,
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 186,
+      "count": 185,
       "pct": 8.6
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 662,
+      "count": 663,
       "pct": 30.7
     },
     {

@@ -7,7 +7,19 @@
     "location": "INTAKE H3",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "NEG DRIVING 1ST ALCOHOL INVOL",
+        "offenseDate": "2026-12-10T13:21:26",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0279325",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T12:35:21",
     "releasedAt": null,
@@ -347,15 +359,26 @@
     "bondTotal": 2500,
     "charges": [
       {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-12-09T23:46:04",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447751",
+        "disposition": "Per. Recogn.",
+        "billingAgency": "LVPD",
+        "bondType": "Secured",
+        "bondAmount": null
+      },
+      {
         "description": "DWLS 2ND",
         "offenseDate": "2026-12-09T23:48:25",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447751",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
@@ -363,21 +386,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447751",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 500
-      },
-      {
-        "description": "RECKLESS DRIVING",
-        "offenseDate": "2026-12-09T23:46:04",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0447751",
-        "disposition": null,
-        "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -458,15 +470,15 @@
         "bondAmount": null
       },
       {
-        "description": "DWLS 3RD",
+        "description": "NVOL - WITH ID",
         "offenseDate": "2026-12-09T10:53:42",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0401905",
-        "disposition": null,
+        "disposition": "Amended",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -8023,12 +8035,12 @@
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
-        "offenseDate": "2026-11-22T04:33:29",
+        "offenseDate": "2026-11-22T04:30:10",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0443683",
         "disposition": null,
-        "billingAgency": "LVPD",
+        "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -10000,7 +10012,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0124074",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -10011,7 +10023,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0124075",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -16430,10 +16442,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0149047",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
