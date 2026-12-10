@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T11:15:21",
+  "generatedAt": "2026-12-10T11:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 991,
-    "bookingsObserved": 825,
+    "bookingsTracked": 992,
+    "bookingsObserved": 826,
     "releasesObserved": 820,
-    "inCustody": 171,
+    "inCustody": 172,
     "uniquePeople": 883
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 7,
+      "booked": 8,
       "released": 4
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 371,
-      "pct": 37.7,
+      "pct": 37.6,
       "label": "Longview Police"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 116,
-      "pct": 11.8,
+      "count": 118,
+      "pct": 12,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -390,52 +390,52 @@
     {
       "name": "A",
       "count": 30,
-      "pct": 17.9
+      "pct": 17.5
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 17.9
+      "pct": 17.5
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 10.7
+      "pct": 10.5
     },
     {
       "name": "D",
       "count": 10,
-      "pct": 6
+      "pct": 5.8
     },
     {
       "name": "E",
       "count": 22,
-      "pct": 13.1
+      "pct": 12.9
     },
     {
       "name": "F",
       "count": 5,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "G",
       "count": 31,
-      "pct": 18.5
+      "pct": 18.1
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 3
+      "count": 8,
+      "pct": 4.7
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.7
+      "pct": 7.6
     }
   ],
   "stay": {
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 121,
-    "noBond": 50,
+    "noBond": 51,
     "medianBond": 3500,
     "maxBond": 500000,
     "totalBond": 4007250
