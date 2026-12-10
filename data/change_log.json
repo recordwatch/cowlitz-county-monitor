@@ -4,7 +4,7 @@
     "inmateNumber": "357735",
     "name": "MILES, ANDREW JACKSON JR",
     "bookedAt": "2026-12-10T11:44:48",
-    "location": "INTAKE H3",
+    "location": "A12",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -9778,7 +9778,7 @@
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0422597",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -9789,7 +9789,7 @@
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0422597",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
