@@ -20,13 +20,13 @@ confirmed, noting the date and evidence.
 1. **Reappearance** (added 2026-12-09): the first real `REAPPEARED` line in a
    run log. Check that booking keeps its earlier release in
    `releaseReversals` and has no duplicate record.
-2. **Release labels** (added 2026-12-09): the first run after the merge
-   should log `LABELED: <n> earlier releases` (804, plus any releases before
-   the merge) with the row count unchanged apart from that run's new
-   bookings; the run after it should log no `LABELED` line, and every
-   released record should have `releaseSource: 'detected'`.
 
 **Verified:**
+- 2026-12-09: Release labels (`labelDetectedReleases()`, PR #7). First run
+  after the merge (run 48387627585, 19:35 UTC) logged `LABELED: 804 earlier
+  releases`, 0 new, 981 rows, 177 in custody. The next run (48391523437)
+  logged none. On 2026-12-10 main had 816 releases, all `detected`, and no
+  in-custody record with a label.
 - 2026-12-09: Layout guard (header checks, 10% missing-by-number check, PR #5).
   First run after the merge (run 48379607505, 18:55 UTC): success, 0 new,
   0 released, 176 in custody, no guard or header messages.
