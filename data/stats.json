@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T14:55:19",
+  "generatedAt": "2026-12-10T15:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 994,
-    "bookingsObserved": 828,
+    "bookingsTracked": 995,
+    "bookingsObserved": 829,
     "releasesObserved": 821,
-    "inCustody": 173,
-    "uniquePeople": 884
+    "inCustody": 174,
+    "uniquePeople": 885
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 10,
+      "booked": 11,
       "released": 5
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 140,
+      "count": 141,
       "pct": 6.5
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 372,
+      "count": 373,
       "pct": 37.7,
       "label": "Longview Police"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 663,
-      "pct": 30.7
+      "count": 664,
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 546.9
   },
   "bond": {
-    "withBond": 123,
+    "withBond": 124,
     "noBond": 50,
-    "medianBond": 4000,
+    "medianBond": 3750,
     "maxBond": 500000,
-    "totalBond": 4099750
+    "totalBond": 4100750
   },
   "chargesPerBooking": 2.2
 }
