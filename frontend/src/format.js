@@ -21,6 +21,18 @@ export function formatDateTime(ts) {
   return ts ? `${formatDate(ts)} ${formatTime(ts)}` : ''
 }
 
+// "2026-12-09" or a full timestamp -> "Wednesday, December 9", as Mason's
+// roster heads each day; the year is added when it isn't this year.
+// (A date-only string gets a time so it parses as local midnight, not UTC.)
+export function dayHeading(ts) {
+  if (!ts) return 'Date unknown'
+  const d = new Date(`${ts.slice(0, 10)}T00:00:00`)
+  if (isNaN(d)) return ts
+  const opts = { weekday: 'long', month: 'long', day: 'numeric' }
+  if (d.getFullYear() !== new Date().getFullYear()) opts.year = 'numeric'
+  return d.toLocaleDateString('en-US', opts)
+}
+
 export function formatMoney(n) {
   if (n == null) return null
   return '$' + Number(n).toLocaleString('en-US')
