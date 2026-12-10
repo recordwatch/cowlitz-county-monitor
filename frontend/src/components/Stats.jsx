@@ -2,7 +2,8 @@ import { useState, useEffect } from 'react'
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts'
 import { formatDate, formatMoney } from '../format'
 
-// Same palette as the Kitsap site.
+// Series colors (Booked, Released). Axis text, grid lines and tooltips take
+// the theme's colors from index.css instead of the grid/muted values here.
 const C = {
   primary: '#5B7FA6',
   accent:  '#7AA8C4',
@@ -29,13 +30,8 @@ function DarkTooltip({ active, payload, label }) {
   )
 }
 
-function StatBox({ num, label }) {
-  return (
-    <div className="stat-box">
-      <div className="stat-box-num">{num}</div>
-      <div className="stat-box-label">{label}</div>
-    </div>
-  )
+function LedgerRow({ num, label, gold }) {
+  return <tr><th scope="row">{label}</th><td className={gold ? 'serif gold' : 'serif'}>{num}</td></tr>
 }
 
 function CountTable({ rows, nameKey = 'name', label }) {
@@ -62,27 +58,36 @@ export default function Stats() {
     fetch('./data/stats.json').then(r => r.json()).then(setS)
   }, [])
 
-  if (!s) return <div className="loading">Loading stats...</div>
+  if (!s) return (
+    <div className="stats-page">
+      <section className="lede" aria-label="Statistics"><p className="serif">Statistics</p></section>
+      <div className="loading">Loading stats...</div>
+    </div>
+  )
 
   const days = s.bookingsByDay.map(d => ({ ...d, label: formatDate(d.date).slice(0, 5) }))
 
   return (
     <div className="stats-page">
-      <div className="stats-header">
-        <h2>Statistics</h2>
-        <p className="stats-subtitle">
-          Monitoring since {formatDate(s.monitoringSince)}. Release times are when a person
-          disappeared from the roster, accurate to about 30 minutes.
+      <section className="lede" aria-label="Statistics">
+        <p className="serif">
+          Statistics
+          <span className="lede-sub">
+            Monitoring since {formatDate(s.monitoringSince)}. Release times are when a person
+            disappeared from the roster, accurate to about 30 minutes.
+          </span>
         </p>
-      </div>
+      </section>
 
       <div className="stats-card">
-        <div className="stat-boxes">
-          <StatBox num={fmtN(s.totals.inCustody)} label="In custody now" />
-          <StatBox num={fmtN(s.totals.bookingsTracked)} label="Bookings tracked" />
-          <StatBox num={fmtN(s.totals.releasesObserved)} label="Releases seen" />
-          <StatBox num={s.stay.medianDays != null ? `${s.stay.medianDays}d` : '—'} label="Median stay (released)" />
-        </div>
+        <div className="ledger-card"><table className="ledger">
+          <tbody>
+            <LedgerRow num={fmtN(s.totals.inCustody)} label="In custody now" gold />
+            <LedgerRow num={fmtN(s.totals.bookingsTracked)} label="Bookings tracked" />
+            <LedgerRow num={fmtN(s.totals.releasesObserved)} label="Releases seen" />
+            <LedgerRow num={s.stay.medianDays != null ? `${s.stay.medianDays}d` : '—'} label="Median stay (released)" />
+          </tbody>
+        </table></div>
       </div>
 
       <div className="stats-card">

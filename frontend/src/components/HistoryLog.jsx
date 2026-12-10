@@ -1,4 +1,5 @@
-import { formatDate, formatTime, timeHeld } from '../format'
+import { dayHeading, formatTime, timeHeld } from '../format'
+import { displayName } from '../names'
 
 // One section per day, newest first. A booking shows under BOOKED on the
 // day it was booked and under RELEASED on the day it was released.
@@ -22,28 +23,23 @@ export default function HistoryLog({ entries, search = '' }) {
 
   return (
     <div className="history-log">
-      <div className="history-header">
-        <h2>Booked and Released Log</h2>
-        <p className="history-subtitle">Every booking and release we've recorded, newest first</p>
-      </div>
-
       {sortedDays.map(key => {
         const { booked, released } = days[key]
         return (
-          <div key={key} className="history-day">
-            <div className="history-date">{formatDate(key)}</div>
+          <section key={key} className="history-day">
+            <h2 className="date-label serif">{dayHeading(key)}</h2>
 
             {booked.length > 0 && (
               <div className="history-section">
-                <div className="history-section-title">BOOKED ({booked.length})</div>
+                <h3 className="section-label">Booked · {booked.length}</h3>
                 <ul className="history-list">
                   {booked.map(e => (
                     <li key={e.id} className="history-item">
-                      <span className="history-name">{e.name}</span>
+                      <span className="inmate-name">{displayName(e.name)}</span>
                       <span className="history-meta">
                         Booked: {formatTime(e.bookedAt)}
                         {e.charges?.length > 0 && (
-                          <span className="history-charges"> | Charges: {e.charges.map(c => c.description).join(', ')}</span>
+                          <span className="history-charges">Charges: {e.charges.map(c => c.description).join(', ')}</span>
                         )}
                       </span>
                     </li>
@@ -54,18 +50,18 @@ export default function HistoryLog({ entries, search = '' }) {
 
             {released.length > 0 && (
               <div className="history-section">
-                <div className="history-section-title">RELEASED ({released.length})</div>
+                <h3 className="section-label released">Released · {released.length}</h3>
                 <ul className="history-list">
                   {released.map(e => {
                     const held = timeHeld(e.bookedAt, e.releasedAt)
                     return (
                       <li key={e.id} className="history-item">
-                        <span className="history-name">{e.name}</span>
+                        <span className="inmate-name">{displayName(e.name)}</span>
                         <span className="history-meta">
                           Released: ~{formatTime(e.releasedAt)}
-                          {held && <span className="history-time-served"> | Time held: {held}</span>}
+                          {held && <span className="history-time-served"> · Time held: {held}</span>}
                           {e.charges?.length > 0 && (
-                            <span className="history-charges"> | Charges: {e.charges.map(c => c.description).join(', ')}</span>
+                            <span className="history-charges">Charges: {e.charges.map(c => c.description).join(', ')}</span>
                           )}
                         </span>
                       </li>
@@ -74,7 +70,7 @@ export default function HistoryLog({ entries, search = '' }) {
                 </ul>
               </div>
             )}
-          </div>
+          </section>
         )
       })}
     </div>

@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'react'
-import { HashRouter, Routes, Route, NavLink } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
 import ContactFooter from './components/ContactFooter'
 import StatBar from './components/StatBar'
 import BookingCard from './components/BookingCard'
 import HistoryLog from './components/HistoryLog'
 import Stats from './components/Stats'
-import { formatDate } from './format'
+import { dayHeading } from './format'
 
 // All pages read the same static JSON files that the scraper commits.
 function useData() {
@@ -20,33 +20,29 @@ function useData() {
   return data
 }
 
-function Nav() {
-  const cls = ({ isActive }) => (isActive ? 'active' : '')
-  return (
-    <div className="filter-tabs">
-      <NavLink to="/" end className={cls}>In Custody</NavLink>
-      <NavLink to="/released" className={cls}>Released</NavLink>
-      <NavLink to="/history" className={cls}>History</NavLink>
-      <NavLink to="/stats" className={cls}>Stats</NavLink>
-    </div>
-  )
-}
-
-function Page({ search, setSearch, children }) {
+// The lede under the masthead: the in-custody sentence, a page title where
+// the page has one, and the name search (Mason's roster page layout).
+function Page({ status, title, search, setSearch, children }) {
   return (
     <>
-      <div className="controls">
+      <section className="lede" aria-label={title || 'Search'}>
+        {title
+          ? <p className="serif">{title.text}{title.sub && <span className="lede-sub">{title.sub}</span>}</p>
+          : status && <StatBar status={status} />}
         {setSearch && (
-          <input
-            type="text"
-            placeholder="Search by name..."
-            value={search}
-            onChange={e => setSearch(e.target.value)}
-            className="search-input"
-          />
+          <>
+            <label className="sr-only" htmlFor="name-search">Search by name</label>
+            <input
+              id="name-search"
+              type="search"
+              placeholder="Search by name..."
+              value={search}
+              onChange={e => setSearch(e.target.value)}
+              className="search-input"
+            />
+          </>
         )}
-        <Nav />
-      </div>
+      </section>
       {children}
     </>
   )
@@ -58,7 +54,7 @@ function BookingList({ entries, groupBy }) {
   const groups = []
   let current = null
   for (const e of entries) {
-    const label = formatDate(e[groupBy])
+    const label = dayHeading(e[groupBy])
     if (!current || current.label !== label) {
       current = { label, entries: [] }
       groups.push(current)
@@ -70,19 +66,19 @@ function BookingList({ entries, groupBy }) {
     <div className="log">
       <div className="log-count">{entries.length} record{entries.length !== 1 ? 's' : ''}</div>
       {groups.map(g => (
-        <div key={g.label}>
-          <div className="date-separator">{g.label}</div>
+        <section key={g.label}>
+          <h2 className="date-label serif">{g.label}</h2>
           {g.entries.map(e => <BookingCard key={e.id} entry={e} />)}
-        </div>
+        </section>
       ))}
     </div>
   )
 }
 
 // field: which timestamp to sort and group by (bookedAt or releasedAt).
-function FilteredPage({ log, status, field }) {
+function FilteredPage({ log, info, status, field }) {
   const [search, setSearch] = useState('')
-  if (!log) return <Page><div className="loading">Loading records...</div></Page>
+  if (!log) return <Page status={info}><div className="loading">Loading records...</div></Page>
 
   const q = search.toLowerCase()
   const entries = log
@@ -90,7 +86,7 @@ function FilteredPage({ log, status, field }) {
     .sort((a, b) => (b[field] || '').localeCompare(a[field] || ''))
 
   return (
-    <Page search={search} setSearch={setSearch}>
+    <Page status={info} search={search} setSearch={setSearch}>
       <BookingList entries={entries} groupBy={field} />
     </Page>
   )
@@ -99,7 +95,10 @@ function FilteredPage({ log, status, field }) {
 function HistoryPage({ log }) {
   const [search, setSearch] = useState('')
   return (
-    <Page search={search} setSearch={setSearch}>
+    <Page
+      title={{ text: 'Booked and Released Log', sub: "Every booking and release we've recorded, newest first" }}
+      search={search} setSearch={setSearch}
+    >
       {log ? <HistoryLog entries={log} search={search} /> : <div className="loading">Loading records...</div>}
     </Page>
   )
@@ -111,12 +110,11 @@ export default function App() {
     <HashRouter>
       <div className="app">
         <Header />
-        {status && <StatBar status={status} />}
         <Routes>
-          <Route path="/" element={<FilteredPage log={log} status="in_custody" field="bookedAt" />} />
-          <Route path="/released" element={<FilteredPage log={log} status="released" field="releasedAt" />} />
+          <Route path="/" element={<FilteredPage log={log} info={status} status="in_custody" field="bookedAt" />} />
+          <Route path="/released" element={<FilteredPage log={log} info={status} status="released" field="releasedAt" />} />
           <Route path="/history" element={<HistoryPage log={log} />} />
-          <Route path="/stats" element={<Page><Stats /></Page>} />
+          <Route path="/stats" element={<Stats />} />
         </Routes>
         <ContactFooter />
       </div>
