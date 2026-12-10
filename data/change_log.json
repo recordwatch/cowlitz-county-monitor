@@ -1,5 +1,19 @@
 [
   {
+    "id": "357735-20261210114448",
+    "inmateNumber": "357735",
+    "name": "MILES, ANDREW JACKSON JR",
+    "bookedAt": "2026-12-10T11:44:48",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T12:35:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "220164-20261210113304",
     "inmateNumber": "220164",
     "name": "RIETH, JENNIFER DIANE",
@@ -151,10 +165,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T06:15:27",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-10T12:35:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "319239-20261210052018",
