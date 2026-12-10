@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:55:23",
+  "generatedAt": "2026-12-10T04:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 985,
@@ -163,17 +163,17 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 290,
+      "count": 291,
       "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
       "count": 185,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "DOC HOLD",
-      "count": 152,
+      "count": 153,
       "pct": 7.1
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 659,
+      "count": 660,
       "pct": 30.8
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 130,
+      "count": 131,
       "pct": 6.1
     },
     {
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 31,
-      "pct": 18.5
+      "pct": 18.3
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 17.9
+      "pct": 17.8
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "D",
       "count": 10,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "E",
       "count": 23,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 31,
-      "pct": 18.5
+      "pct": 18.3
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.2
+      "count": 3,
+      "pct": 1.8
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 546.5
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 52,
-    "medianBond": 4000,
+    "withBond": 118,
+    "noBond": 51,
+    "medianBond": 3750,
     "maxBond": 500000,
-    "totalBond": 4002750
+    "totalBond": 4003750
   },
   "chargesPerBooking": 2.2
 }
