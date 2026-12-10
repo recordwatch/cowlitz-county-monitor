@@ -4,7 +4,7 @@
     "inmateNumber": "357735",
     "name": "MILES, ANDREW JACKSON JR",
     "bookedAt": "2026-12-10T11:44:48",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [],
@@ -18,10 +18,22 @@
     "inmateNumber": "220164",
     "name": "RIETH, JENNIFER DIANE",
     "bookedAt": "2026-12-10T11:33:04",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H8",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-10T12:36:12",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2510062608",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T12:15:20",
     "releasedAt": null,
@@ -32,7 +44,7 @@
     "inmateNumber": "28260",
     "name": "SMITH, NATHAN JAMES",
     "bookedAt": "2026-12-10T10:57:03",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCCD",
     "bondTotal": 75000,
     "charges": [
@@ -59,8 +71,30 @@
         "bondAmount": null
       },
       {
+        "description": "CYBER HARASSMENT",
+        "offenseDate": "2026-12-10T12:34:26",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610051308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
         "description": "FELONY HARASSMENT",
         "offenseDate": "2026-12-10T12:23:38",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610051308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "VIOLATION OF PROTECTION ORDER",
+        "offenseDate": "2026-12-10T12:30:37",
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610051308",
@@ -3242,7 +3276,7 @@
     "inmateNumber": "362316",
     "name": "FOLLET, TARISA MARIE",
     "bookedAt": "2026-12-03T00:12:00",
-    "location": "E20",
+    "location": "E24",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
