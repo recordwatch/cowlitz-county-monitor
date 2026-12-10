@@ -34,8 +34,53 @@
     "bookedAt": "2026-12-10T10:57:03",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 75000,
+    "charges": [
+      {
+        "description": "STALKING",
+        "offenseDate": "2026-12-10T12:20:43",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610051308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 75000
+      },
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "offenseDate": "2026-12-10T12:24:23",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610051308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "FELONY HARASSMENT",
+        "offenseDate": "2026-12-10T12:23:38",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610051308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "WITNESS TAMPERING",
+        "offenseDate": "2026-12-10T12:25:19",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610051308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T11:35:17",
     "releasedAt": null,
@@ -46,7 +91,7 @@
     "inmateNumber": "163510",
     "name": "MUYSKENS, DAVID JAMES",
     "bookedAt": "2026-12-10T10:39:18",
-    "location": "INTAKE H3",
+    "location": "C11",
     "arrestingAgency": "CCCD",
     "bondTotal": 1000,
     "charges": [
@@ -72,10 +117,22 @@
     "inmateNumber": "50387",
     "name": "LEWELLEN, MORGAN CHRISTINE",
     "bookedAt": "2026-12-10T10:35:17",
-    "location": "INTAKE H8",
+    "location": "E12",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-10T12:15:10",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610063208",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 10000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T11:15:21",
     "releasedAt": null,
@@ -708,7 +765,7 @@
     "inmateNumber": "53673",
     "name": "WILLIAMSON, COLBY MICHAEL ALLEN",
     "bookedAt": "2026-12-08T09:43:13",
-    "location": "A13",
+    "location": "F21",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -4012,7 +4069,7 @@
     "inmateNumber": "293948",
     "name": "MATTSON, TAMMY LEE",
     "bookedAt": "2026-12-01T13:17:18",
-    "location": "D22",
+    "location": "D24",
     "arrestingAgency": "KEPD",
     "bondTotal": 4000,
     "charges": [
@@ -8951,7 +9008,7 @@
     "inmateNumber": "71515",
     "name": "COTHREN, CIARA CATHY",
     "bookedAt": "2026-11-20T18:29:44",
-    "location": "E24",
+    "location": "E20",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
