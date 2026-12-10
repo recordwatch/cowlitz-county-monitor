@@ -1,5 +1,31 @@
 [
   {
+    "id": "174313-20261209173044",
+    "inmateNumber": "174313",
+    "name": "COLLINS, AUSTIN TAYLOR",
+    "bookedAt": "2026-12-09T17:30:44",
+    "location": "INTAKE H6",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-09T17:34:02",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2210008331",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T18:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "351380-20261209153436",
     "inmateNumber": "351380",
     "name": "BAXTER, CHELSIE LEANN",

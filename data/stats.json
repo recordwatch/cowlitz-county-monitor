@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T17:55:23",
+  "generatedAt": "2026-12-09T18:15:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 982,
-    "bookingsObserved": 816,
+    "bookingsTracked": 983,
+    "bookingsObserved": 817,
     "releasesObserved": 815,
-    "inCustody": 167,
+    "inCustody": 168,
     "uniquePeople": 878
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 2,
+      "booked": 3,
       "released": 15
     }
   ],
@@ -172,13 +172,13 @@
       "pct": 8.7
     },
     {
-      "name": "DUI",
+      "name": "DOC HOLD",
       "count": 152,
       "pct": 7.1
     },
     {
-      "name": "DOC HOLD",
-      "count": 151,
+      "name": "DUI",
+      "count": 152,
       "pct": 7.1
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 66,
-      "pct": 6.8,
+      "count": 67,
+      "pct": 6.9,
       "label": "Dept. of Corrections"
     },
     {
@@ -338,7 +338,7 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 302,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -347,8 +347,8 @@
     },
     {
       "name": "DOC COURT",
-      "count": 129,
-      "pct": 6
+      "count": 130,
+      "pct": 6.1
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 31,
-      "pct": 18.6
+      "pct": 18.5
     },
     {
       "name": "B",
       "count": 29,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 11.4
+      "pct": 11.3
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 23,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 31,
-      "pct": 18.6
+      "pct": 18.5
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.2
+      "count": 3,
+      "pct": 1.8
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.8
+      "pct": 7.7
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 23.3,
-    "currentLongestDaysHeld": 546
+    "currentMedianDaysHeld": 23.2,
+    "currentLongestDaysHeld": 546.1
   },
   "bond": {
     "withBond": 116,
-    "noBond": 51,
+    "noBond": 52,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4000250
