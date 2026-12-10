@@ -1,5 +1,19 @@
 [
   {
+    "id": "234163-20261209232021",
+    "inmateNumber": "234163",
+    "name": "NAVARRO, JONATHAN ORTIZ",
+    "bookedAt": "2026-12-09T23:20:21",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T23:48:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "174313-20261209173044",
     "inmateNumber": "174313",
     "name": "COLLINS, AUSTIN TAYLOR",
