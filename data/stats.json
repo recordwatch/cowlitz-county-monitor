@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:35:18",
+  "generatedAt": "2026-12-09T16:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 982,
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 177,
-      "pct": 18.1,
+      "count": 178,
+      "pct": 18.2,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 116,
-      "pct": 11.9,
+      "count": 115,
+      "pct": 11.8,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -468,7 +468,7 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 23.2,
+    "currentMedianDaysHeld": 23.3,
     "currentLongestDaysHeld": 546
   },
   "bond": {

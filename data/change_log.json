@@ -5,13 +5,13 @@
     "name": "BAXTER, CHELSIE LEANN",
     "bookedAt": "2026-12-09T15:34:36",
     "location": "INTAKE H6",
-    "arrestingAgency": "CCCD",
+    "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-12-09T15:48:38",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510079408",
         "disposition": null,
