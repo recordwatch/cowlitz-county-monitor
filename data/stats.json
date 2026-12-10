@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T15:55:20",
+  "generatedAt": "2026-12-09T16:15:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 981,
-    "bookingsObserved": 815,
+    "bookingsTracked": 982,
+    "bookingsObserved": 816,
     "releasesObserved": 815,
-    "inCustody": 166,
-    "uniquePeople": 877
+    "inCustody": 167,
+    "uniquePeople": 878
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 1,
+      "booked": 2,
       "released": 15
     }
   ],
@@ -272,7 +272,7 @@
     {
       "name": "CCSO",
       "count": 177,
-      "pct": 18.2,
+      "pct": 18.1,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 115,
-      "pct": 11.8,
+      "count": 116,
+      "pct": 11.9,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -308,7 +308,7 @@
     {
       "name": "CRPD",
       "count": 20,
-      "pct": 2.1,
+      "pct": 2,
       "label": "Castle Rock Police"
     },
     {
@@ -468,12 +468,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 23.4,
+    "currentMedianDaysHeld": 23.2,
     "currentLongestDaysHeld": 546
   },
   "bond": {
     "withBond": 116,
-    "noBond": 50,
+    "noBond": 51,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4000250

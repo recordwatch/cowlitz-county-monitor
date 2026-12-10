@@ -1,5 +1,19 @@
 [
   {
+    "id": "351380-20261209153436",
+    "inmateNumber": "351380",
+    "name": "BAXTER, CHELSIE LEANN",
+    "bookedAt": "2026-12-09T15:34:36",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T16:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "296004-20261209103514",
     "inmateNumber": "296004",
     "name": "BENNING, SYDNEY BEA",
