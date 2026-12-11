@@ -1,5 +1,57 @@
 [
   {
+    "id": "82453-20261210151957",
+    "inmateNumber": "82453",
+    "name": "SCHOLL, SHANNON MARIE",
+    "bookedAt": "2026-12-10T15:19:57",
+    "location": "INTAKE H6",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-10T15:21:43",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0851597",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T16:15:31",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "171135-20261210150430",
+    "inmateNumber": "171135",
+    "name": "WOODLEY, DALE EDWIN JR",
+    "bookedAt": "2026-12-10T15:04:30",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-10T15:05:39",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T16:15:31",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362545-20261210142445",
     "inmateNumber": "362545",
     "name": "DAVIS, MITCHELL S",
@@ -82,7 +134,7 @@
     "inmateNumber": "28260",
     "name": "SMITH, NATHAN JAMES",
     "bookedAt": "2026-12-10T10:57:03",
-    "location": "B12",
+    "location": "A14",
     "arrestingAgency": "CCCD",
     "bondTotal": 75000,
     "charges": [
@@ -429,7 +481,7 @@
     "inmateNumber": "174313",
     "name": "COLLINS, AUSTIN TAYLOR",
     "bookedAt": "2026-12-09T17:30:44",
-    "location": "A15",
+    "location": "G-G01",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -508,10 +560,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T11:15:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-10T16:15:31",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "362497-20261208235556",
@@ -1794,7 +1847,7 @@
     "inmateNumber": "294851",
     "name": "LUKER, JASON MANDEL",
     "bookedAt": "2026-12-06T15:47:23",
-    "location": "A12",
+    "location": "G-G13",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -2957,7 +3010,7 @@
     "inmateNumber": "361606",
     "name": "SPLAINE, JUSTIN TYLOR",
     "bookedAt": "2026-12-03T16:09:03",
-    "location": "B12",
+    "location": "G-G17",
     "arrestingAgency": "CCCD",
     "bondTotal": 2500,
     "charges": [
@@ -3155,7 +3208,7 @@
     "inmateNumber": "322078",
     "name": "CLEVELAND, JAMES JAVON",
     "bookedAt": "2026-12-03T13:18:48",
-    "location": "B12",
+    "location": "G-G14",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -7151,7 +7204,7 @@
     "inmateNumber": "287821",
     "name": "SHELDONE, BENJIE HYMAN",
     "bookedAt": "2026-11-24T12:43:54",
-    "location": "A15",
+    "location": "G-G05",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -7437,7 +7490,7 @@
     "inmateNumber": "312532",
     "name": "PORTER, KENTON DAVID",
     "bookedAt": "2026-11-23T12:50:28",
-    "location": "A15",
+    "location": "G-G11",
     "arrestingAgency": "WDPD",
     "bondTotal": 8500,
     "charges": [
@@ -12643,7 +12696,7 @@
     "inmateNumber": "87942",
     "name": "SOTELO, JUAN ANDRES",
     "bookedAt": "2026-11-15T19:35:38",
-    "location": "B12",
+    "location": "G-G15",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -39362,7 +39415,7 @@
     "inmateNumber": "153369",
     "name": "SPENCER, ASHTON JAMES",
     "bookedAt": "2025-06-11T16:48:41",
-    "location": "F13",
+    "location": "F10",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
