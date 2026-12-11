@@ -1,5 +1,19 @@
 [
   {
+    "id": "170835-20261211111347",
+    "inmateNumber": "170835",
+    "name": "COATES, WESLIE ERIC SCOTT",
+    "bookedAt": "2026-12-11T11:13:47",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T11:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "352673-20261211102240",
     "inmateNumber": "352673",
     "name": "COONROD, ZACHARY LEE",
@@ -367,10 +381,10 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "PC0001718",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -652,10 +666,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339747",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -663,10 +677,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339747",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
