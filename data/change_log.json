@@ -4,10 +4,44 @@
     "inmateNumber": "184553",
     "name": "LORENZO, CHRISTIAN JAMES",
     "bookedAt": "2026-12-11T14:01:15",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H6",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-11T14:13:47",
+        "arrestingAgency": "LVPD",
+        "court": "DOC COURT",
+        "warrantNumber": "352410001135",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2026-12-11T14:12:20",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0281025",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1500
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-11T14:13:13",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0281025",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-11T14:35:19",
     "releasedAt": null,
@@ -3717,7 +3751,7 @@
     "inmateNumber": "34208",
     "name": "CHAMP, JOSHUA JAMES",
     "bookedAt": "2026-12-03T09:59:12",
-    "location": "A11",
+    "location": "A10",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [

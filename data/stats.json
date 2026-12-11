@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:35:19",
+  "generatedAt": "2026-12-11T14:55:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1009,
@@ -173,13 +173,13 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 158,
-      "pct": 7.2
+      "count": 159,
+      "pct": 7.3
     },
     {
       "name": "DUI",
       "count": 154,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -193,8 +193,8 @@
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 64,
-      "pct": 2.9
+      "count": 65,
+      "pct": 3
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -212,14 +212,14 @@
       "pct": 2.3
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "CRIM TRESPASS 2ND",
       "count": 45,
       "pct": 2.1
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 44,
-      "pct": 2
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 45,
+      "pct": 2.1
     },
     {
       "name": "RESISTING ARREST",
@@ -327,18 +327,18 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 677,
-      "pct": 31
+      "count": 679,
+      "pct": 31.1
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 593,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 309,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 135,
+      "count": 136,
       "pct": 6.2
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 28,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 14
+      "pct": 13.9
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 24,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 34,
-      "pct": 20.7
+      "pct": 20.6
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.4
+      "count": 5,
+      "pct": 3
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 547.9
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 47,
+    "withBond": 119,
+    "noBond": 46,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4006750
+    "totalBond": 4008250
   },
   "chargesPerBooking": 2.2
 }
