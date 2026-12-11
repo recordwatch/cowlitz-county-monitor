@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-10T21:35:21",
+  "generatedAt": "2026-12-11T09:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1002,
-    "bookingsObserved": 836,
-    "releasesObserved": 826,
-    "inCustody": 176,
-    "uniquePeople": 890
+    "bookingsTracked": 1006,
+    "bookingsObserved": 840,
+    "releasesObserved": 831,
+    "inCustody": 175,
+    "uniquePeople": 892
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-11",
-      "booked": 16,
-      "released": 8
-    },
     {
       "date": "2026-11-12",
       "booked": 10,
@@ -156,15 +151,20 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 18,
+      "booked": 20,
       "released": 10
+    },
+    {
+      "date": "2026-12-11",
+      "booked": 2,
+      "released": 5
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 294,
-      "pct": 13.6
+      "count": 298,
+      "pct": 13.7
     },
     {
       "name": "DWLS 3RD",
@@ -179,7 +179,7 @@
     {
       "name": "DUI",
       "count": 155,
-      "pct": 7.2
+      "pct": 7.1
     },
     {
       "name": "THEFT 3RD DEG",
@@ -188,12 +188,12 @@
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 69,
-      "pct": 3.2
+      "count": 68,
+      "pct": 3.1
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 63,
+      "count": 64,
       "pct": 2.9
     },
     {
@@ -209,27 +209,27 @@
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
       "count": 51,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "name": "ASSAULT 4TH DEGREE",
+      "count": 45,
+      "pct": 2.1
+    },
+    {
+      "name": "CRIM TRESPASS 2ND",
       "count": 43,
       "pct": 2
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 42,
-      "pct": 1.9
-    },
-    {
       "name": "RESISTING ARREST",
-      "count": 39,
+      "count": 40,
       "pct": 1.8
     },
     {
       "name": "FELONY HARASSMENT",
-      "count": 27,
-      "pct": 1.2
+      "count": 28,
+      "pct": 1.3
     },
     {
       "name": "DWLS 2ND",
@@ -239,7 +239,7 @@
     {
       "name": "CRIM TRESPASS 1ST",
       "count": 25,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "RECKLESS DRIVING",
@@ -265,19 +265,19 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 375,
-      "pct": 37.7,
+      "count": 378,
+      "pct": 37.8,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 179,
-      "pct": 18,
+      "pct": 17.9,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 135,
+      "count": 136,
       "pct": 13.6,
       "label": "Kelso Police"
     },
@@ -327,22 +327,22 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 666,
-      "pct": 30.7
+      "count": 673,
+      "pct": 30.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 591,
-      "pct": 27.3
+      "count": 593,
+      "pct": 27.2
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 309,
-      "pct": 14.3
+      "pct": 14.2
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 274,
+      "count": 275,
       "pct": 12.6
     },
     {
@@ -389,38 +389,38 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 31,
-      "pct": 17.6
+      "count": 30,
+      "pct": 17.1
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 14.8
+      "count": 27,
+      "pct": 15.4
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 10.8
+      "pct": 10.9
     },
     {
       "name": "D",
-      "count": 12,
-      "pct": 6.8
+      "count": 11,
+      "pct": 6.3
     },
     {
       "name": "E",
-      "count": 23,
-      "pct": 13.1
+      "count": 24,
+      "pct": 13.7
     },
     {
       "name": "F",
-      "count": 7,
-      "pct": 4
+      "count": 5,
+      "pct": 2.9
     },
     {
       "name": "G",
-      "count": 38,
-      "pct": 21.6
+      "count": 37,
+      "pct": 21.1
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.7
+      "count": 5,
+      "pct": 2.9
     },
     {
       "name": "WSH",
@@ -439,8 +439,8 @@
     }
   ],
   "stay": {
-    "releasedCount": 826,
-    "medianDays": 1.9,
+    "releasedCount": 831,
+    "medianDays": 2,
     "meanDays": 12.2,
     "buckets": [
       {
@@ -449,34 +449,34 @@
       },
       {
         "label": "1–3 days",
-        "count": 217
+        "count": 218
       },
       {
         "label": "3–7 days",
-        "count": 72
+        "count": 73
       },
       {
         "label": "1–4 weeks",
-        "count": 167
+        "count": 169
       },
       {
         "label": "1–3 months",
-        "count": 60
+        "count": 61
       },
       {
         "label": "3+ months",
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 23.2,
-    "currentLongestDaysHeld": 547.2
+    "currentMedianDaysHeld": 23.6,
+    "currentLongestDaysHeld": 547.7
   },
   "bond": {
-    "withBond": 122,
-    "noBond": 54,
+    "withBond": 123,
+    "noBond": 52,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4097250
+    "totalBond": 4098250
   },
   "chargesPerBooking": 2.2
 }
