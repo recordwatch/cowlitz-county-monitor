@@ -1,5 +1,19 @@
 [
   {
+    "id": "344495-20261211151834",
+    "inmateNumber": "344495",
+    "name": "WITHROW, NEIL AARON",
+    "bookedAt": "2026-12-11T15:18:34",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T15:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "184553-20261211140115",
     "inmateNumber": "184553",
     "name": "LORENZO, CHRISTIAN JAMES",
@@ -6474,7 +6488,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0418188",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },

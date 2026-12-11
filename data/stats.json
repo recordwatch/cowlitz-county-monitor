@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T15:35:18",
+  "generatedAt": "2026-12-11T15:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1009,
-    "bookingsObserved": 843,
+    "bookingsTracked": 1010,
+    "bookingsObserved": 844,
     "releasesObserved": 849,
-    "inCustody": 160,
-    "uniquePeople": 893
+    "inCustody": 161,
+    "uniquePeople": 894
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 5,
+      "booked": 6,
       "released": 23
     }
   ],
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 380,
+      "count": 381,
       "pct": 37.9,
       "label": "Longview Police"
     },
@@ -278,7 +278,7 @@
     {
       "name": "KEPD",
       "count": 136,
-      "pct": 13.6,
+      "pct": 13.5,
       "label": "Kelso Police"
     },
     {
@@ -468,12 +468,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 24.3,
-    "currentLongestDaysHeld": 547.9
+    "currentMedianDaysHeld": 24.2,
+    "currentLongestDaysHeld": 548
   },
   "bond": {
     "withBond": 114,
-    "noBond": 46,
+    "noBond": 47,
     "medianBond": 4500,
     "maxBond": 500000,
     "totalBond": 4003750
