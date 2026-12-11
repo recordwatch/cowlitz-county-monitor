@@ -4,10 +4,33 @@
     "inmateNumber": "327924",
     "name": "TEJEDA CASTANEDA, DIEGO EMANUEL",
     "bookedAt": "2026-12-10T18:30:25",
-    "location": "1-PENDING BOOKING",
+    "location": "A15",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-10T18:52:32",
+        "arrestingAgency": "LVPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0281621",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-10T18:56:29",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0444734",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T19:15:22",
     "releasedAt": null,
@@ -60,10 +83,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T17:04:10",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-10T19:35:16",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "82453-20261210151957",

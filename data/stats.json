@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T19:15:22",
+  "generatedAt": "2026-12-10T19:35:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1000,
     "bookingsObserved": 834,
-    "releasesObserved": 825,
-    "inCustody": 175,
+    "releasesObserved": 826,
+    "inCustody": 174,
     "uniquePeople": 888
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-10",
       "booked": 16,
-      "released": 9
+      "released": 10
     }
   ],
   "topCharges": [
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 185,
+      "count": 187,
       "pct": 8.6
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 665,
-      "pct": 30.7
+      "count": 666,
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -342,7 +342,7 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 272,
+      "count": 273,
       "pct": 12.6
     },
     {
@@ -353,7 +353,7 @@
     {
       "name": "WOODLAND MUNICIPAL COURT",
       "count": 79,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 30,
-      "pct": 17.2
+      "count": 31,
+      "pct": 17.8
     },
     {
       "name": "B",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.3
+      "count": 3,
+      "pct": 1.7
     },
     {
       "name": "WSH",
@@ -439,13 +439,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 825,
+    "releasedCount": 826,
     "medianDays": 1.9,
     "meanDays": 12.2,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 287
+        "count": 288
       },
       {
         "label": "1–3 days",
@@ -468,12 +468,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 23.3,
+    "currentMedianDaysHeld": 23.5,
     "currentLongestDaysHeld": 547.1
   },
   "bond": {
     "withBond": 122,
-    "noBond": 53,
+    "noBond": 52,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4097250
