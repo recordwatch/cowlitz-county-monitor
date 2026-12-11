@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T16:55:19",
+  "generatedAt": "2026-12-10T17:04:10",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 997,
-    "bookingsObserved": 831,
+    "bookingsTracked": 998,
+    "bookingsObserved": 832,
     "releasesObserved": 825,
-    "inCustody": 172,
-    "uniquePeople": 886
+    "inCustody": 173,
+    "uniquePeople": 887
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 13,
+      "booked": 14,
       "released": 9
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 293,
+      "count": 294,
       "pct": 13.6
     },
     {
@@ -229,7 +229,7 @@
     {
       "name": "FELONY HARASSMENT",
       "count": 27,
-      "pct": 1.3
+      "pct": 1.2
     },
     {
       "name": "DWLS 2ND",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 373,
-      "pct": 37.6,
+      "count": 374,
+      "pct": 37.7,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 179,
-      "pct": 18.1,
+      "pct": 18,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 664,
-      "pct": 30.7
+      "count": 665,
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 591,
-      "pct": 27.4
+      "pct": 27.3
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -468,15 +468,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 23.7,
+    "currentMedianDaysHeld": 23.6,
     "currentLongestDaysHeld": 547
   },
   "bond": {
-    "withBond": 120,
+    "withBond": 121,
     "noBond": 52,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4095250
+    "totalBond": 4096250
   },
   "chargesPerBooking": 2.2
 }
