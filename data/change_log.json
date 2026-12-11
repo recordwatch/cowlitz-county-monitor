@@ -4,7 +4,7 @@
     "inmateNumber": "111242",
     "name": "LEWIS, PERRY LEE",
     "bookedAt": "2026-12-10T17:15:23",
-    "location": "INTAKE H8",
+    "location": "INTAKE H6",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -83,19 +83,30 @@
     "name": "WOODLEY, DALE EDWIN JR",
     "bookedAt": "2026-12-10T15:04:30",
     "location": "INTAKE H3",
-    "arrestingAgency": "DOC",
-    "bondTotal": null,
+    "arrestingAgency": "CCCD",
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DOC HOLD",
         "offenseDate": "2026-12-10T15:05:39",
-        "arrestingAgency": "DOC",
+        "arrestingAgency": "CCCD",
         "court": "DOC COURT",
         "warrantNumber": "2110026108",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
+      },
+      {
+        "description": "HIT & RUN",
+        "offenseDate": "2026-12-10T17:38:58",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "PC0001718",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
