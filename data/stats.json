@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:55:21",
+  "generatedAt": "2026-12-11T11:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1007,
@@ -173,8 +173,8 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 157,
-      "pct": 7.2
+      "count": 158,
+      "pct": 7.3
     },
     {
       "name": "DUI",
@@ -362,7 +362,7 @@
     },
     {
       "name": "DOC CONTRACT COURT",
-      "count": 15,
+      "count": 16,
       "pct": 0.7
     },
     {
@@ -390,7 +390,7 @@
     {
       "name": "A",
       "count": 27,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "B",
@@ -400,12 +400,12 @@
     {
       "name": "C",
       "count": 18,
-      "pct": 10.9
+      "pct": 10.8
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "E",
@@ -414,13 +414,13 @@
     },
     {
       "name": "F",
-      "count": 5,
-      "pct": 3
+      "count": 6,
+      "pct": 3.6
     },
     {
       "name": "G",
       "count": 36,
-      "pct": 21.8
+      "pct": 21.7
     },
     {
       "name": "H",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.9
+      "pct": 7.8
     }
   ],
   "stay": {

@@ -4,10 +4,22 @@
     "inmateNumber": "352673",
     "name": "COONROD, ZACHARY LEE",
     "bookedAt": "2026-12-11T10:22:40",
-    "location": "1-PENDING BOOKING",
+    "location": "F10",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-11T10:28:30",
+        "arrestingAgency": "DOC",
+        "court": "DOC CONTRACT COURT",
+        "warrantNumber": "2510092108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-11T10:55:21",
     "releasedAt": null,
@@ -345,7 +357,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2110026108",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -356,7 +368,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "PC0001718",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -382,7 +394,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0418204",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -408,7 +420,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279325",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -434,7 +446,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2510062608",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -541,7 +553,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0355475",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -615,7 +627,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2510042508",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -33283,10 +33295,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0346290",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       },
       {
         "description": "UNLAWFUL CAMPING",
@@ -33294,7 +33306,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0346290",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
