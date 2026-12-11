@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T10:35:21",
+  "generatedAt": "2026-12-11T10:55:21",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1006,
-    "bookingsObserved": 840,
-    "releasesObserved": 831,
-    "inCustody": 175,
+    "bookingsTracked": 1007,
+    "bookingsObserved": 841,
+    "releasesObserved": 841,
+    "inCustody": 166,
     "uniquePeople": 892
   },
   "bookingsByDay": [
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 2,
-      "released": 5
+      "booked": 3,
+      "released": 15
     }
   ],
   "topCharges": [
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 187,
-      "pct": 8.6
+      "count": 186,
+      "pct": 8.5
     },
     {
       "name": "DOC HOLD",
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 70,
-      "pct": 7,
+      "count": 71,
+      "pct": 7.1,
       "label": "Dept. of Corrections"
     },
     {
@@ -389,59 +389,59 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 31,
-      "pct": 17.7
+      "count": 27,
+      "pct": 16.4
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 15.4
+      "count": 23,
+      "pct": 13.9
     },
     {
       "name": "C",
-      "count": 19,
+      "count": 18,
       "pct": 10.9
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.3
+      "pct": 6.7
     },
     {
       "name": "E",
       "count": 24,
-      "pct": 13.7
+      "pct": 14.5
     },
     {
       "name": "F",
       "count": 5,
-      "pct": 2.9
+      "pct": 3
     },
     {
       "name": "G",
-      "count": 37,
-      "pct": 21.1
+      "count": 36,
+      "pct": 21.8
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.3
+      "pct": 2.4
     },
     {
       "name": "INTAKE",
       "count": 4,
-      "pct": 2.3
+      "pct": 2.4
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 7.4
+      "pct": 7.9
     }
   ],
   "stay": {
-    "releasedCount": 831,
+    "releasedCount": 841,
     "medianDays": 2,
-    "meanDays": 12.2,
+    "meanDays": 13.1,
     "buckets": [
       {
         "label": "< 1 day",
@@ -453,30 +453,30 @@
       },
       {
         "label": "3–7 days",
-        "count": 73
+        "count": 75
       },
       {
         "label": "1–4 weeks",
-        "count": 169
+        "count": 173
       },
       {
         "label": "1–3 months",
-        "count": 61
+        "count": 62
       },
       {
         "label": "3+ months",
-        "count": 22
+        "count": 25
       }
     ],
-    "currentMedianDaysHeld": 23.6,
-    "currentLongestDaysHeld": 547.7
+    "currentMedianDaysHeld": 23.8,
+    "currentLongestDaysHeld": 547.8
   },
   "bond": {
-    "withBond": 123,
-    "noBond": 52,
-    "medianBond": 4000,
+    "withBond": 121,
+    "noBond": 45,
+    "medianBond": 3500,
     "maxBond": 500000,
-    "totalBond": 4098250
+    "totalBond": 4015750
   },
   "chargesPerBooking": 2.2
 }

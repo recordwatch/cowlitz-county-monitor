@@ -1,5 +1,19 @@
 [
   {
+    "id": "352673-20261211102240",
+    "inmateNumber": "352673",
+    "name": "COONROD, ZACHARY LEE",
+    "bookedAt": "2026-12-11T10:22:40",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T10:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "51891-20261211091012",
     "inmateNumber": "51891",
     "name": "TWIGGER, BRANDY NICOLE",
@@ -206,18 +220,18 @@
     "bookedAt": "2026-12-10T18:30:25",
     "location": "A15",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 500,
     "charges": [
       {
-        "description": "DWLS 3RD",
+        "description": "NVOL - WITH ID",
         "offenseDate": "2026-12-10T18:52:32",
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0281621",
-        "disposition": null,
+        "disposition": "Amended",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -1258,10 +1272,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T10:15:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "350340-20261208092630",
@@ -1839,10 +1854,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T14:55:22",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "243594-20261207125053",
@@ -1897,7 +1913,7 @@
         "arrestingAgency": "WDPD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0369508",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "WDPD",
         "bondType": "None",
         "bondAmount": null
@@ -3393,10 +3409,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0105159",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       },
       {
         "description": "VEH OPR-REFUSE COMPLY POLICE",
@@ -3404,7 +3420,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0105159",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
@@ -3415,10 +3431,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0377340",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -3426,10 +3442,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0427143",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "FAIL TO RETURN LIC",
@@ -3437,9 +3453,9 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0427143",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "KEPD",
-        "bondType": null,
+        "bondType": "Secured",
         "bondAmount": null
       }
     ],
@@ -3469,10 +3485,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T16:15:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "352976-20261203145655",
@@ -4284,7 +4301,7 @@
         "arrestingAgency": "CCSO",
         "court": "CASTLE ROCK MUNICIPAL COURT",
         "warrantNumber": "6A0205593",
-        "disposition": "Per. Recogn.",
+        "disposition": "Guilty",
         "billingAgency": "CRPD",
         "bondType": "Secured",
         "bondAmount": null
@@ -5800,7 +5817,7 @@
     "bookedAt": "2026-11-28T19:41:33",
     "location": "G-G32",
     "arrestingAgency": "CCSO",
-    "bondTotal": 2250,
+    "bondTotal": 1250,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -5830,10 +5847,10 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0409039",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -6559,10 +6576,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-27T12:15:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "361606-20261127104711",
@@ -9863,10 +9881,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-20T09:55:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "187401-20261120092153",
@@ -9911,10 +9930,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-20T09:55:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "39650-20261120092007",
@@ -13684,7 +13704,7 @@
     "bookedAt": "2026-11-13T15:01:58",
     "location": "G-G23",
     "arrestingAgency": "LVPD",
-    "bondTotal": 3000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DOC HOLD",
@@ -13714,10 +13734,10 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0418772",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "FAIL TO COMPLY",
@@ -23538,10 +23558,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-25T10:35:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "35776-20261025080944",
@@ -28149,8 +28170,8 @@
         "bondAmount": null
       },
       {
-        "description": "OBSTRUCTING PUBLIC SERVANT",
-        "offenseDate": "2026-10-15T18:36:45",
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-10-15T18:40:59",
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0228372",
@@ -28160,8 +28181,8 @@
         "bondAmount": null
       },
       {
-        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
-        "offenseDate": "2026-10-15T18:40:59",
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-10-15T18:36:45",
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0228372",
@@ -30428,8 +30449,8 @@
         "warrantNumber": "2610021808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 10000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
@@ -30439,8 +30460,8 @@
         "warrantNumber": "2610066808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 10000
       }
     ],
     "status": "in_custody",
@@ -36797,8 +36818,8 @@
         "warrantNumber": "2610053408",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 75000
       },
       {
         "description": "DWLS 3RD",
@@ -36812,19 +36833,19 @@
         "bondAmount": null
       },
       {
-        "description": "BURGLARY 1ST",
-        "offenseDate": "2026-08-17T10:13:27",
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-08-17T10:17:23",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610053508",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 75000
+        "bondType": null,
+        "bondAmount": null
       },
       {
-        "description": "ASSAULT 4TH DEGREE",
-        "offenseDate": "2026-08-17T10:17:23",
+        "description": "BURGLARY 1ST",
+        "offenseDate": "2026-08-17T10:13:27",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610053508",
@@ -37354,10 +37375,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:31:20",
-    "releasedAt": null,
-    "baseline": true
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": true,
+    "releaseSource": "detected"
   },
   {
     "id": "219802-20260723101903",
@@ -37773,8 +37795,8 @@
     "bondTotal": 76000,
     "charges": [
       {
-        "description": "ASSAULT-2 WITH DEADLY WEAPON",
-        "offenseDate": "2026-07-16T21:19:46",
+        "description": "THEFT OF FIREARM",
+        "offenseDate": "2026-07-18T12:08:52",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610045308",
@@ -37786,6 +37808,17 @@
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-07-16T21:23:07",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610045308",
+        "disposition": null,
+        "billingAgency": "SUPR",
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT-2 WITH DEADLY WEAPON",
+        "offenseDate": "2026-07-16T21:19:46",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610045308",
@@ -37830,17 +37863,6 @@
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-07-16T21:24:49",
-        "arrestingAgency": "LVPD",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2610045308",
-        "disposition": null,
-        "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "THEFT OF FIREARM",
-        "offenseDate": "2026-07-18T12:08:52",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610045308",
@@ -38902,10 +38924,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:31:20",
-    "releasedAt": null,
-    "baseline": true
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": true,
+    "releaseSource": "detected"
   },
   {
     "id": "328859-20260501130455",
@@ -39673,10 +39696,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:31:20",
-    "releasedAt": null,
-    "baseline": true
+    "releasedAt": "2026-12-11T10:55:21",
+    "baseline": true,
+    "releaseSource": "detected"
   },
   {
     "id": "126317-20251117102029",
