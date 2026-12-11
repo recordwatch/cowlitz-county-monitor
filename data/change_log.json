@@ -1,5 +1,19 @@
 [
   {
+    "id": "327924-20261210183025",
+    "inmateNumber": "327924",
+    "name": "TEJEDA CASTANEDA, DIEGO EMANUEL",
+    "bookedAt": "2026-12-10T18:30:25",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T19:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "111242-20261210171523",
     "inmateNumber": "111242",
     "name": "LEWIS, PERRY LEE",
