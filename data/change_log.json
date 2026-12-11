@@ -13,7 +13,7 @@
         "offenseDate": "2026-12-11T14:13:47",
         "arrestingAgency": "LVPD",
         "court": "DOC COURT",
-        "warrantNumber": "352410001135",
+        "warrantNumber": "2410001135",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
@@ -180,10 +180,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T09:55:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T15:35:18",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "75464-20261210213832",
@@ -365,10 +366,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T19:15:22",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T15:35:18",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "111242-20261210171523",
@@ -507,10 +509,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T15:15:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T15:35:18",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "357735-20261210114448",
@@ -2384,7 +2387,7 @@
     "inmateNumber": "107087",
     "name": "MUNSON, TYRA MICKENZIE",
     "bookedAt": "2026-12-06T08:54:32",
-    "location": "D11",
+    "location": "D26",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -12552,7 +12555,7 @@
     "inmateNumber": "37041",
     "name": "FANCHER, RYAN CHRISTOPHER",
     "bookedAt": "2026-11-16T23:31:35",
-    "location": "A13",
+    "location": "F20",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -13884,10 +13887,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-13T15:55:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T15:35:18",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "49761-20261113143942",
@@ -27891,7 +27895,7 @@
     "inmateNumber": "48393",
     "name": "STRODE, RONNIE DEAN JR",
     "bookedAt": "2026-10-15T22:44:59",
-    "location": "A13",
+    "location": "F21",
     "arrestingAgency": "LVPD",
     "bondTotal": 100000,
     "charges": [
