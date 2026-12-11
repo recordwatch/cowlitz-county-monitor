@@ -153,10 +153,11 @@
         "bondAmount": 2000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T09:55:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-11T15:15:19",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "286154-20261211015558",
@@ -7329,7 +7330,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": "Secured",
         "bondAmount": 20000
       },
@@ -7340,7 +7341,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
       },
@@ -7351,7 +7352,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076208",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
       },
@@ -7362,7 +7363,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0339744",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -7373,7 +7374,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0421092",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
