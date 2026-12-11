@@ -4,7 +4,7 @@
     "inmateNumber": "82453",
     "name": "SCHOLL, SHANNON MARIE",
     "bookedAt": "2026-12-10T15:19:57",
-    "location": "INTAKE H6",
+    "location": "E11",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -56,7 +56,7 @@
     "inmateNumber": "362545",
     "name": "DAVIS, MITCHELL S",
     "bookedAt": "2026-12-10T14:24:45",
-    "location": "1-PENDING BOOKING",
+    "location": "A11",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -395,7 +395,7 @@
     "inmateNumber": "54847",
     "name": "LEE, JOSEPH EUGENE",
     "bookedAt": "2026-12-10T03:22:18",
-    "location": "INTAKE H2",
+    "location": "D22",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -2147,7 +2147,7 @@
     "inmateNumber": "177483",
     "name": "BENSON, BRANDON LEE",
     "bookedAt": "2026-12-05T15:12:06",
-    "location": "G-G03",
+    "location": "G-G18",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
