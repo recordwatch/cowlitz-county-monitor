@@ -1,10 +1,36 @@
 [
   {
+    "id": "111242-20261210171523",
+    "inmateNumber": "111242",
+    "name": "LEWIS, PERRY LEE",
+    "bookedAt": "2026-12-10T17:15:23",
+    "location": "INTAKE H8",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-10T17:17:33",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "011008878",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T17:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "295372-20261210163318",
     "inmateNumber": "295372",
     "name": "SCHREIBER, HEATHER NICOLE",
     "bookedAt": "2026-12-10T16:33:18",
-    "location": "INTAKE H8",
+    "location": "INTAKE H2",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -56,7 +82,7 @@
     "inmateNumber": "171135",
     "name": "WOODLEY, DALE EDWIN JR",
     "bookedAt": "2026-12-10T15:04:30",
-    "location": "C11",
+    "location": "INTAKE H3",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -65,7 +91,7 @@
         "offenseDate": "2026-12-10T15:05:39",
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2110026108",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
