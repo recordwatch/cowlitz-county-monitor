@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T14:15:24",
+  "generatedAt": "2026-12-11T14:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1008,
-    "bookingsObserved": 842,
+    "bookingsTracked": 1009,
+    "bookingsObserved": 843,
     "releasesObserved": 844,
-    "inCustody": 164,
-    "uniquePeople": 892
+    "inCustody": 165,
+    "uniquePeople": 893
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 4,
+      "booked": 5,
       "released": 18
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 155,
+      "count": 154,
       "pct": 7.1
     },
     {
@@ -237,13 +237,13 @@
       "pct": 1.2
     },
     {
-      "name": "CRIM TRESPASS 1ST",
+      "name": "RECKLESS DRIVING",
       "count": 25,
       "pct": 1.1
     },
     {
-      "name": "RECKLESS DRIVING",
-      "count": 24,
+      "name": "CRIM TRESPASS 1ST",
+      "count": 25,
       "pct": 1.1
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 379,
-      "pct": 37.8,
+      "count": 380,
+      "pct": 37.9,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 179,
-      "pct": 17.9,
+      "pct": 17.8,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -468,12 +468,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 23.9,
+    "currentMedianDaysHeld": 23.8,
     "currentLongestDaysHeld": 547.9
   },
   "bond": {
     "withBond": 118,
-    "noBond": 46,
+    "noBond": 47,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4006750

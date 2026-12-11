@@ -1,5 +1,19 @@
 [
   {
+    "id": "184553-20261211140115",
+    "inmateNumber": "184553",
+    "name": "LORENZO, CHRISTIAN JAMES",
+    "bookedAt": "2026-12-11T14:01:15",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T14:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "170835-20261211111347",
     "inmateNumber": "170835",
     "name": "COATES, WESLIE ERIC SCOTT",
@@ -4347,15 +4361,15 @@
         "bondAmount": null
       },
       {
-        "description": "DUI",
+        "description": "RECKLESS DRIVING",
         "offenseDate": "2026-12-01T21:33:30",
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0145858",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -4363,10 +4377,10 @@
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0145859",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -9456,10 +9470,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0196311",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -13799,7 +13813,7 @@
         "disposition": "Dismissed",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "POSS STL PROP 3/<250",
