@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:55:19",
+  "generatedAt": "2026-12-11T16:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1010,
@@ -332,8 +332,8 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 593,
-      "pct": 27.1
+      "count": 594,
+      "pct": 27.2
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -389,38 +389,38 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 24,
-      "pct": 15
+      "count": 26,
+      "pct": 16.1
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 14.4
+      "pct": 14.3
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "D",
-      "count": 11,
-      "pct": 6.9
+      "count": 10,
+      "pct": 6.2
     },
     {
       "name": "E",
       "count": 23,
-      "pct": 14.4
+      "pct": 14.3
     },
     {
       "name": "F",
       "count": 7,
-      "pct": 4.4
+      "pct": 4.3
     },
     {
       "name": "G",
       "count": 33,
-      "pct": 20.6
+      "pct": 20.5
     },
     {
       "name": "H",
