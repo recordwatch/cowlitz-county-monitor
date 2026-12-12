@@ -1,5 +1,19 @@
 [
   {
+    "id": "129351-20261211170734",
+    "inmateNumber": "129351",
+    "name": "MENDEZ, ANTHONY JACE MCCAULEY",
+    "bookedAt": "2026-12-11T17:07:34",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T17:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "344495-20261211151834",
     "inmateNumber": "344495",
     "name": "WITHROW, NEIL AARON",
