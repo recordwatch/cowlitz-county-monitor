@@ -4,7 +4,7 @@
     "inmateNumber": "362575",
     "name": "NDIRANGU, JOSEPH NJOROGE",
     "bookedAt": "2026-12-11T19:51:04",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "KAPD",
     "bondTotal": null,
     "charges": [
@@ -2131,7 +2131,7 @@
     "inmateNumber": "97369",
     "name": "WILLIAMS, TORI ANN",
     "bookedAt": "2026-12-07T11:18:34",
-    "location": "D11",
+    "location": "D23",
     "arrestingAgency": "WDPD",
     "bondTotal": 500,
     "charges": [
@@ -9731,7 +9731,7 @@
     "inmateNumber": "71515",
     "name": "COTHREN, CIARA CATHY",
     "bookedAt": "2026-11-20T18:29:44",
-    "location": "D25",
+    "location": "D11",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
