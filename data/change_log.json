@@ -1,5 +1,45 @@
 [
   {
+    "id": "362575-20261211195104",
+    "inmateNumber": "362575",
+    "name": "NDIRANGU, JOSEPH NJOROGE",
+    "bookedAt": "2026-12-11T19:51:04",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KAPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T20:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "66863-20261211194735",
+    "inmateNumber": "66863",
+    "name": "HILL, LLOYD CLAYTON",
+    "bookedAt": "2026-12-11T19:47:35",
+    "location": "INTAKE H3",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-11T19:48:36",
+        "arrestingAgency": "DOC",
+        "court": "DOC CONTRACT COURT",
+        "warrantNumber": "2510089308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T20:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "129351-20261211170734",
     "inmateNumber": "129351",
     "name": "MENDEZ, ANTHONY JACE MCCAULEY",

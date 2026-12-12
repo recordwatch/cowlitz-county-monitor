@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T20:15:19",
+  "generatedAt": "2026-12-11T20:35:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1011,
-    "bookingsObserved": 845,
+    "bookingsTracked": 1013,
+    "bookingsObserved": 847,
     "releasesObserved": 849,
-    "inCustody": 162,
-    "uniquePeople": 894
+    "inCustody": 164,
+    "uniquePeople": 895
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 7,
+      "booked": 9,
       "released": 23
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 160,
-      "pct": 7.3
+      "count": 161,
+      "pct": 7.4
     },
     {
       "name": "DUI",
@@ -199,7 +199,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 58,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 381,
-      "pct": 37.9,
+      "pct": 37.8,
       "label": "Longview Police"
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "name": "DOC",
-      "count": 72,
+      "count": 73,
       "pct": 7.2,
       "label": "Dept. of Corrections"
     },
@@ -313,8 +313,8 @@
     },
     {
       "name": "KAPD",
-      "count": 9,
-      "pct": 0.9,
+      "count": 10,
+      "pct": 1,
       "label": "KAPD"
     },
     {
@@ -362,8 +362,8 @@
     },
     {
       "name": "DOC CONTRACT COURT",
-      "count": 16,
-      "pct": 0.7
+      "count": 17,
+      "pct": 0.8
     },
     {
       "name": "KALAMA MUNICIPAL COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 27,
-      "pct": 16.7
+      "pct": 16.6
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 11.1
+      "pct": 11
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "E",
       "count": 23,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 33,
-      "pct": 20.4
+      "pct": 20.2
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.9
+      "count": 4,
+      "pct": 2.5
     },
     {
       "name": "WSH",
@@ -468,12 +468,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 24.2,
-    "currentLongestDaysHeld": 548.1
+    "currentMedianDaysHeld": 23.9,
+    "currentLongestDaysHeld": 548.2
   },
   "bond": {
     "withBond": 115,
-    "noBond": 47,
+    "noBond": 49,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4004750
