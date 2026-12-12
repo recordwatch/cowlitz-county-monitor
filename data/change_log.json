@@ -4,7 +4,7 @@
     "inmateNumber": "129351",
     "name": "MENDEZ, ANTHONY JACE MCCAULEY",
     "bookedAt": "2026-12-11T17:07:34",
-    "location": "B12",
+    "location": "A12",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -2079,7 +2079,7 @@
     "inmateNumber": "97369",
     "name": "WILLIAMS, TORI ANN",
     "bookedAt": "2026-12-07T11:18:34",
-    "location": "INTAKE H5",
+    "location": "D11",
     "arrestingAgency": "WDPD",
     "bondTotal": 500,
     "charges": [
@@ -28989,7 +28989,7 @@
     "inmateNumber": "282000",
     "name": "RENIS, EICHY",
     "bookedAt": "2026-10-15T06:13:48",
-    "location": "B15",
+    "location": "B13",
     "arrestingAgency": "LVPD",
     "bondTotal": 40000,
     "charges": [
