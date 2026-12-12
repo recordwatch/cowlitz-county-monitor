@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:55:20",
+  "generatedAt": "2026-12-11T18:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1011,
@@ -173,7 +173,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 159,
+      "count": 160,
       "pct": 7.3
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "CCCD",
       "count": 122,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "Cowlitz County Corrections"
     },
     {
       "name": "DOC",
-      "count": 71,
-      "pct": 7.1,
+      "count": 72,
+      "pct": 7.2,
       "label": "Dept. of Corrections"
     },
     {
@@ -333,7 +333,7 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 594,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -347,8 +347,8 @@
     },
     {
       "name": "DOC COURT",
-      "count": 136,
-      "pct": 6.2
+      "count": 137,
+      "pct": 6.3
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 26,
-      "pct": 16.1
+      "pct": 16
     },
     {
       "name": "B",
-      "count": 23,
-      "pct": 14.3
+      "count": 24,
+      "pct": 14.8
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 23,
-      "pct": 14.3
+      "pct": 14.2
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 33,
-      "pct": 20.5
+      "pct": 20.4
     },
     {
       "name": "H",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.1
+      "pct": 8
     }
   ],
   "stay": {
@@ -469,7 +469,7 @@
       }
     ],
     "currentMedianDaysHeld": 24.1,
-    "currentLongestDaysHeld": 548
+    "currentLongestDaysHeld": 548.1
   },
   "bond": {
     "withBond": 115,
