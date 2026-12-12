@@ -1,5 +1,45 @@
 [
   {
+    "id": "346792-20261212100415",
+    "inmateNumber": "346792",
+    "name": "WOODS, CHRISTOPHER SHANE",
+    "bookedAt": "2026-12-12T10:04:15",
+    "location": "A13",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "IIL VIO-IGNITION INTERLK DRIVER LIC",
+        "offenseDate": "2026-12-12T10:24:20",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6a0198703",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T10:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "271097-20261212100328",
+    "inmateNumber": "271097",
+    "name": "OUTHOUSE, TYLER HARRIS",
+    "bookedAt": "2026-12-12T10:03:28",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T10:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "279581-20261212001206",
     "inmateNumber": "279581",
     "name": "WESLEY, CATELYN RENEE",
@@ -20,10 +60,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T09:35:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-12T10:55:19",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "67929-20261211233634",
