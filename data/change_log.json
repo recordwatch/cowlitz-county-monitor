@@ -1,5 +1,31 @@
 [
   {
+    "id": "40311-20261212172844",
+    "inmateNumber": "40311",
+    "name": "PIERSON, STEVEN WAYNE",
+    "bookedAt": "2026-12-12T17:28:44",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-12T17:31:05",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T18:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "7444-20261212124425",
     "inmateNumber": "7444",
     "name": "CONNATSER, ASHLEY ROSE",
