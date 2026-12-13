@@ -89,7 +89,7 @@
     "inmateNumber": "23827",
     "name": "LECLAIR, JESSICA RAE",
     "bookedAt": "2026-12-12T19:11:50",
-    "location": "INTAKE H5",
+    "location": "D13",
     "arrestingAgency": null,
     "bondTotal": null,
     "charges": [
@@ -291,7 +291,7 @@
     "inmateNumber": "362576",
     "name": "HYATT, EMILY DAWN",
     "bookedAt": "2026-12-11T22:52:20",
-    "location": "E14",
+    "location": "D24",
     "arrestingAgency": "WDPD",
     "bondTotal": 1000,
     "charges": [
@@ -36913,7 +36913,7 @@
     "inmateNumber": "4131",
     "name": "WATSON, DEANA CORTERA",
     "bookedAt": "2026-08-30T10:07:47",
-    "location": "D13",
+    "location": "INTAKE H5",
     "arrestingAgency": "CCSO",
     "bondTotal": 7000,
     "charges": [
