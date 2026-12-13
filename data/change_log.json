@@ -1,10 +1,177 @@
 [
   {
+    "id": "245977-20261213090812",
+    "inmateNumber": "245977",
+    "name": "JOHNSON, DYLAN ANDREW",
+    "bookedAt": "2026-12-13T09:08:12",
+    "location": "B12",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-13T09:13:53",
+        "arrestingAgency": "CCCD",
+        "court": "DRUG COURT",
+        "warrantNumber": "2210020208",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T10:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "286154-20261213032027",
+    "inmateNumber": "286154",
+    "name": "LUKAS, AJ",
+    "bookedAt": "2026-12-13T03:20:27",
+    "location": "INTAKE H1",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-13T03:34:53",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0449783",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T10:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "279889-20261213022727",
+    "inmateNumber": "279889",
+    "name": "HALL, JAMES LAWRENCE",
+    "bookedAt": "2026-12-13T02:27:27",
+    "location": "INTAKE H3",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-13T02:35:42",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6a0348221",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-13T02:49:17",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6a0348221",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T10:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "341652-20261213002938",
+    "inmateNumber": "341652",
+    "name": "HOLEMAN, WILLIAM JOSEPH",
+    "bookedAt": "2026-12-13T00:29:38",
+    "location": "B25",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-13T00:30:20",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "PC0002002",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T10:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "320500-20261212231910",
+    "inmateNumber": "320500",
+    "name": "RENZ, HUNTER JOSEPH",
+    "bookedAt": "2026-12-12T23:19:10",
+    "location": "A12",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "RECKLESS ENDANGERMENT",
+        "offenseDate": "2026-12-12T23:49:50",
+        "arrestingAgency": "KEPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0279336",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T10:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "29193-20261212231434",
+    "inmateNumber": "29193",
+    "name": "CARD, SHON ALLEN",
+    "bookedAt": "2026-12-12T23:14:34",
+    "location": "A15",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-12T23:35:51",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0361273",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T10:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "321148-20261212215517",
     "inmateNumber": "321148",
     "name": "PEARSON, KATIE NICOLE HOWE",
     "bookedAt": "2026-12-12T21:55:17",
-    "location": "1-PENDING BOOKING",
+    "location": "E23",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -30,7 +197,7 @@
     "inmateNumber": "362601",
     "name": "MCMILLEN, NATHEN",
     "bookedAt": "2026-12-12T20:18:39",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H2",
     "arrestingAgency": null,
     "bondTotal": null,
     "charges": [
@@ -4588,7 +4755,7 @@
     "inmateNumber": "362288",
     "name": "PURSE, JUSTIN DAVID",
     "bookedAt": "2026-12-02T11:54:42",
-    "location": "B25",
+    "location": "B24",
     "arrestingAgency": "LVPD",
     "bondTotal": 25000,
     "charges": [
@@ -6715,10 +6882,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T11:35:16",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-13T10:35:19",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "313651-20261128100000",
@@ -8247,7 +8415,7 @@
     "inmateNumber": "9890",
     "name": "NELSON, TANYA BEVERLY",
     "bookedAt": "2026-11-24T11:54:41",
-    "location": "E11",
+    "location": "E10",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
