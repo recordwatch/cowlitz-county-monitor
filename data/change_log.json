@@ -9,19 +9,19 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
-        "offenseDate": "2026-12-12T20:20:07",
+        "description": "MAL MIS 2 >$750 DV RELATED",
+        "offenseDate": "2026-12-12T20:19:40",
         "arrestingAgency": null,
-        "court": null,
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       },
       {
-        "description": "MAL MIS 2 >$750 DV RELATED",
-        "offenseDate": "2026-12-12T20:19:40",
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-12T20:20:07",
         "arrestingAgency": null,
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
@@ -41,7 +41,7 @@
     "inmateNumber": "305919",
     "name": "FOUTCH, GEOFFREY RANDALL",
     "bookedAt": "2026-12-12T19:47:04",
-    "location": "1-PENDING BOOKING",
+    "location": "C13",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
