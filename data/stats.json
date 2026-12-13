@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T20:35:18",
+  "generatedAt": "2026-12-12T20:55:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1023,
-    "bookingsObserved": 857,
-    "releasesObserved": 858,
-    "inCustody": 165,
-    "uniquePeople": 904
+    "bookingsTracked": 1024,
+    "bookingsObserved": 858,
+    "releasesObserved": 857,
+    "inCustody": 167,
+    "uniquePeople": 905
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 7,
-      "released": 9
+      "booked": 8,
+      "released": 8
     }
   ],
   "topCharges": [
@@ -194,7 +194,7 @@
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
       "count": 65,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 52,
+      "count": 53,
       "pct": 2.4
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 596,
+      "count": 597,
       "pct": 27.1
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 28,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "B",
       "count": 24,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.2
+      "pct": 12.1
     },
     {
       "name": "D",
@@ -410,17 +410,17 @@
     {
       "name": "E",
       "count": 24,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "F",
       "count": 7,
-      "pct": 4.3
+      "pct": 4.2
     },
     {
       "name": "G",
       "count": 31,
-      "pct": 18.9
+      "pct": 18.8
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.2
+      "count": 3,
+      "pct": 1.8
     },
     {
       "name": "WSH",
@@ -439,13 +439,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 858,
+    "releasedCount": 857,
     "medianDays": 2,
-    "meanDays": 13.1,
+    "meanDays": 13.2,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 294
+        "count": 293
       },
       {
         "label": "1–3 days",
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 24,
+    "currentMedianDaysHeld": 23,
     "currentLongestDaysHeld": 549.2
   },
   "bond": {
     "withBond": 118,
-    "noBond": 47,
+    "noBond": 49,
     "medianBond": 3750,
     "maxBond": 500000,
     "totalBond": 3975750

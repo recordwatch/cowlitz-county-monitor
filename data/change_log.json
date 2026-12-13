@@ -1,5 +1,42 @@
 [
   {
+    "id": "362601-20261212201839",
+    "inmateNumber": "362601",
+    "name": "MCMILLEN, NATHEN",
+    "bookedAt": "2026-12-12T20:18:39",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-12T20:20:07",
+        "arrestingAgency": null,
+        "court": null,
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "MAL MIS 2 >$750 DV RELATED",
+        "offenseDate": "2026-12-12T20:19:40",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T20:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "305919-20261212194704",
     "inmateNumber": "305919",
     "name": "FOUTCH, GEOFFREY RANDALL",
@@ -8,17 +45,6 @@
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
-      {
-        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
-        "offenseDate": "2026-12-12T20:02:15",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
-      },
       {
         "description": "ASSAULT 4TH DEGREE",
         "offenseDate": "2026-12-12T20:01:27",
@@ -40,6 +66,17 @@
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-12T20:02:15",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0447687",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -52,7 +89,7 @@
     "inmateNumber": "23827",
     "name": "LECLAIR, JESSICA RAE",
     "bookedAt": "2026-12-12T19:11:50",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H5",
     "arrestingAgency": null,
     "bondTotal": null,
     "charges": [
@@ -79,11 +116,17 @@
         "bondAmount": null
       }
     ],
-    "status": "released",
+    "status": "in_custody",
     "firstSeen": "2026-12-12T19:55:22",
-    "releasedAt": "2026-12-12T20:35:18",
+    "releasedAt": null,
     "baseline": false,
-    "releaseSource": "detected"
+    "releaseReversals": [
+      {
+        "releasedAt": "2026-12-12T20:35:18",
+        "releaseSource": "detected",
+        "reversedAt": "2026-12-12T20:55:18"
+      }
+    ]
   },
   {
     "id": "40311-20261212172844",
