@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T19:35:19",
+  "generatedAt": "2026-12-12T19:55:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1021,
-    "bookingsObserved": 855,
+    "bookingsTracked": 1022,
+    "bookingsObserved": 856,
     "releasesObserved": 857,
-    "inCustody": 164,
-    "uniquePeople": 902
+    "inCustody": 165,
+    "uniquePeople": 903
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 5,
+      "booked": 6,
       "released": 8
     }
   ],
@@ -252,12 +252,12 @@
       "pct": 1
     },
     {
-      "name": "NVOL - WITHOUT ID",
+      "name": "THEFT 2ND DEGREE > $750",
       "count": 21,
       "pct": 1
     },
     {
-      "name": "POSS W/INTENT",
+      "name": "NVOL - WITHOUT ID",
       "count": 21,
       "pct": 1
     }
@@ -332,8 +332,8 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 594,
-      "pct": 27
+      "count": 596,
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 24.2,
+    "currentMedianDaysHeld": 23.9,
     "currentLongestDaysHeld": 549.1
   },
   "bond": {
     "withBond": 117,
-    "noBond": 47,
+    "noBond": 48,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 3974750

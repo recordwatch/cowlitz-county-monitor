@@ -1,5 +1,42 @@
 [
   {
+    "id": "23827-20261212191150",
+    "inmateNumber": "23827",
+    "name": "LECLAIR, JESSICA RAE",
+    "bookedAt": "2026-12-12T19:11:50",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "offenseDate": "2026-12-12T19:17:32",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT 2ND DEGREE > $750",
+        "offenseDate": "2026-12-12T19:18:04",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T19:55:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "40311-20261212172844",
     "inmateNumber": "40311",
     "name": "PIERSON, STEVEN WAYNE",
