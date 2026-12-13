@@ -1,5 +1,53 @@
 [
   {
+    "id": "305919-20261212194704",
+    "inmateNumber": "305919",
+    "name": "FOUTCH, GEOFFREY RANDALL",
+    "bookedAt": "2026-12-12T19:47:04",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-12T20:02:15",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-12T20:01:27",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0230680",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-12T20:00:34",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0289968",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T20:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "23827-20261212191150",
     "inmateNumber": "23827",
     "name": "LECLAIR, JESSICA RAE",
@@ -31,10 +79,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T19:55:22",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-12T20:35:18",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "40311-20261212172844",

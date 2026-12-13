@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T20:15:26",
+  "generatedAt": "2026-12-12T20:35:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1022,
-    "bookingsObserved": 856,
-    "releasesObserved": 857,
+    "bookingsTracked": 1023,
+    "bookingsObserved": 857,
+    "releasesObserved": 858,
     "inCustody": 165,
-    "uniquePeople": 903
+    "uniquePeople": 904
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 6,
-      "released": 8
+      "booked": 7,
+      "released": 9
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 302,
-      "pct": 13.7
+      "count": 304,
+      "pct": 13.8
     },
     {
       "name": "DWLS 3RD",
       "count": 186,
-      "pct": 8.5
+      "pct": 8.4
     },
     {
       "name": "DOC HOLD",
@@ -212,12 +212,12 @@
       "pct": 2.3
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 45,
-      "pct": 2
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 46,
+      "pct": 2.1
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "CRIM TRESPASS 2ND",
       "count": 45,
       "pct": 2
     },
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 383,
-      "pct": 37.7,
+      "count": 384,
+      "pct": 37.8,
       "label": "Longview Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 682,
-      "pct": 31
+      "count": 685,
+      "pct": 31.1
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -439,13 +439,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 857,
+    "releasedCount": 858,
     "medianDays": 2,
-    "meanDays": 13.2,
+    "meanDays": 13.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 293
+        "count": 294
       },
       {
         "label": "1–3 days",
@@ -469,14 +469,14 @@
       }
     ],
     "currentMedianDaysHeld": 24,
-    "currentLongestDaysHeld": 549.1
+    "currentLongestDaysHeld": 549.2
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 48,
-    "medianBond": 4000,
+    "withBond": 118,
+    "noBond": 47,
+    "medianBond": 3750,
     "maxBond": 500000,
-    "totalBond": 3974750
+    "totalBond": 3975750
   },
   "chargesPerBooking": 2.2
 }
