@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T21:55:17",
+  "generatedAt": "2026-12-12T22:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1024,
-    "bookingsObserved": 858,
+    "bookingsTracked": 1025,
+    "bookingsObserved": 859,
     "releasesObserved": 857,
-    "inCustody": 167,
-    "uniquePeople": 905
+    "inCustody": 168,
+    "uniquePeople": 906
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 8,
+      "booked": 9,
       "released": 8
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 158,
+      "count": 159,
       "pct": 7.2
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 124,
-      "pct": 12.2,
+      "count": 125,
+      "pct": 12.3,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "WDPD",
       "count": 30,
-      "pct": 3,
+      "pct": 2.9,
       "label": "Woodland Police"
     },
     {
@@ -352,8 +352,8 @@
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
-      "count": 80,
-      "pct": 3.6
+      "count": 81,
+      "pct": 3.7
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 23.1,
+    "currentMedianDaysHeld": 23,
     "currentLongestDaysHeld": 549.2
   },
   "bond": {
     "withBond": 118,
-    "noBond": 49,
+    "noBond": 50,
     "medianBond": 3750,
     "maxBond": 500000,
     "totalBond": 3975750
