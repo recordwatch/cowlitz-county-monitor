@@ -1,5 +1,42 @@
 [
   {
+    "id": "9423-20261213121917",
+    "inmateNumber": "9423",
+    "name": "FENTER, BRAIDEN MATTHEW",
+    "bookedAt": "2026-12-13T12:19:17",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-13T12:21:23",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0441968",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 1ST",
+        "offenseDate": "2026-12-13T12:21:51",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0441969",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T12:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "245977-20261213090812",
     "inmateNumber": "245977",
     "name": "JOHNSON, DYLAN ANDREW",
@@ -23501,7 +23538,7 @@
     "inmateNumber": "307862",
     "name": "OKUTSU, SAVANNAH RAE",
     "bookedAt": "2026-10-26T19:17:14",
-    "location": "INTAKE H7",
+    "location": "D11",
     "arrestingAgency": "CCSO",
     "bondTotal": 10000,
     "charges": [
