@@ -1,12 +1,38 @@
 [
   {
+    "id": "233764-20261214100832",
+    "inmateNumber": "233764",
+    "name": "CROSLAND, CHRISTOPHER P",
+    "bookedAt": "2026-12-14T10:08:32",
+    "location": "A22",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-14T10:10:21",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2110191406",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T10:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "214271-20261214045528",
     "inmateNumber": "214271",
     "name": "WILSON, STEPHANIE ANN",
     "bookedAt": "2026-12-14T04:55:28",
     "location": "E14",
     "arrestingAgency": "WDPD",
-    "bondTotal": 3000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -17,7 +43,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -782,7 +808,7 @@
     "bookedAt": "2026-12-11T19:51:04",
     "location": "B24",
     "arrestingAgency": "KAPD",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI",
@@ -792,8 +818,8 @@
         "warrantNumber": "6A0444982",
         "disposition": null,
         "billingAgency": "KAPD",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 5000
       }
     ],
     "status": "in_custody",
@@ -3209,7 +3235,7 @@
     "inmateNumber": "294851",
     "name": "LUKER, JASON MANDEL",
     "bookedAt": "2026-12-06T15:47:23",
-    "location": "G-G13",
+    "location": "G-G10",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -8224,7 +8250,7 @@
     "bookedAt": "2026-11-25T04:47:36",
     "location": "F12",
     "arrestingAgency": "CCSO",
-    "bondTotal": 20500,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "FELONY HARASSMENT",
@@ -8276,10 +8302,10 @@
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0421092",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -8811,6 +8837,17 @@
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
+      {
+        "description": "PHYSICAL CONTROL",
+        "offenseDate": "2026-12-14T10:09:52",
+        "arrestingAgency": "LVPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0053014",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
       {
         "description": "DUI",
         "offenseDate": "2026-11-23T16:33:53",
