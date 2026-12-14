@@ -1,5 +1,194 @@
 [
   {
+    "id": "214271-20261214045528",
+    "inmateNumber": "214271",
+    "name": "WILSON, STEPHANIE ANN",
+    "bookedAt": "2026-12-14T04:55:28",
+    "location": "E14",
+    "arrestingAgency": "WDPD",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-14T04:57:00",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6a0027525",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 3000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T08:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "315650-20261214023724",
+    "inmateNumber": "315650",
+    "name": "GOMEZ MONROY, JUAN",
+    "bookedAt": "2026-12-14T02:37:24",
+    "location": "INTAKE H8",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "offenseDate": "2026-12-14T02:42:14",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T08:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "147417-20261214011102",
+    "inmateNumber": "147417",
+    "name": "COMERY, GARRETT JOHN CHARLES",
+    "bookedAt": "2026-12-14T01:11:02",
+    "location": "A12",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "VIOLATE PROTECTION ORDER DV",
+        "offenseDate": "2026-12-14T01:14:14",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0449784",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T08:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "66122-20261213230701",
+    "inmateNumber": "66122",
+    "name": "MCVEY, JEFFERY ALLAN",
+    "bookedAt": "2026-12-13T23:07:01",
+    "location": "INTAKE H3",
+    "arrestingAgency": "WSP",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-13T23:50:47",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00719188",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T08:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "36419-20261213220151",
+    "inmateNumber": "36419",
+    "name": "MCVEY, TEARSA MARIE",
+    "bookedAt": "2026-12-13T22:01:51",
+    "location": "D16",
+    "arrestingAgency": "WSP",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-13T22:05:07",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00719187",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T08:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "116464-20261213182343",
+    "inmateNumber": "116464",
+    "name": "MAYES, MICAH ONEAL",
+    "bookedAt": "2026-12-13T18:23:43",
+    "location": "INTAKE H2",
+    "arrestingAgency": "WSP",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-13T18:35:41",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00892692",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-13T18:37:19",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00892694",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-13T18:38:18",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00892694",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-13T18:36:31",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00892695",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T08:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "9423-20261213121917",
     "inmateNumber": "9423",
     "name": "FENTER, BRAIDEN MATTHEW",
@@ -68,7 +257,7 @@
     "inmateNumber": "286154",
     "name": "LUKAS, AJ",
     "bookedAt": "2026-12-13T03:20:27",
-    "location": "INTAKE H1",
+    "location": "B24",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -235,16 +424,16 @@
   {
     "id": "362601-20261212201839",
     "inmateNumber": "362601",
-    "name": "MCMILLEN, NATHEN",
+    "name": "MCMILLEN, NATHEN DANIEL",
     "bookedAt": "2026-12-12T20:18:39",
     "location": "D20",
-    "arrestingAgency": null,
+    "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
       {
         "description": "MAL MIS 2 >$750 DV RELATED",
         "offenseDate": "2026-12-12T20:19:40",
-        "arrestingAgency": null,
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
@@ -255,7 +444,7 @@
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-12-12T20:20:07",
-        "arrestingAgency": null,
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
@@ -435,10 +624,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T10:55:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "271097-20261212100328",
@@ -644,10 +834,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T17:55:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "344495-20261211151834",
@@ -814,10 +1005,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T10:55:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "51891-20261211091012",
@@ -2938,7 +3130,7 @@
     "inmateNumber": "18465",
     "name": "BROWN, EVAN HOWARD",
     "bookedAt": "2026-12-06T19:00:00",
-    "location": "D16",
+    "location": "INTAKE H1",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -9363,10 +9555,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-22T00:35:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "107916-20261121231643",
@@ -9487,10 +9680,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-21T23:35:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "63606-20261121221211",
@@ -9551,10 +9745,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-21T21:55:16",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "84679-20261121201250",
@@ -13887,10 +14082,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-15T20:35:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "361862-20261115193130",
@@ -39088,7 +39284,7 @@
     "inmateNumber": "29234",
     "name": "ROUTT, MARIE ANN",
     "bookedAt": "2026-06-29T11:48:59",
-    "location": "E13",
+    "location": "E11",
     "arrestingAgency": "CCSO",
     "bondTotal": 50000,
     "charges": [
