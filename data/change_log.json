@@ -410,7 +410,7 @@
         "arrestingAgency": "CCCD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "3a0109177",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -645,7 +645,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0008786",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -5315,10 +5315,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T22:15:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T08:35:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "34860-20261201185959",
