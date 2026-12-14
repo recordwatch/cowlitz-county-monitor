@@ -1,10 +1,36 @@
 [
   {
+    "id": "356975-20261214133505",
+    "inmateNumber": "356975",
+    "name": "SEONG, RACHEL",
+    "bookedAt": "2026-12-14T13:35:05",
+    "location": "E21",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ATTEMPT TO ELUDE",
+        "offenseDate": "2026-12-14T13:39:29",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610035108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T14:15:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362630-20261214131652",
     "inmateNumber": "362630",
     "name": "FUGE, BRIAN SCOTT",
     "bookedAt": "2026-12-14T13:16:52",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H2",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -17,6 +43,17 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-14T13:24:22",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -822,10 +859,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447771",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -966,8 +1003,8 @@
         "warrantNumber": "6A0281025",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1500
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
@@ -5312,10 +5349,10 @@
         "arrestingAgency": "KEPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0187657",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -13580,14 +13617,25 @@
     "bondTotal": 2000,
     "charges": [
       {
-        "description": "CONTEMPT OF COURT",
+        "description": "RESIDENTIAL BURGLARY",
         "offenseDate": "2026-11-16T20:12:14",
         "arrestingAgency": "CCSO",
-        "court": "MENTAL HEALTH COURT",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510051808",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "MALICIOUS MISCHIEF-2",
+        "offenseDate": "2026-12-14T13:38:22",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2510051808",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": null,
         "bondAmount": null
       },
       {

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T13:55:18",
+  "generatedAt": "2026-12-14T14:15:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1040,
-    "bookingsObserved": 874,
+    "bookingsTracked": 1041,
+    "bookingsObserved": 875,
     "releasesObserved": 879,
-    "inCustody": 161,
-    "uniquePeople": 920
+    "inCustody": 162,
+    "uniquePeople": 921
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 5,
+      "booked": 6,
       "released": 18
     }
   ],
@@ -183,13 +183,13 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 144,
+      "count": 145,
       "pct": 6.5
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 69,
-      "pct": 3.1
+      "count": 68,
+      "pct": 3
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 389,
-      "pct": 37.7,
+      "pct": 37.6,
       "label": "Longview Police"
     },
     {
@@ -278,13 +278,13 @@
     {
       "name": "KEPD",
       "count": 137,
-      "pct": 13.3,
+      "pct": 13.2,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
-      "count": 126,
-      "pct": 12.2,
+      "count": 127,
+      "pct": 12.3,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -332,8 +332,8 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 600,
-      "pct": 26.9
+      "count": 604,
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -376,12 +376,12 @@
       "pct": 0.7
     },
     {
-      "name": "MENTAL HEALTH COURT",
-      "count": 12,
+      "name": "OTHER - OUT OF COUNTY",
+      "count": 11,
       "pct": 0.5
     },
     {
-      "name": "OTHER - OUT OF COUNTY",
+      "name": "MENTAL HEALTH COURT",
       "count": 11,
       "pct": 0.5
     }
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 29,
-      "pct": 18.1
+      "pct": 17.9
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.6
+      "pct": 15.4
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 11.9
+      "pct": 11.7
     },
     {
       "name": "D",
@@ -409,18 +409,18 @@
     },
     {
       "name": "E",
-      "count": 22,
-      "pct": 13.8
+      "count": 23,
+      "pct": 14.2
     },
     {
       "name": "F",
       "count": 7,
-      "pct": 4.4
+      "pct": 4.3
     },
     {
       "name": "G",
       "count": 28,
-      "pct": 17.5
+      "pct": 17.3
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 3.1
+      "count": 6,
+      "pct": 3.7
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.5
+      "pct": 7.4
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.3,
+    "currentMedianDaysHeld": 26,
     "currentLongestDaysHeld": 550.9
   },
   "bond": {
     "withBond": 120,
-    "noBond": 41,
+    "noBond": 42,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 4001750
