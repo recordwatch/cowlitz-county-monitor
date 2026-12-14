@@ -1,5 +1,19 @@
 [
   {
+    "id": "29555-20261214144034",
+    "inmateNumber": "29555",
+    "name": "WEIL, ROCHELLE LYNN",
+    "bookedAt": "2026-12-14T14:40:34",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T15:07:42",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "356975-20261214133505",
     "inmateNumber": "356975",
     "name": "SEONG, RACHEL",
@@ -968,7 +982,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 15000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
