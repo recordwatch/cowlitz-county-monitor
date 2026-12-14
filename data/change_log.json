@@ -263,6 +263,17 @@
     "bondTotal": 1000,
     "charges": [
       {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-14T09:48:11",
+        "arrestingAgency": "LVPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2410031608",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "CRIM TRESPASS 1ST",
         "offenseDate": "2026-12-13T03:34:53",
         "arrestingAgency": "LVPD",
@@ -386,7 +397,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0361273",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -476,7 +487,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0230680",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -487,7 +498,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0289968",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -498,7 +509,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0447687",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -594,10 +605,10 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0409041",
-        "disposition": null,
-        "billingAgency": null,
+        "disposition": "Per. Recogn.",
+        "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -701,10 +712,10 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0612205",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -727,10 +738,10 @@
         "arrestingAgency": "WDPD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6a0294743",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "WDPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
