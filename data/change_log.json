@@ -4,12 +4,50 @@
     "inmateNumber": "29555",
     "name": "WEIL, ROCHELLE LYNN",
     "bookedAt": "2026-12-14T14:40:34",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-14T14:58:44",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "4A0654357",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-14T15:07:42",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "332341-20261214143057",
+    "inmateNumber": "332341",
+    "name": "WARREN, MATTHEW BLAKE",
+    "bookedAt": "2026-12-14T14:30:57",
+    "location": "A11",
+    "arrestingAgency": "WDPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-14T14:34:48",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0437472",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T15:55:18",
     "releasedAt": null,
     "baseline": false
   },
@@ -985,10 +1023,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T15:55:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T15:55:18",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "184553-20261211140115",
@@ -3255,7 +3294,7 @@
     "inmateNumber": "18465",
     "name": "BROWN, EVAN HOWARD",
     "bookedAt": "2026-12-06T19:00:00",
-    "location": "INTAKE H1",
+    "location": "C17",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
