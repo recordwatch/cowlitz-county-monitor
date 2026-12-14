@@ -4893,7 +4893,7 @@
     "inmateNumber": "163920",
     "name": "CLARK, TYRICK JAMES",
     "bookedAt": "2026-12-02T16:17:19",
-    "location": "G-G16",
+    "location": "G-G21",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -7129,7 +7129,7 @@
     "inmateNumber": "347416",
     "name": "LOPEZ RAMOS, ERIN ORLANDO",
     "bookedAt": "2026-11-28T12:18:37",
-    "location": "G-G47",
+    "location": "G-G45",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -13984,7 +13984,7 @@
     "inmateNumber": "6842",
     "name": "STURGILL, MICHAEL DEAN",
     "bookedAt": "2026-11-16T10:48:26",
-    "location": "G-G21",
+    "location": "G-G22",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -15551,7 +15551,7 @@
     "inmateNumber": "27942",
     "name": "COOLEY, KENNETH BOYD",
     "bookedAt": "2026-11-11T20:39:45",
-    "location": "G-G22",
+    "location": "G-G47",
     "arrestingAgency": "LVPD",
     "bondTotal": 17500,
     "charges": [
