@@ -417,10 +417,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T22:15:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T10:15:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "362601-20261212201839",
@@ -652,10 +653,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T10:55:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-14T10:15:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "279581-20261212001206",
@@ -700,7 +702,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0612205",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 2000
       }
@@ -726,7 +728,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6a0294743",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -752,7 +754,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447771",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -778,7 +780,7 @@
         "court": "KALAMA MUNICIPAL COURT",
         "warrantNumber": "6A0444982",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KAPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -804,7 +806,7 @@
         "court": "DOC CONTRACT COURT",
         "warrantNumber": "2510089308",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -883,7 +885,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2410001135",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -894,7 +896,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0281025",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1500
       },
@@ -905,7 +907,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0281025",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -931,7 +933,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0197537",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -942,7 +944,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0462911",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -953,7 +955,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0462911",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -964,7 +966,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0321008",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -975,7 +977,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447719",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
