@@ -1,5 +1,31 @@
 [
   {
+    "id": "362630-20261214131652",
+    "inmateNumber": "362630",
+    "name": "FUGE, BRIAN SCOTT",
+    "bookedAt": "2026-12-14T13:16:52",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY 2ND",
+        "offenseDate": "2026-12-14T13:23:56",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T13:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "233764-20261214100832",
     "inmateNumber": "233764",
     "name": "CROSLAND, CHRISTOPHER P",
@@ -58,18 +84,18 @@
     "bookedAt": "2026-12-14T02:37:24",
     "location": "INTAKE H8",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "FUGITIVE FRM JUSTICE",
         "offenseDate": "2026-12-14T02:42:14",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610078508",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 10000
       }
     ],
     "status": "in_custody",
@@ -84,7 +110,7 @@
     "bookedAt": "2026-12-14T01:11:02",
     "location": "A12",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "VIOLATE PROTECTION ORDER DV",
@@ -95,7 +121,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 2500
       }
     ],
     "status": "in_custody",
@@ -308,10 +334,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0449783",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -470,25 +496,25 @@
     "bookedAt": "2026-12-12T20:18:39",
     "location": "D20",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "MAL MIS 2 >$750 DV RELATED",
         "offenseDate": "2026-12-12T20:19:40",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610078408",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       },
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-12-12T20:20:07",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610078408",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
@@ -515,7 +541,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0230680",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -526,7 +552,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0289968",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -893,18 +919,18 @@
     "bookedAt": "2026-12-11T15:18:34",
     "location": "A11",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
-        "description": "CYBER HARASSMENT",
+        "description": "FELONY HARASSMENT",
         "offenseDate": "2026-12-11T15:27:23",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610078208",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 15000
       }
     ],
     "status": "in_custody",
@@ -10562,7 +10588,7 @@
     "inmateNumber": "71515",
     "name": "COTHREN, CIARA CATHY",
     "bookedAt": "2026-11-20T18:29:44",
-    "location": "D11",
+    "location": "D23",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
@@ -36567,7 +36593,7 @@
     "inmateNumber": "355126",
     "name": "YKELAP, ANTONIUS ALIWIS",
     "bookedAt": "2026-09-16T21:19:05",
-    "location": "WSH",
+    "location": "A13",
     "arrestingAgency": "LVPD",
     "bondTotal": 35000,
     "charges": [
