@@ -555,26 +555,26 @@
     "bookedAt": "2026-12-12T19:11:50",
     "location": "D13",
     "arrestingAgency": null,
-    "bondTotal": null,
+    "bondTotal": 500,
     "charges": [
-      {
-        "description": "CRIMINAL IMPERSONATE 1",
-        "offenseDate": "2026-12-12T19:17:32",
-        "arrestingAgency": null,
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
       {
         "description": "THEFT 2ND DEGREE > $750",
         "offenseDate": "2026-12-12T19:18:04",
         "arrestingAgency": null,
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610073808",
         "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "offenseDate": "2026-12-12T19:17:32",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "NO PC FOUND",
+        "disposition": "No PC Found",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -975,7 +975,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0197537",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -986,7 +986,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0462911",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -997,7 +997,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0462911",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
@@ -1008,7 +1008,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0321008",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -19480,17 +19480,6 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 25000
-      },
-      {
-        "description": "CONTEMPT OF COURT",
-        "offenseDate": "2026-12-14T12:33:45",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2610071808",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
       },
       {
         "description": "BURGLARY 2ND",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:15:21",
+  "generatedAt": "2026-12-14T13:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1039,
@@ -188,7 +188,7 @@
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 70,
+      "count": 69,
       "pct": 3.1
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 600,
+      "count": 599,
       "pct": 26.9
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 550.9
   },
   "bond": {
-    "withBond": 116,
-    "noBond": 44,
+    "withBond": 117,
+    "noBond": 43,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3973750
+    "totalBond": 3974250
   },
   "chargesPerBooking": 2.1
 }
