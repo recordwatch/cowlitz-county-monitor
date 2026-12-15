@@ -1,5 +1,33 @@
 [
   {
+    "id": "141722-20261214185711",
+    "inmateNumber": "141722",
+    "name": "PLANTENBERG, SHAYNE NICOLE",
+    "bookedAt": "2026-12-14T18:57:11",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T19:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "123359-20261214185644",
+    "inmateNumber": "123359",
+    "name": "JOHNSON, BRIAN KEITH",
+    "bookedAt": "2026-12-14T18:56:44",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T19:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362316-20261214161552",
     "inmateNumber": "362316",
     "name": "FOLLET, TARISA MARIE",
