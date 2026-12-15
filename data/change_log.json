@@ -1,5 +1,31 @@
 [
   {
+    "id": "311762-20261215103903",
+    "inmateNumber": "311762",
+    "name": "STEWART, JACK HADLEY",
+    "bookedAt": "2026-12-15T10:39:03",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-15T10:44:10",
+        "arrestingAgency": "KEPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2410045108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T11:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362653-20261215085707",
     "inmateNumber": "362653",
     "name": "HALL, AUSTIN",
