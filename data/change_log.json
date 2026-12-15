@@ -4,7 +4,7 @@
     "inmateNumber": "311762",
     "name": "STEWART, JACK HADLEY",
     "bookedAt": "2026-12-15T10:39:03",
-    "location": "1-PENDING BOOKING",
+    "location": "C10",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -28,7 +28,7 @@
   {
     "id": "362653-20261215085707",
     "inmateNumber": "362653",
-    "name": "HALL, AUSTIN",
+    "name": "HALL, AUSTIN LANE",
     "bookedAt": "2026-12-15T08:57:07",
     "location": "INTAKE H3",
     "arrestingAgency": null,
