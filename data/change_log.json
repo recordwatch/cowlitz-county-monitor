@@ -185,7 +185,7 @@
         "court": "DOC CONTRACT COURT",
         "warrantNumber": "2310088708",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -210,7 +210,7 @@
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T00719189",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -237,7 +237,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447691",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -248,7 +248,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447691",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -326,7 +326,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0447690",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -337,7 +337,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0447690",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       },
@@ -348,7 +348,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0447690",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -374,7 +374,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5a0494806",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -400,8 +400,19 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0654357",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-15T11:04:35",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00310545",
+        "disposition": "Guilty",
+        "billingAgency": "DIST",
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -426,7 +437,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0437472",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -515,7 +526,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2110191406",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -872,7 +883,7 @@
         "arrestingAgency": "KAPD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "PC0002002",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -19710,7 +19721,7 @@
     "inmateNumber": "359486",
     "name": "MAYER, BRIAN ALLAN",
     "bookedAt": "2026-11-05T00:37:04",
-    "location": "A20",
+    "location": "F13",
     "arrestingAgency": "CCSO",
     "bondTotal": 75000,
     "charges": [
@@ -32019,7 +32030,7 @@
     "inmateNumber": "13547",
     "name": "WYMORE, JOSHUA DEAN",
     "bookedAt": "2026-10-11T22:45:48",
-    "location": "A20",
+    "location": "F13",
     "arrestingAgency": "CCSO",
     "bondTotal": 10000,
     "charges": [
