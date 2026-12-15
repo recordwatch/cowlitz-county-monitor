@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:55:20",
+  "generatedAt": "2026-12-15T03:15:30",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1050,
@@ -178,7 +178,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 163,
+      "count": 164,
       "pct": 7.3
     },
     {
@@ -338,12 +338,12 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 324,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 277,
-      "pct": 12.4
+      "pct": 12.3
     },
     {
       "name": "DOC COURT",
@@ -362,7 +362,7 @@
     },
     {
       "name": "DOC CONTRACT COURT",
-      "count": 17,
+      "count": 18,
       "pct": 0.8
     },
     {
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 31,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.1
+      "pct": 12
     },
     {
       "name": "D",
       "count": 9,
-      "pct": 5.5
+      "pct": 5.4
     },
     {
       "name": "E",
       "count": 25,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.6
+      "count": 7,
+      "pct": 4.2
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.3
+      "pct": 7.2
     }
   ],
   "stay": {

@@ -4,10 +4,22 @@
     "inmateNumber": "15798",
     "name": "RISMOEN, ANDREW SCOTT",
     "bookedAt": "2026-12-15T02:16:03",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-15T02:30:58",
+        "arrestingAgency": "CCSO",
+        "court": "DOC CONTRACT COURT",
+        "warrantNumber": "2310088708",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T02:55:20",
     "releasedAt": null,
