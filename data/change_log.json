@@ -1,5 +1,57 @@
 [
   {
+    "id": "41386-20261215081327",
+    "inmateNumber": "41386",
+    "name": "WHITSON, CHRISTOPHER ALDEN",
+    "bookedAt": "2026-12-15T08:13:27",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "POSS W/INTENT",
+        "offenseDate": "2026-12-15T08:23:19",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T08:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "84806-20261215081155",
+    "inmateNumber": "84806",
+    "name": "CAPALDI, NATALIE CECILE",
+    "bookedAt": "2026-12-15T08:11:55",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "NVOL - WITHOUT ID",
+        "offenseDate": "2026-12-15T08:23:01",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0165119",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T08:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "15798-20261215021603",
     "inmateNumber": "15798",
     "name": "RISMOEN, ANDREW SCOTT",

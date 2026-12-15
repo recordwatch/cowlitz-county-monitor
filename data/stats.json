@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T08:35:24",
+  "generatedAt": "2026-12-15T08:55:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1050,
-    "bookingsObserved": 884,
+    "bookingsTracked": 1052,
+    "bookingsObserved": 886,
     "releasesObserved": 887,
-    "inCustody": 163,
-    "uniquePeople": 927
+    "inCustody": 165,
+    "uniquePeople": 929
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 1,
+      "booked": 3,
       "released": 3
     }
   ],
@@ -214,7 +214,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 46,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -252,20 +252,20 @@
       "pct": 1
     },
     {
-      "name": "THEFT 2ND DEGREE > $750",
-      "count": 21,
-      "pct": 0.9
+      "name": "POSS W/INTENT",
+      "count": 22,
+      "pct": 1
     },
     {
       "name": "NVOL - WITHOUT ID",
-      "count": 21,
-      "pct": 0.9
+      "count": 22,
+      "pct": 1
     }
   ],
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 393,
+      "count": 394,
       "pct": 37.7,
       "label": "Longview Police"
     },
@@ -332,13 +332,13 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 604,
+      "count": 605,
       "pct": 26.9
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 324,
-      "pct": 14.4
+      "count": 325,
+      "pct": 14.5
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.5,
+    "currentMedianDaysHeld": 25.5,
     "currentLongestDaysHeld": 551.7
   },
   "bond": {
     "withBond": 118,
-    "noBond": 45,
+    "noBond": 47,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 3987000
