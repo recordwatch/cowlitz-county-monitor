@@ -1,13 +1,39 @@
 [
   {
+    "id": "349733-20261215131010",
+    "inmateNumber": "349733",
+    "name": "BRANON CHESLEY, GABRIELLE VERONICA",
+    "bookedAt": "2026-12-15T13:10:10",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T13:55:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "145390-20261215130029",
     "inmateNumber": "145390",
     "name": "HERRIGES, LINDA SUE",
     "bookedAt": "2026-12-15T13:00:29",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 6000,
+    "charges": [
+      {
+        "description": "DWLS 1ST",
+        "offenseDate": "2026-12-15T13:17:25",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0342712",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 6000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T13:35:18",
     "releasedAt": null,
@@ -251,10 +277,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447691",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "HIT RUN UNATTENDED VEHICLE",
@@ -262,10 +288,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447691",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -387,8 +413,8 @@
         "offenseDate": "2026-12-14T16:38:17",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "5a0494806",
-        "disposition": null,
+        "warrantNumber": "5A0494806",
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -414,7 +440,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0654357",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -496,7 +522,7 @@
     "bookedAt": "2026-12-14T13:16:52",
     "location": "F11",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "BURGLARY 2ND",
@@ -506,8 +532,8 @@
         "warrantNumber": "2610078808",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 2500
       },
       {
         "description": "THEFT 3RD DEG",
@@ -10072,7 +10098,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -37114,7 +37140,7 @@
     "inmateNumber": "355126",
     "name": "YKELAP, ANTONIUS ALIWIS",
     "bookedAt": "2026-09-16T21:19:05",
-    "location": "A13",
+    "location": "B24",
     "arrestingAgency": "LVPD",
     "bondTotal": 35000,
     "charges": [
