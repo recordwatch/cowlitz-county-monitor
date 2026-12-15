@@ -1,5 +1,31 @@
 [
   {
+    "id": "342246-20261214213934",
+    "inmateNumber": "342246",
+    "name": "MERES, FILLIPER",
+    "bookedAt": "2026-12-14T21:39:34",
+    "location": "INTAKE H7",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-14T22:05:29",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00719189",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T22:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "240132-20261214210656",
     "inmateNumber": "240132",
     "name": "HOFFMAN, ZOE LEE FERN",
