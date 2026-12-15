@@ -4971,7 +4971,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -7001,7 +7001,7 @@
         "disposition": null,
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 250
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -7012,7 +7012,7 @@
         "disposition": null,
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -9640,7 +9640,7 @@
     "inmateNumber": "325539",
     "name": "CRUZ VALENTIN, LUIS FERNANDO",
     "bookedAt": "2026-11-22T04:29:52",
-    "location": "B12",
+    "location": "B10",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -23923,7 +23923,7 @@
     "inmateNumber": "307862",
     "name": "OKUTSU, SAVANNAH RAE",
     "bookedAt": "2026-10-26T19:17:14",
-    "location": "INTAKE H7",
+    "location": "D11",
     "arrestingAgency": "CCSO",
     "bondTotal": 10000,
     "charges": [
