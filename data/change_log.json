@@ -4,10 +4,33 @@
     "inmateNumber": "362653",
     "name": "HALL, AUSTIN",
     "bookedAt": "2026-12-15T08:57:07",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": null,
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-15T09:05:14",
+        "arrestingAgency": null,
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0451491",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-15T09:06:52",
+        "arrestingAgency": null,
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0451491",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T09:35:20",
     "releasedAt": null,
@@ -340,7 +363,7 @@
     "inmateNumber": "29555",
     "name": "WEIL, ROCHELLE LYNN",
     "bookedAt": "2026-12-14T14:40:34",
-    "location": "INTAKE H1",
+    "location": "E14",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
