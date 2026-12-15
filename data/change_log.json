@@ -1,5 +1,42 @@
 [
   {
+    "id": "240132-20261214210656",
+    "inmateNumber": "240132",
+    "name": "HOFFMAN, ZOE LEE FERN",
+    "bookedAt": "2026-12-14T21:06:56",
+    "location": "INTAKE H8",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-14T21:18:10",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447691",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "HIT RUN UNATTENDED VEHICLE",
+        "offenseDate": "2026-12-14T21:18:49",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447691",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T21:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "141722-20261214185711",
     "inmateNumber": "141722",
     "name": "PLANTENBERG, SHAYNE NICOLE",
