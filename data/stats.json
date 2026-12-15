@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T14:15:20",
+  "generatedAt": "2026-12-15T14:35:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1056,
-    "bookingsObserved": 890,
+    "bookingsTracked": 1057,
+    "bookingsObserved": 891,
     "releasesObserved": 892,
-    "inCustody": 164,
+    "inCustody": 165,
     "uniquePeople": 930
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 7,
+      "booked": 8,
       "released": 8
     }
   ],
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 75,
-      "pct": 7.2,
+      "count": 76,
+      "pct": 7.3,
       "label": "Dept. of Corrections"
     },
     {
@@ -314,7 +314,7 @@
     {
       "name": "KAPD",
       "count": 11,
-      "pct": 1.1,
+      "pct": 1,
       "label": "KAPD"
     },
     {
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.2,
+    "currentMedianDaysHeld": 25.8,
     "currentLongestDaysHeld": 551.9
   },
   "bond": {
     "withBond": 118,
-    "noBond": 46,
+    "noBond": 47,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 3987500
