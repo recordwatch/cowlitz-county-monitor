@@ -1,5 +1,19 @@
 [
   {
+    "id": "362653-20261215085707",
+    "inmateNumber": "362653",
+    "name": "HALL, AUSTIN",
+    "bookedAt": "2026-12-15T08:57:07",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T09:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "41386-20261215081327",
     "inmateNumber": "41386",
     "name": "WHITSON, CHRISTOPHER ALDEN",
@@ -163,7 +177,7 @@
     "inmateNumber": "240132",
     "name": "HOFFMAN, ZOE LEE FERN",
     "bookedAt": "2026-12-14T21:06:56",
-    "location": "D16",
+    "location": "E24",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -252,7 +266,7 @@
     "inmateNumber": "362316",
     "name": "FOLLET, TARISA MARIE",
     "bookedAt": "2026-12-14T16:15:52",
-    "location": "INTAKE H7",
+    "location": "D16",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
