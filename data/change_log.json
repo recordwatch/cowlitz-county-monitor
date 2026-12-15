@@ -4,7 +4,7 @@
     "inmateNumber": "342246",
     "name": "MERES, FILLIPER",
     "bookedAt": "2026-12-14T21:39:34",
-    "location": "INTAKE H7",
+    "location": "INTAKE H2",
     "arrestingAgency": "WSP",
     "bondTotal": null,
     "charges": [
@@ -119,7 +119,7 @@
     "inmateNumber": "362316",
     "name": "FOLLET, TARISA MARIE",
     "bookedAt": "2026-12-14T16:15:52",
-    "location": "INTAKE H8",
+    "location": "INTAKE H7",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
