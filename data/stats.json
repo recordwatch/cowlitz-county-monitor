@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T14:55:23",
+  "generatedAt": "2026-12-15T15:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1057,
-    "bookingsObserved": 891,
+    "bookingsTracked": 1058,
+    "bookingsObserved": 892,
     "releasesObserved": 894,
-    "inCustody": 163,
-    "uniquePeople": 930
+    "inCustody": 164,
+    "uniquePeople": 931
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 8,
+      "booked": 9,
       "released": 10
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 146,
+      "count": 147,
       "pct": 6.5
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 701,
-      "pct": 31
+      "count": 702,
+      "pct": 31.1
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 26,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "B",
       "count": 26,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 12.9
+      "pct": 12.8
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 27,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "F",
@@ -420,22 +420,22 @@
     {
       "name": "G",
       "count": 24,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.5
+      "count": 5,
+      "pct": 3
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     }
   ],
   "stay": {
@@ -468,15 +468,15 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.7,
+    "currentMedianDaysHeld": 26.3,
     "currentLongestDaysHeld": 551.9
   },
   "bond": {
-    "withBond": 116,
+    "withBond": 117,
     "noBond": 47,
-    "medianBond": 4500,
+    "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3985500
+    "totalBond": 3986500
   },
   "chargesPerBooking": 2.1
 }
