@@ -6,8 +6,42 @@
     "bookedAt": "2026-12-14T16:15:52",
     "location": "INTAKE H2",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "LONGVIEW DISORDERLY CONDUCT",
+        "offenseDate": "2026-12-14T16:29:40",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0447690",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-14T16:30:20",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0447690",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-12-14T16:30:51",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0447690",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-14T16:55:18",
     "releasedAt": null,
@@ -18,10 +52,22 @@
     "inmateNumber": "315435",
     "name": "HAJEK, HANNAH MARIE",
     "bookedAt": "2026-12-14T16:12:40",
-    "location": "1-PENDING BOOKING",
+    "location": "E20",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "MINOR POSS AND/OR CONSUMPTION LIQUOR",
+        "offenseDate": "2026-12-14T16:38:17",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5a0494806",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-14T16:55:18",
     "releasedAt": null,
@@ -199,7 +245,7 @@
     "inmateNumber": "315650",
     "name": "GOMEZ MONROY, JUAN",
     "bookedAt": "2026-12-14T02:37:24",
-    "location": "INTAKE H8",
+    "location": "A13",
     "arrestingAgency": "LVPD",
     "bondTotal": 10000,
     "charges": [

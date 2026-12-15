@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:55:18",
+  "generatedAt": "2026-12-14T17:15:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1045,
@@ -179,7 +179,7 @@
     {
       "name": "DUI",
       "count": 162,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "THEFT 3RD DEG",
@@ -193,7 +193,7 @@
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 66,
+      "count": 67,
       "pct": 3
     },
     {
@@ -223,7 +223,7 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 40,
+      "count": 41,
       "pct": 1.8
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 692,
-      "pct": 31
+      "count": 696,
+      "pct": 31.1
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -338,7 +338,7 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 321,
-      "pct": 14.4
+      "pct": 14.3
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -389,18 +389,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 29,
-      "pct": 18
+      "count": 30,
+      "pct": 18.5
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.5
+      "pct": 15.4
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.4
+      "pct": 12.3
     },
     {
       "name": "D",
@@ -409,8 +409,8 @@
     },
     {
       "name": "E",
-      "count": 23,
-      "pct": 14.3
+      "count": 24,
+      "pct": 14.8
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 16.1
+      "pct": 16
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.7
+      "count": 5,
+      "pct": 3.1
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.5
+      "pct": 7.4
     }
   ],
   "stay": {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 551
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 45,
+    "withBond": 118,
+    "noBond": 44,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3984500
+    "totalBond": 3986500
   },
   "chargesPerBooking": 2.1
 }
