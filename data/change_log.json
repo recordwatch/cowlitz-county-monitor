@@ -3797,10 +3797,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T16:35:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-15T13:15:27",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "20479-20261206135318",
@@ -21305,7 +21306,7 @@
     "inmateNumber": "281853",
     "name": "TESTER, CARTER MICHAEL",
     "bookedAt": "2026-11-02T10:54:56",
-    "location": "A22",
+    "location": "A20",
     "arrestingAgency": "CCSO",
     "bondTotal": 85000,
     "charges": [
