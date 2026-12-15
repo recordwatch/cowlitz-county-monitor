@@ -4,10 +4,22 @@
     "inmateNumber": "8860",
     "name": "DAVIS, FRANK ALLEN",
     "bookedAt": "2026-12-15T14:02:21",
-    "location": "1-PENDING BOOKING",
+    "location": "B22",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-15T14:17:00",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2310023908",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T14:35:20",
     "releasedAt": null,
@@ -18,7 +30,7 @@
     "inmateNumber": "349733",
     "name": "BRANON CHESLEY, GABRIELLE VERONICA",
     "bookedAt": "2026-12-15T13:10:10",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H7",
     "arrestingAgency": "DOC",
     "bondTotal": 1000,
     "charges": [
@@ -332,10 +344,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T21:55:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-15T14:55:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "141722-20261214185711",
@@ -432,10 +445,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T16:55:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-15T14:55:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "315435-20261214161240",
@@ -1511,7 +1525,7 @@
     "inmateNumber": "184553",
     "name": "LORENZO, CHRISTIAN JAMES",
     "bookedAt": "2026-12-11T14:01:15",
-    "location": "INTAKE H6",
+    "location": "D16",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
