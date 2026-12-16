@@ -1,5 +1,33 @@
 [
   {
+    "id": "342670-20261215175450",
+    "inmateNumber": "342670",
+    "name": "WILLIANDER, LEHUALEI TIANA",
+    "bookedAt": "2026-12-15T17:54:50",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T18:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "184164-20261215174838",
+    "inmateNumber": "184164",
+    "name": "WILLIAMS, DUSTIN WILLIAM",
+    "bookedAt": "2026-12-15T17:48:38",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T18:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "337173-20261215174250",
     "inmateNumber": "337173",
     "name": "CHRISTENSEN, NICHOLE MARIE",
@@ -19,7 +47,7 @@
     "name": "CISSELL, JOSHUA DAVID",
     "bookedAt": "2026-12-15T17:42:39",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
@@ -110,7 +138,7 @@
     "inmateNumber": "349733",
     "name": "BRANON-CHESLEY, GABRIELLE VERONICA",
     "bookedAt": "2026-12-15T13:10:10",
-    "location": "INTAKE H7",
+    "location": "E13",
     "arrestingAgency": "DOC",
     "bondTotal": 1000,
     "charges": [
@@ -40448,7 +40476,7 @@
     "inmateNumber": "247337",
     "name": "BROWN, RYAN DANIEL",
     "bookedAt": "2026-06-12T01:03:48",
-    "location": "A24",
+    "location": "A25",
     "arrestingAgency": "LVPD",
     "bondTotal": 75000,
     "charges": [
