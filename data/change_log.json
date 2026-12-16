@@ -1,12 +1,26 @@
 [
   {
+    "id": "154951-20261215232220",
+    "inmateNumber": "154951",
+    "name": "OBRIEN, PATRICK DANIEL",
+    "bookedAt": "2026-12-15T23:22:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T23:51:57",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "51340-20261215225728",
     "inmateNumber": "51340",
     "name": "CRANSHAW, IVON STEPHEN",
     "bookedAt": "2026-12-15T22:57:28",
-    "location": "1-PENDING BOOKING",
+    "location": "A11",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -16,8 +30,8 @@
         "warrantNumber": "6A0452530",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -31,9 +45,21 @@
     "name": "WILSON, HAILY ANNE",
     "bookedAt": "2026-12-15T22:53:43",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-15T23:13:51",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610040908",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T23:35:18",
     "releasedAt": null,
