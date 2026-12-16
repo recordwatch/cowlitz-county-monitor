@@ -23680,10 +23680,10 @@
         "arrestingAgency": "CRPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610070308",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 2500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
