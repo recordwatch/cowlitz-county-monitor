@@ -141,7 +141,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0511683",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -272,7 +272,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447698",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -298,7 +298,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2610009908",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -361,7 +361,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0163067",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -414,7 +414,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0127676",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -425,7 +425,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0127676",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -436,7 +436,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0355756",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -462,7 +462,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0076168",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -541,7 +541,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2310023908",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -567,7 +567,7 @@
         "court": "DOC COURT",
         "warrantNumber": "231502126",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -578,7 +578,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0451492",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -4947,10 +4947,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T07:35:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-16T12:35:17",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "54256-20261205034235",
