@@ -1,5 +1,19 @@
 [
   {
+    "id": "38103-20261216022117",
+    "inmateNumber": "38103",
+    "name": "REVILL, WILLIAM COY",
+    "bookedAt": "2026-12-16T02:21:17",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T02:55:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "107203-20261216003843",
     "inmateNumber": "107203",
     "name": "GORE, NORMAN LORENZ",
