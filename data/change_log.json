@@ -14,10 +14,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0436074",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -316,7 +316,7 @@
     "bookedAt": "2026-12-15T18:33:16",
     "location": "D26",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "THEFT 1ST DEGREE > $5000",
@@ -326,8 +326,8 @@
         "warrantNumber": "2610027108",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       },
       {
         "description": "CRIMINAL IMPERSONATE 1",
@@ -361,7 +361,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0163067",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -657,10 +657,10 @@
         "arrestingAgency": null,
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0451491",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -668,10 +668,10 @@
         "arrestingAgency": null,
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0451491",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -10020,10 +10020,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0435953",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 2500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
