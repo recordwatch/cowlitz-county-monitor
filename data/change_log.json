@@ -1,5 +1,45 @@
 [
   {
+    "id": "51340-20261215225728",
+    "inmateNumber": "51340",
+    "name": "CRANSHAW, IVON STEPHEN",
+    "bookedAt": "2026-12-15T22:57:28",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-15T23:04:07",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0452530",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T23:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "90818-20261215225343",
+    "inmateNumber": "90818",
+    "name": "WILSON, HAILY ANNE",
+    "bookedAt": "2026-12-15T22:53:43",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T23:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "78744-20261215215904",
     "inmateNumber": "78744",
     "name": "KELLEY, SUZANNE ELIZABETH",
