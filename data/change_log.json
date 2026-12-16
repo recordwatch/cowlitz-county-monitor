@@ -56,7 +56,7 @@
     "inmateNumber": "8860",
     "name": "DAVIS, FRANK ALLEN",
     "bookedAt": "2026-12-15T14:02:21",
-    "location": "B22",
+    "location": "B20",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -5698,7 +5698,7 @@
     "inmateNumber": "362288",
     "name": "PURSE, JUSTIN DAVID",
     "bookedAt": "2026-12-02T11:54:42",
-    "location": "B24",
+    "location": "B21",
     "arrestingAgency": "LVPD",
     "bondTotal": 25000,
     "charges": [
@@ -11230,7 +11230,7 @@
     "inmateNumber": "71515",
     "name": "COTHREN, CIARA CATHY",
     "bookedAt": "2026-11-20T18:29:44",
-    "location": "D23",
+    "location": "D24",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
