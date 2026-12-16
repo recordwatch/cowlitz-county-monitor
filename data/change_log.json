@@ -2280,7 +2280,7 @@
     "inmateNumber": "2804",
     "name": "POWELL, JAY DEE SR",
     "bookedAt": "2026-12-10T21:37:12",
-    "location": "C17",
+    "location": "A13",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -2522,7 +2522,7 @@
     "inmateNumber": "171135",
     "name": "WOODLEY, DALE EDWIN JR",
     "bookedAt": "2026-12-10T15:04:30",
-    "location": "C11",
+    "location": "B22",
     "arrestingAgency": "CCCD",
     "bondTotal": 1000,
     "charges": [
@@ -2720,7 +2720,7 @@
     "inmateNumber": "163510",
     "name": "MUYSKENS, DAVID JAMES",
     "bookedAt": "2026-12-10T10:39:18",
-    "location": "C11",
+    "location": "A21",
     "arrestingAgency": "CCCD",
     "bondTotal": 1000,
     "charges": [
@@ -3127,7 +3127,7 @@
     "inmateNumber": "362493",
     "name": "RICH, JOSHUA ALLEN",
     "bookedAt": "2026-12-08T23:24:17",
-    "location": "C12",
+    "location": "A13",
     "arrestingAgency": "CRPD",
     "bondTotal": 1500,
     "charges": [
