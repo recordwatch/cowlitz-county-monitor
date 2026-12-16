@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:35:17",
+  "generatedAt": "2026-12-15T20:55:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1065,
@@ -169,7 +169,7 @@
     {
       "name": "DWLS 3RD",
       "count": 187,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "DUI",
@@ -183,7 +183,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 147,
+      "count": 148,
       "pct": 6.5
     },
     {
@@ -209,7 +209,7 @@
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
       "count": 51,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 703,
-      "pct": 31
+      "count": 704,
+      "pct": 31.1
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -390,52 +390,52 @@
     {
       "name": "A",
       "count": 25,
-      "pct": 15.4
+      "pct": 15.2
     },
     {
       "name": "B",
       "count": 27,
-      "pct": 16.7
+      "pct": 16.4
     },
     {
       "name": "C",
       "count": 22,
-      "pct": 13.6
+      "pct": 13.3
     },
     {
       "name": "D",
-      "count": 9,
-      "pct": 5.6
+      "count": 10,
+      "pct": 6.1
     },
     {
       "name": "E",
-      "count": 27,
-      "pct": 16.7
+      "count": 28,
+      "pct": 17
     },
     {
       "name": "F",
       "count": 9,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "G",
       "count": 25,
-      "pct": 15.4
+      "pct": 15.2
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.2
+      "count": 3,
+      "pct": 1.8
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     }
   ],
   "stay": {
@@ -468,7 +468,7 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 25.9,
+    "currentMedianDaysHeld": 26,
     "currentLongestDaysHeld": 552.2
   },
   "bond": {
