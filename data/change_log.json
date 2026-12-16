@@ -141,17 +141,18 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T15:15:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-15T20:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "8860-20261215140221",
     "inmateNumber": "8860",
     "name": "DAVIS, FRANK ALLEN",
     "bookedAt": "2026-12-15T14:02:21",
-    "location": "B20",
+    "location": "B22",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -811,7 +812,7 @@
     "inmateNumber": "315650",
     "name": "GOMEZ MONROY, JUAN",
     "bookedAt": "2026-12-14T02:37:24",
-    "location": "A13",
+    "location": "A16",
     "arrestingAgency": "LVPD",
     "bondTotal": 10000,
     "charges": [
