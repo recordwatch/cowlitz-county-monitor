@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T20:15:21",
+  "generatedAt": "2026-12-15T20:35:17",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1064,
-    "bookingsObserved": 898,
+    "bookingsTracked": 1065,
+    "bookingsObserved": 899,
     "releasesObserved": 899,
-    "inCustody": 165,
-    "uniquePeople": 936
+    "inCustody": 166,
+    "uniquePeople": 937
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 15,
+      "booked": 16,
       "released": 15
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 312,
-      "pct": 13.8
+      "count": 314,
+      "pct": 13.9
     },
     {
       "name": "DWLS 3RD",
@@ -187,12 +187,12 @@
       "pct": 6.5
     },
     {
-      "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 68,
+      "name": "CONTEMPT OF COURT",
+      "count": 69,
       "pct": 3
     },
     {
-      "name": "CONTEMPT OF COURT",
+      "name": "OBSTRUCTING PUBLIC SERVANT",
       "count": 68,
       "pct": 3
     },
@@ -212,13 +212,13 @@
       "pct": 2.3
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "CRIM TRESPASS 2ND",
       "count": 46,
       "pct": 2
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 45,
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 46,
       "pct": 2
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "LVPD",
       "count": 397,
-      "pct": 37.7,
+      "pct": 37.6,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
-      "count": 185,
+      "count": 186,
       "pct": 17.6,
       "label": "Cowlitz County Sheriff's Office"
     },
@@ -328,11 +328,11 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 703,
-      "pct": 31.1
+      "pct": 31
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 607,
+      "count": 608,
       "pct": 26.8
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 278,
-      "pct": 12.3
+      "count": 281,
+      "pct": 12.4
     },
     {
       "name": "DOC COURT",
@@ -468,15 +468,15 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26,
-    "currentLongestDaysHeld": 552.1
+    "currentMedianDaysHeld": 25.9,
+    "currentLongestDaysHeld": 552.2
   },
   "bond": {
-    "withBond": 116,
+    "withBond": 117,
     "noBond": 49,
-    "medianBond": 4500,
+    "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3985500
+    "totalBond": 3987500
   },
   "chargesPerBooking": 2.1
 }
