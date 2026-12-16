@@ -4,10 +4,22 @@
     "inmateNumber": "262412",
     "name": "CIFUENTES FIGUEROA, MIGUEL EDILZAR",
     "bookedAt": "2026-12-15T15:41:20",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-15T15:44:43",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00118771",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T16:15:21",
     "releasedAt": null,
