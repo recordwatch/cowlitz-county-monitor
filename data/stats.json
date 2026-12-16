@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T12:55:17",
+  "generatedAt": "2026-12-16T13:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1075,
     "bookingsObserved": 909,
-    "releasesObserved": 907,
-    "inCustody": 168,
+    "releasesObserved": 908,
+    "inCustody": 167,
     "uniquePeople": 943
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-16",
       "booked": 4,
-      "released": 8
+      "released": 9
     }
   ],
   "topCharges": [
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 26,
-      "pct": 15.5
+      "pct": 15.6
     },
     {
       "name": "B",
       "count": 30,
-      "pct": 17.9
+      "pct": 18
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 10.7
+      "pct": 10.8
     },
     {
       "name": "D",
       "count": 12,
-      "pct": 7.1
+      "pct": 7.2
     },
     {
       "name": "E",
       "count": 29,
-      "pct": 17.3
+      "pct": 17.4
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 23,
-      "pct": 13.7
+      "pct": 13.8
     },
     {
       "name": "H",
@@ -429,23 +429,23 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 3
+      "count": 4,
+      "pct": 2.4
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.1
+      "pct": 7.2
     }
   ],
   "stay": {
-    "releasedCount": 907,
+    "releasedCount": 908,
     "medianDays": 2,
     "meanDays": 12.9,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 308
+        "count": 309
       },
       {
         "label": "1–3 days",
@@ -469,14 +469,14 @@
       }
     ],
     "currentMedianDaysHeld": 25.8,
-    "currentLongestDaysHeld": 552.8
+    "currentLongestDaysHeld": 552.9
   },
   "bond": {
-    "withBond": 117,
+    "withBond": 116,
     "noBond": 51,
-    "medianBond": 4000,
+    "medianBond": 4500,
     "maxBond": 500000,
-    "totalBond": 3990000
+    "totalBond": 3989000
   },
   "chargesPerBooking": 2.1
 }
