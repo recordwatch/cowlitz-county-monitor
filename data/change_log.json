@@ -1,10 +1,24 @@
 [
   {
+    "id": "38440-20261215205237",
+    "inmateNumber": "38440",
+    "name": "DEVERE, SAMUEL ALEXANDER",
+    "bookedAt": "2026-12-15T20:52:37",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T21:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "209819-20261215194414",
     "inmateNumber": "209819",
     "name": "HIXSON, ERIC SCOTT",
     "bookedAt": "2026-12-15T19:44:14",
-    "location": "1-PENDING BOOKING",
+    "location": "A15",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
