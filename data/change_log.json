@@ -32,7 +32,7 @@
     "bookedAt": "2026-12-16T02:25:11",
     "location": "B12",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "BURGLARY-2ND DEGREE ATTEMPT",
@@ -42,8 +42,8 @@
         "warrantNumber": "2610079008",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 2500
       },
       {
         "description": "MAK-HAV BURGLAR TOOL",
@@ -69,7 +69,7 @@
     "bookedAt": "2026-12-16T02:21:17",
     "location": "B12",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "BURGLARY-2ND DEGREE ATTEMPT",
@@ -79,8 +79,8 @@
         "warrantNumber": "2610079208",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 2500
       },
       {
         "description": "MAK-HAV BURGLAR TOOL",
@@ -212,7 +212,7 @@
     "bookedAt": "2026-12-15T22:53:43",
     "location": "D23",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 40000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -222,8 +222,8 @@
         "warrantNumber": "2610040908",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 40000
       }
     ],
     "status": "in_custody",
@@ -238,7 +238,7 @@
     "bookedAt": "2026-12-15T21:59:04",
     "location": "E11",
     "arrestingAgency": "KEPD",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "ROBBERY 2ND DEGREE",
@@ -248,8 +248,8 @@
         "warrantNumber": "2610079108",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 5000
       }
     ],
     "status": "in_custody",
