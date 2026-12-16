@@ -1,13 +1,76 @@
 [
   {
-    "id": "38103-20261216022117",
-    "inmateNumber": "38103",
-    "name": "REVILL, WILLIAM COY",
-    "bookedAt": "2026-12-16T02:21:17",
+    "id": "14229-20261216024151",
+    "inmateNumber": "14229",
+    "name": "JONES, ROXIE LEE JR",
+    "bookedAt": "2026-12-16T02:41:51",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T03:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "67929-20261216022511",
+    "inmateNumber": "67929",
+    "name": "JENSEN, JOSHUA STEVEN LEE",
+    "bookedAt": "2026-12-16T02:25:11",
+    "location": "B12",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY-2ND DEGREE ATTEMPT",
+        "offenseDate": "2026-12-16T02:46:39",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T03:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "38103-20261216022117",
+    "inmateNumber": "38103",
+    "name": "REVILL, WILLIAM COY",
+    "bookedAt": "2026-12-16T02:21:17",
+    "location": "B12",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY-2ND DEGREE ATTEMPT",
+        "offenseDate": "2026-12-16T02:38:22",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "MAK-HAV BURGLAR TOOL",
+        "offenseDate": "2026-12-16T02:40:37",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-16T02:55:22",
     "releasedAt": null,
@@ -123,7 +186,7 @@
     "inmateNumber": "90818",
     "name": "WILSON, HAILY ANNE",
     "bookedAt": "2026-12-15T22:53:43",
-    "location": "INTAKE H8",
+    "location": "D23",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
