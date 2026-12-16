@@ -158,7 +158,7 @@
     "bookedAt": "2026-12-15T23:22:20",
     "location": "INTAKE H3",
     "arrestingAgency": "CCCD",
-    "bondTotal": 5000,
+    "bondTotal": 4000,
     "charges": [
       {
         "description": "DUI",
@@ -169,7 +169,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 5000
+        "bondAmount": 4000
       }
     ],
     "status": "in_custody",
@@ -1688,7 +1688,7 @@
     "inmateNumber": "23827",
     "name": "LECLAIR, JESSICA RAE",
     "bookedAt": "2026-12-12T19:11:50",
-    "location": "D13",
+    "location": "D12",
     "arrestingAgency": null,
     "bondTotal": 500,
     "charges": [
@@ -23708,10 +23708,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-29T21:55:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-16T11:55:29",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "27096-20261029162249",
@@ -32705,8 +32706,8 @@
         "warrantNumber": "2610021808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 10000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
@@ -32716,8 +32717,8 @@
         "warrantNumber": "2610066808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 10000
       }
     ],
     "status": "in_custody",
@@ -38584,7 +38585,7 @@
     "inmateNumber": "4131",
     "name": "WATSON, DEANA CORTERA",
     "bookedAt": "2026-08-30T10:07:47",
-    "location": "INTAKE H5",
+    "location": "D13",
     "arrestingAgency": "CCSO",
     "bondTotal": 7000,
     "charges": [
