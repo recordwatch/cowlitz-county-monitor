@@ -61,7 +61,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "CONTEMPT OF COURT",
+        "description": "THEFT 1ST DEGREE > $5000",
         "offenseDate": "2026-12-15T19:58:11",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
@@ -69,6 +69,17 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "offenseDate": "2026-12-15T21:39:53",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610027108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
         "bondAmount": null
       }
     ],

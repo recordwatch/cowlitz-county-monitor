@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:55:18",
+  "generatedAt": "2026-12-15T22:15:18",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1066,
@@ -187,12 +187,12 @@
       "pct": 6.5
     },
     {
-      "name": "CONTEMPT OF COURT",
-      "count": 69,
+      "name": "OBSTRUCTING PUBLIC SERVANT",
+      "count": 68,
       "pct": 3
     },
     {
-      "name": "OBSTRUCTING PUBLIC SERVANT",
+      "name": "CONTEMPT OF COURT",
       "count": 68,
       "pct": 3
     },
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 608,
+      "count": 609,
       "pct": 26.8
     },
     {
