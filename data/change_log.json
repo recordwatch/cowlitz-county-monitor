@@ -1,5 +1,19 @@
 [
   {
+    "id": "262412-20261215154120",
+    "inmateNumber": "262412",
+    "name": "CIFUENTES FIGUEROA, MIGUEL EDILZAR",
+    "bookedAt": "2026-12-15T15:41:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T16:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362663-20261215143332",
     "inmateNumber": "362663",
     "name": "SOWE, PAPA CHERNO",
@@ -221,10 +235,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T08:55:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-15T16:15:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "84806-20261215081155",
