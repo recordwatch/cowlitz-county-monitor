@@ -16176,6 +16176,17 @@
     "bondTotal": null,
     "charges": [
       {
+        "description": "CHILD MOLEST 3RD",
+        "offenseDate": "2026-11-13T09:49:17",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2110081208",
+        "disposition": "Dismissed",
+        "billingAgency": "SUPR",
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "DOC HOLD",
         "offenseDate": "2026-11-13T09:12:11",
         "arrestingAgency": "CCCD",
@@ -16192,20 +16203,9 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2110081208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "None",
-        "bondAmount": null
-      },
-      {
-        "description": "CHILD MOLEST 3RD",
-        "offenseDate": "2026-11-13T09:49:17",
-        "arrestingAgency": "CCCD",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2110081208",
-        "disposition": null,
-        "billingAgency": "SUPR",
-        "bondType": null,
         "bondAmount": null
       },
       {
@@ -16214,7 +16214,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2110081208",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
@@ -16225,7 +16225,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2110081208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
