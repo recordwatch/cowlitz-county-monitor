@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:15:20",
+  "generatedAt": "2026-12-16T13:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1075,
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 26,
-      "pct": 15.6
+      "count": 27,
+      "pct": 16.2
     },
     {
       "name": "B",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.4
+      "count": 3,
+      "pct": 1.8
     },
     {
       "name": "WSH",

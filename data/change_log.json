@@ -157,7 +157,7 @@
     "inmateNumber": "154951",
     "name": "OBRIEN, PATRICK DANIEL",
     "bookedAt": "2026-12-15T23:22:20",
-    "location": "INTAKE H3",
+    "location": "A11",
     "arrestingAgency": "CCCD",
     "bondTotal": 4000,
     "charges": [
@@ -272,7 +272,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447698",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
