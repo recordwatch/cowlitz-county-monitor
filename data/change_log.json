@@ -540,7 +540,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "2310023908",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -5998,10 +5998,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T16:55:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-16T08:35:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "205466-20261202155741",
@@ -6073,10 +6074,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T16:55:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-16T08:35:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "287743-20261202152920",
@@ -14699,17 +14701,6 @@
     "bondTotal": 2000,
     "charges": [
       {
-        "description": "RESIDENTIAL BURGLARY",
-        "offenseDate": "2026-11-16T20:12:14",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2510051808",
-        "disposition": "Guilty",
-        "billingAgency": "SUPR",
-        "bondType": "None",
-        "bondAmount": null
-      },
-      {
         "description": "MALICIOUS MISCHIEF-2",
         "offenseDate": "2026-12-14T13:38:22",
         "arrestingAgency": "CCSO",
@@ -14717,6 +14708,17 @@
         "warrantNumber": "2510051808",
         "disposition": "Guilty",
         "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "RESIDENTIAL BURGLARY",
+        "offenseDate": "2026-11-16T20:12:14",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2510051808",
+        "disposition": "Guilty",
+        "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
       },
@@ -23796,10 +23798,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-29T13:55:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-16T08:35:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "116467-20261029103937",
