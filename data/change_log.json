@@ -631,7 +631,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2410045108",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -657,7 +657,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0451491",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -668,7 +668,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0451491",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -5758,7 +5758,7 @@
     "inmateNumber": "322078",
     "name": "CLEVELAND, JAMES JAVON",
     "bookedAt": "2026-12-03T13:18:48",
-    "location": "G-G14",
+    "location": "G-G45",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -8553,7 +8553,7 @@
     "inmateNumber": "240574",
     "name": "NELSON, DARRYL EDWARD",
     "bookedAt": "2026-11-27T20:21:15",
-    "location": "G-G18",
+    "location": "G-G21",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -10326,7 +10326,7 @@
     "inmateNumber": "362085",
     "name": "JOHNSON, JESSE SHAWN",
     "bookedAt": "2026-11-23T09:28:36",
-    "location": "G-G41",
+    "location": "G-G46",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
