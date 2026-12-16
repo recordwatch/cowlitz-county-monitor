@@ -30,6 +30,17 @@
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "MAK-HAV BURGLAR TOOL",
+        "offenseDate": "2026-12-16T02:47:30",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
         "bondType": null,
         "bondAmount": null
       }
