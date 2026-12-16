@@ -1,13 +1,39 @@
 [
   {
+    "id": "161683-20261215233948",
+    "inmateNumber": "161683",
+    "name": "JOHNSON, JESSICA NOEL",
+    "bookedAt": "2026-12-15T23:39:48",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T00:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "154951-20261215232220",
     "inmateNumber": "154951",
     "name": "OBRIEN, PATRICK DANIEL",
     "bookedAt": "2026-12-15T23:22:20",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
-    "bondTotal": null,
-    "charges": [],
+    "location": "INTAKE H3",
+    "arrestingAgency": "CCCD",
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-15T23:40:51",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "PC0002039",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 5000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-15T23:51:57",
     "releasedAt": null,
