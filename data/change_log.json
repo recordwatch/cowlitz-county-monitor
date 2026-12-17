@@ -1861,7 +1861,7 @@
     "inmateNumber": "341652",
     "name": "HOLEMAN, WILLIAM JOSEPH",
     "bookedAt": "2026-12-13T00:29:38",
-    "location": "G-G07",
+    "location": "G-G12",
     "arrestingAgency": "KAPD",
     "bondTotal": null,
     "charges": [
@@ -3096,10 +3096,10 @@
         "arrestingAgency": "CCCD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0355475",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -3155,10 +3155,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0155374",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -5925,7 +5925,7 @@
     "inmateNumber": "361606",
     "name": "SPLAINE, JUSTIN TYLOR",
     "bookedAt": "2026-12-03T16:09:03",
-    "location": "G-G12",
+    "location": "G-G08",
     "arrestingAgency": "CCCD",
     "bondTotal": 2500,
     "charges": [
@@ -21007,7 +21007,7 @@
     "bookedAt": "2026-11-04T12:35:58",
     "location": "B23",
     "arrestingAgency": "LVPD",
-    "bondTotal": 26000,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "BURGLARY 1ST",
@@ -21103,10 +21103,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0390265",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -24440,10 +24440,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0431427",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
