@@ -1,5 +1,42 @@
 [
   {
+    "id": "126908-20261217104329",
+    "inmateNumber": "126908",
+    "name": "SARACCO, JOSEPH FARWELL",
+    "bookedAt": "2026-12-17T10:43:29",
+    "location": "A12",
+    "arrestingAgency": "WSP",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-17T10:47:07",
+        "arrestingAgency": "WSP",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "4A0712353",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-17T10:46:16",
+        "arrestingAgency": "WSP",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0280787",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T11:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "273068-20261217074907",
     "inmateNumber": "273068",
     "name": "SANDERS, JOSHUA MICHAEL",
@@ -43,7 +80,7 @@
     "bookedAt": "2026-12-17T01:18:38",
     "location": "B20",
     "arrestingAgency": "WSP",
-    "bondTotal": 1000,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -62,10 +99,10 @@
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T01076515",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -80,7 +117,7 @@
     "bookedAt": "2026-12-16T21:31:16",
     "location": "B25",
     "arrestingAgency": "CCSO",
-    "bondTotal": 2000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -110,10 +147,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0449831",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -3078,12 +3115,12 @@
     "bondTotal": 1000,
     "charges": [
       {
-        "description": "FELONY HARASSMENT",
+        "description": "CRIMINAL MISCHIEF ARMED DEADLY WEAPON",
         "offenseDate": "2026-12-10T12:15:10",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610063208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -3094,7 +3131,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610063208",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -3105,7 +3142,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610063208",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
