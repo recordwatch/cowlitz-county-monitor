@@ -1,5 +1,19 @@
 [
   {
+    "id": "26963-20261217143731",
+    "inmateNumber": "26963",
+    "name": "BATCHELOR-KUBACKI, JARED DANTE'",
+    "bookedAt": "2026-12-17T14:37:31",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T15:15:36",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "41386-20261217135344",
     "inmateNumber": "41386",
     "name": "WHITSON, CHRISTOPHER ALDEN",
@@ -3210,10 +3224,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T11:15:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-17T15:15:36",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "9857-20261210100824",
@@ -17306,7 +17321,7 @@
     "bookedAt": "2026-11-11T15:15:16",
     "location": "B10",
     "arrestingAgency": "LVPD",
-    "bondTotal": 9000,
+    "bondTotal": 6500,
     "charges": [
       {
         "description": "MALICIOUS MISCHIEF-2",
@@ -17316,8 +17331,8 @@
         "warrantNumber": "2610073208",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 2500
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "THEFT 3RD DEG",
@@ -26277,8 +26292,8 @@
         "warrantNumber": "2610069608",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 20000
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
