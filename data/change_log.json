@@ -346,10 +346,11 @@
         "bondAmount": 4000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T23:51:57",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-16T17:55:26",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "51340-20261215225728",
@@ -652,7 +653,7 @@
     "inmateNumber": "262412",
     "name": "CIFUENTES FIGUEROA, MIGUEL EDILZAR",
     "bookedAt": "2026-12-15T15:41:20",
-    "location": "INTAKE H1",
+    "location": "INTAKE H5",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
