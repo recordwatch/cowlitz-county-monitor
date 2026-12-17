@@ -1,5 +1,19 @@
 [
   {
+    "id": "41386-20261217135344",
+    "inmateNumber": "41386",
+    "name": "WHITSON, CHRISTOPHER ALDEN",
+    "bookedAt": "2026-12-17T13:53:44",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T14:35:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "126908-20261217104329",
     "inmateNumber": "126908",
     "name": "SARACCO, JOSEPH FARWELL",
@@ -10431,7 +10445,7 @@
     "bookedAt": "2026-11-23T12:50:28",
     "location": "G-G14",
     "arrestingAgency": "WDPD",
-    "bondTotal": 8500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "ATTEMPT TO ELUDE",
@@ -10441,8 +10455,8 @@
         "warrantNumber": "2610076108",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 7500
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
