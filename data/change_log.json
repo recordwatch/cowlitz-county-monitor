@@ -4,7 +4,7 @@
     "inmateNumber": "273068",
     "name": "SANDERS, JOSHUA MICHAEL",
     "bookedAt": "2026-12-17T07:49:07",
-    "location": "INTAKE H1",
+    "location": "C13",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -24371,7 +24371,7 @@
     "bookedAt": "2026-10-28T20:42:33",
     "location": "H-H02",
     "arrestingAgency": "LVPD",
-    "bondTotal": 4000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "THEFT 2ND DEGREE > $750",
@@ -24381,8 +24381,8 @@
         "warrantNumber": "2610070508",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 3000
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "FORGERY",
