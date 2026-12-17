@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:55:20",
+  "generatedAt": "2026-12-16T17:15:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1079,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 316,
+      "count": 317,
       "pct": 13.8
     },
     {
@@ -214,7 +214,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 47,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 332,
-      "pct": 14.5
+      "count": 336,
+      "pct": 14.7
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 25,
-      "pct": 15.2
+      "count": 26,
+      "pct": 15.8
     },
     {
       "name": "B",
@@ -400,7 +400,7 @@
     {
       "name": "C",
       "count": 18,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 29,
-      "pct": 17.7
+      "pct": 17.6
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 17.7
+      "pct": 17.6
     },
     {
       "name": "H",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 553
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 48,
+    "withBond": 118,
+    "noBond": 47,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4053000
+    "totalBond": 4055500
   },
   "chargesPerBooking": 2.1
 }

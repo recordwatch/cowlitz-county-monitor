@@ -30,10 +30,55 @@
     "inmateNumber": "69239",
     "name": "SMITH, LANCE RONALD",
     "bookedAt": "2026-12-16T15:53:34",
-    "location": "1-PENDING BOOKING",
+    "location": "A11",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-16T16:27:40",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0441738",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "USE/POSS LOADED FIREARM IN VEHICLE",
+        "offenseDate": "2026-12-16T16:28:32",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0441738",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "USE/POSS LOADED FIREARM IN VEHICLE",
+        "offenseDate": "2026-12-16T16:29:34",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0441738",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "USE/POSS LOADED FIREARM IN VEHICLE",
+        "offenseDate": "2026-12-16T16:31:07",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0441738",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-16T16:35:19",
     "releasedAt": null,
