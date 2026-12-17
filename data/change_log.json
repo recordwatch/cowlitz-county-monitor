@@ -1,5 +1,42 @@
 [
   {
+    "id": "308693-20261217011838",
+    "inmateNumber": "308693",
+    "name": "URBINA, DEZMON I",
+    "bookedAt": "2026-12-17T01:18:38",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-17T01:23:12",
+        "arrestingAgency": "WSP",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0432712",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-17T01:22:16",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01076515",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T01:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "190364-20261216213116",
     "inmateNumber": "190364",
     "name": "LEE, LAWRENCE JONATHAN",
