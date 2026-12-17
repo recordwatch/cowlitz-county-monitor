@@ -4798,7 +4798,7 @@
     "bookedAt": "2026-12-06T08:54:32",
     "location": "E13",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1500,
+    "bondTotal": 8500,
     "charges": [
       {
         "description": "DOC HOLD",
@@ -4819,8 +4819,8 @@
         "warrantNumber": "2610038708",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 7000
       },
       {
         "description": "RESISTING ARREST",
