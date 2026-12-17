@@ -1554,7 +1554,7 @@
     "inmateNumber": "315650",
     "name": "GOMEZ MONROY, JUAN",
     "bookedAt": "2026-12-14T02:37:24",
-    "location": "A16",
+    "location": "A11",
     "arrestingAgency": "LVPD",
     "bondTotal": 10000,
     "charges": [
@@ -4948,7 +4948,7 @@
     "inmateNumber": "339817",
     "name": "ARREOLA, JUAN MEJIA",
     "bookedAt": "2026-12-05T17:42:57",
-    "location": "A16",
+    "location": "A11",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
