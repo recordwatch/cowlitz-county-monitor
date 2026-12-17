@@ -1,5 +1,31 @@
 [
   {
+    "id": "99995-20261216160448",
+    "inmateNumber": "99995",
+    "name": "GOLDWATER, SKYLER LEE",
+    "bookedAt": "2026-12-16T16:04:48",
+    "location": "A21",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-16T16:08:04",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "161013578",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T16:43:48",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "69239-20261216155334",
     "inmateNumber": "69239",
     "name": "SMITH, LANCE RONALD",
@@ -2744,7 +2770,7 @@
     "inmateNumber": "28260",
     "name": "SMITH, NATHAN JAMES",
     "bookedAt": "2026-12-10T10:57:03",
-    "location": "G-G29",
+    "location": "G-G30",
     "arrestingAgency": "CCCD",
     "bondTotal": 75000,
     "charges": [
@@ -10167,7 +10193,7 @@
     "inmateNumber": "312532",
     "name": "PORTER, KENTON DAVID",
     "bookedAt": "2026-11-23T12:50:28",
-    "location": "G-G11",
+    "location": "G-G14",
     "arrestingAgency": "WDPD",
     "bondTotal": 8500,
     "charges": [

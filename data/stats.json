@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T16:35:19",
+  "generatedAt": "2026-12-16T16:43:48",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1078,
-    "bookingsObserved": 912,
+    "bookingsTracked": 1079,
+    "bookingsObserved": 913,
     "releasesObserved": 914,
-    "inCustody": 164,
+    "inCustody": 165,
     "uniquePeople": 944
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 7,
+      "booked": 8,
       "released": 15
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 169,
+      "count": 170,
       "pct": 7.4
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 406,
-      "pct": 38,
+      "pct": 37.9,
       "label": "Longview Police"
     },
     {
@@ -289,14 +289,14 @@
     },
     {
       "name": "DOC",
-      "count": 76,
-      "pct": 7.1,
+      "count": 77,
+      "pct": 7.2,
       "label": "Dept. of Corrections"
     },
     {
       "name": "WSP",
       "count": 54,
-      "pct": 5.1,
+      "pct": 5,
       "label": "Washington State Patrol"
     },
     {
@@ -333,7 +333,7 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 619,
-      "pct": 27.1
+      "pct": 27
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 144,
+      "count": 145,
       "pct": 6.3
     },
     {
@@ -389,13 +389,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 24,
-      "pct": 14.7
+      "count": 25,
+      "pct": 15.2
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "C",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 29,
-      "pct": 17.8
+      "pct": 17.7
     },
     {
       "name": "F",
@@ -420,12 +420,12 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 17.8
+      "pct": 17.7
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "INTAKE",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.1,
+    "currentMedianDaysHeld": 25.9,
     "currentLongestDaysHeld": 553
   },
   "bond": {
     "withBond": 117,
-    "noBond": 47,
+    "noBond": 48,
     "medianBond": 5000,
     "maxBond": 500000,
     "totalBond": 4053000
