@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T08:15:21",
+  "generatedAt": "2026-12-17T08:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1082,
-    "bookingsObserved": 916,
-    "releasesObserved": 916,
+    "bookingsTracked": 1083,
+    "bookingsObserved": 917,
+    "releasesObserved": 917,
     "inCustody": 166,
-    "uniquePeople": 945
+    "uniquePeople": 946
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 1,
-      "released": 0
+      "booked": 2,
+      "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 319,
-      "pct": 13.9
+      "count": 321,
+      "pct": 14
     },
     {
       "name": "DWLS 3RD",
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 143,
-      "pct": 13.3,
+      "count": 144,
+      "pct": 13.4,
       "label": "Kelso Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 712,
+      "count": 713,
       "pct": 31
     },
     {
@@ -342,7 +342,7 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 282,
+      "count": 283,
       "pct": 12.3
     },
     {
@@ -390,37 +390,37 @@
     {
       "name": "A",
       "count": 25,
-      "pct": 15.1
+      "pct": 15.2
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 16.3
+      "count": 26,
+      "pct": 15.8
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 11.4
+      "pct": 11.5
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.6
+      "pct": 6.7
     },
     {
       "name": "E",
       "count": 28,
-      "pct": 16.9
+      "pct": 17
     },
     {
       "name": "F",
       "count": 9,
-      "pct": 5.4
+      "pct": 5.5
     },
     {
       "name": "G",
       "count": 29,
-      "pct": 17.5
+      "pct": 17.6
     },
     {
       "name": "H",
@@ -435,11 +435,11 @@
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.2
+      "pct": 7.3
     }
   ],
   "stay": {
-    "releasedCount": 916,
+    "releasedCount": 917,
     "medianDays": 2,
     "meanDays": 12.8,
     "buckets": [
@@ -453,7 +453,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 82
+        "count": 83
       },
       {
         "label": "1–4 weeks",
@@ -469,14 +469,14 @@
       }
     ],
     "currentMedianDaysHeld": 26.6,
-    "currentLongestDaysHeld": 553.6
+    "currentLongestDaysHeld": 553.7
   },
   "bond": {
-    "withBond": 119,
-    "noBond": 47,
+    "withBond": 118,
+    "noBond": 48,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4054500
+    "totalBond": 4053500
   },
   "chargesPerBooking": 2.1
 }
