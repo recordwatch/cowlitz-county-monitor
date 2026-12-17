@@ -1,13 +1,50 @@
 [
   {
-    "id": "26963-20261217143731",
-    "inmateNumber": "26963",
-    "name": "BATCHELOR-KUBACKI, JARED DANTE'",
-    "bookedAt": "2026-12-17T14:37:31",
+    "id": "347381-20261217150059",
+    "inmateNumber": "347381",
+    "name": "GARCIA FUNES, CRISTIAN E",
+    "bookedAt": "2026-12-17T15:00:59",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T15:35:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "26963-20261217143731",
+    "inmateNumber": "26963",
+    "name": "BATCHELOR-KUBACKI, JARED DANTE'",
+    "bookedAt": "2026-12-17T14:37:31",
+    "location": "A12",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-17T14:47:42",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5a0549011",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-17T14:46:21",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0279310",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T15:15:36",
     "releasedAt": null,
@@ -17324,12 +17361,12 @@
     "bondTotal": 6500,
     "charges": [
       {
-        "description": "MALICIOUS MISCHIEF-2",
+        "description": "MALICIOUS MISCHIEF-3 PHYSICAL DMAGE",
         "offenseDate": "2026-11-11T16:33:54",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610073208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "None",
         "bondAmount": null
@@ -17340,7 +17377,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610073208",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null

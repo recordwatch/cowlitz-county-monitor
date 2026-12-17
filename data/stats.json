@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T15:15:36",
+  "generatedAt": "2026-12-17T15:35:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1086,
-    "bookingsObserved": 920,
+    "bookingsTracked": 1087,
+    "bookingsObserved": 921,
     "releasesObserved": 922,
-    "inCustody": 164,
-    "uniquePeople": 947
+    "inCustody": 165,
+    "uniquePeople": 948
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 5,
+      "booked": 6,
       "released": 6
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 149,
+      "count": 151,
       "pct": 6.5
     },
     {
@@ -272,7 +272,7 @@
     {
       "name": "CCSO",
       "count": 188,
-      "pct": 17.5,
+      "pct": 17.4,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 134,
-      "pct": 12.4,
+      "count": 135,
+      "pct": 12.5,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 716,
-      "pct": 31
+      "count": 718,
+      "pct": 31.1
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 622,
-      "pct": 27
+      "pct": 26.9
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -368,12 +368,12 @@
     {
       "name": "DRUG COURT",
       "count": 15,
-      "pct": 0.7
+      "pct": 0.6
     },
     {
       "name": "KALAMA MUNICIPAL COURT",
       "count": 15,
-      "pct": 0.7
+      "pct": 0.6
     },
     {
       "name": "OTHER - OUT OF COUNTY",
@@ -389,18 +389,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 23,
-      "pct": 14.1
+      "count": 24,
+      "pct": 14.6
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 27,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "F",
@@ -420,12 +420,12 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 17.8
+      "pct": 17.7
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "INTAKE",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 27.1,
+    "currentMedianDaysHeld": 26.9,
     "currentLongestDaysHeld": 553.9
   },
   "bond": {
     "withBond": 116,
-    "noBond": 48,
+    "noBond": 49,
     "medianBond": 5000,
     "maxBond": 500000,
     "totalBond": 4431500
