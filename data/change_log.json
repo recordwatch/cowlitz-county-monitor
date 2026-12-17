@@ -3075,7 +3075,7 @@
     "bookedAt": "2026-12-10T10:35:17",
     "location": "E12",
     "arrestingAgency": "LVPD",
-    "bondTotal": 11000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "FELONY HARASSMENT",
@@ -3085,8 +3085,8 @@
         "warrantNumber": "2610063208",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 10000
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -10101,10 +10101,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0346293",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
