@@ -4,10 +4,55 @@
     "inmateNumber": "347381",
     "name": "GARCIA FUNES, CRISTIAN E",
     "bookedAt": "2026-12-17T15:00:59",
-    "location": "1-PENDING BOOKING",
+    "location": "A12",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "MINOR POSS AND/OR CONSUMPTION LIQUOR",
+        "offenseDate": "2026-12-17T15:08:31",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "4A0877816",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "MINOR POSS AND/OR CONSUMPTION LIQUOR",
+        "offenseDate": "2026-12-17T15:05:25",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0715790",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-17T15:06:35",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0715790",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DISORDERLY CONDUCT",
+        "offenseDate": "2026-12-17T15:07:23",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0715790",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T15:35:25",
     "releasedAt": null,
@@ -16,7 +61,7 @@
   {
     "id": "26963-20261217143731",
     "inmateNumber": "26963",
-    "name": "BATCHELOR-KUBACKI, JARED DANTE'",
+    "name": "BATCHELOR KUBACKI, JARED DANTE'",
     "bookedAt": "2026-12-17T14:37:31",
     "location": "A12",
     "arrestingAgency": "CCCD",
@@ -55,7 +100,7 @@
     "inmateNumber": "41386",
     "name": "WHITSON, CHRISTOPHER ALDEN",
     "bookedAt": "2026-12-17T13:53:44",
-    "location": "INTAKE H1",
+    "location": "D20",
     "arrestingAgency": "CCCD",
     "bondTotal": 400000,
     "charges": [
@@ -12640,7 +12685,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "A14",
+    "location": "G-G35",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
@@ -13095,7 +13140,7 @@
     "inmateNumber": "24782",
     "name": "KRAFT, JOHN PAUL",
     "bookedAt": "2026-11-19T19:48:49",
-    "location": "A14",
+    "location": "G-G36",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -14173,7 +14218,7 @@
     "inmateNumber": "147293",
     "name": "ORTEGA HERNANDEZ, LUIS ANGEL",
     "bookedAt": "2026-11-18T07:49:56",
-    "location": "B10",
+    "location": "G-G32",
     "arrestingAgency": "CCSO",
     "bondTotal": 20000,
     "charges": [
