@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T21:55:18",
+  "generatedAt": "2026-12-16T22:15:29",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1080,
-    "bookingsObserved": 914,
+    "bookingsTracked": 1081,
+    "bookingsObserved": 915,
     "releasesObserved": 916,
-    "inCustody": 164,
+    "inCustody": 165,
     "uniquePeople": 944
   },
   "bookingsByDay": [
@@ -156,25 +156,25 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 9,
+      "booked": 10,
       "released": 17
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 318,
+      "count": 319,
       "pct": 13.9
     },
     {
       "name": "DWLS 3RD",
-      "count": 187,
+      "count": 188,
       "pct": 8.2
     },
     {
       "name": "DUI",
       "count": 171,
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "name": "DOC HOLD",
@@ -271,14 +271,14 @@
     },
     {
       "name": "CCSO",
-      "count": 187,
+      "count": 188,
       "pct": 17.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 143,
-      "pct": 13.4,
+      "pct": 13.3,
       "label": "Kelso Police"
     },
     {
@@ -333,12 +333,12 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 619,
-      "pct": 27
+      "pct": 26.9
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 336,
-      "pct": 14.6
+      "count": 339,
+      "pct": 14.8
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -394,13 +394,13 @@
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 15.2
+      "count": 26,
+      "pct": 15.8
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 11.6
+      "pct": 11.5
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 28,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 17.7
+      "pct": 17.6
     },
     {
       "name": "H",
@@ -468,15 +468,15 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.3,
+    "currentMedianDaysHeld": 26.2,
     "currentLongestDaysHeld": 553.2
   },
   "bond": {
-    "withBond": 117,
+    "withBond": 118,
     "noBond": 47,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4051500
+    "totalBond": 4053500
   },
   "chargesPerBooking": 2.1
 }

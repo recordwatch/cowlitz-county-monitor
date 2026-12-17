@@ -1,5 +1,53 @@
 [
   {
+    "id": "190364-20261216213116",
+    "inmateNumber": "190364",
+    "name": "LEE, LAWRENCE JONATHAN",
+    "bookedAt": "2026-12-16T21:31:16",
+    "location": "B23",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-16T21:35:04",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0449830",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "FT OBEY POLICE OFCR",
+        "offenseDate": "2026-12-16T21:35:44",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0449830",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-16T21:34:27",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0449831",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T22:15:29",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "109008-20261216210001",
     "inmateNumber": "109008",
     "name": "WELTER, BRENDEN ARNOLD JAMES",
