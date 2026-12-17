@@ -1924,10 +1924,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0361273",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -14378,6 +14378,17 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "MAKE FALSE STATEMENT",
+        "offenseDate": "2026-12-17T13:36:33",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0427282",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
         "bondAmount": null
       }
     ],
