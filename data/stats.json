@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T16:15:27",
+  "generatedAt": "2026-12-16T16:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1077,
-    "bookingsObserved": 911,
-    "releasesObserved": 913,
+    "bookingsTracked": 1078,
+    "bookingsObserved": 912,
+    "releasesObserved": 914,
     "inCustody": 164,
     "uniquePeople": 944
   },
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 6,
-      "released": 14
+      "booked": 7,
+      "released": 15
     }
   ],
   "topCharges": [
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 186,
-      "pct": 17.4,
+      "count": 187,
+      "pct": 17.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "CCCD",
       "count": 132,
-      "pct": 12.4,
+      "pct": 12.3,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 24,
-      "pct": 14.6
+      "pct": 14.7
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 15.9
+      "count": 25,
+      "pct": 15.3
     },
     {
       "name": "C",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 29,
-      "pct": 17.7
+      "pct": 17.8
     },
     {
       "name": "F",
@@ -420,12 +420,12 @@
     {
       "name": "G",
       "count": 29,
-      "pct": 17.7
+      "pct": 17.8
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.4
+      "pct": 2.5
     },
     {
       "name": "INTAKE",
@@ -435,11 +435,11 @@
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.3
+      "pct": 7.4
     }
   ],
   "stay": {
-    "releasedCount": 913,
+    "releasedCount": 914,
     "medianDays": 2,
     "meanDays": 12.8,
     "buckets": [
@@ -461,22 +461,22 @@
       },
       {
         "label": "1–3 months",
-        "count": 68
+        "count": 69
       },
       {
         "label": "3+ months",
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.5,
+    "currentMedianDaysHeld": 26.1,
     "currentLongestDaysHeld": 553
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 46,
+    "withBond": 117,
+    "noBond": 47,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4053500
+    "totalBond": 4053000
   },
   "chargesPerBooking": 2.1
 }
