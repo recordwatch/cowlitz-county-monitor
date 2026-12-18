@@ -4445,10 +4445,11 @@
         "bondAmount": 500
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T15:35:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-18T15:55:32",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "183979-20261208132013",
