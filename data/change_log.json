@@ -1,5 +1,19 @@
 [
   {
+    "id": "145381-20261217191327",
+    "inmateNumber": "145381",
+    "name": "LONGSTREET, ALESHA LYNN",
+    "bookedAt": "2026-12-17T19:13:27",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T19:55:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "217545-20261217160658",
     "inmateNumber": "217545",
     "name": "LEHR, DAKOTA LEE",
