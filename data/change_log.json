@@ -1267,7 +1267,7 @@
     "inmateNumber": "84806",
     "name": "CAPALDI, NATALIE CECILE",
     "bookedAt": "2026-12-15T08:11:55",
-    "location": "E20",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -1520,7 +1520,7 @@
     "inmateNumber": "315435",
     "name": "HAJEK, HANNAH MARIE",
     "bookedAt": "2026-12-14T16:12:40",
-    "location": "E20",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -11169,7 +11169,7 @@
     "inmateNumber": "15064",
     "name": "JORDAN, JENNIFER RENAE",
     "bookedAt": "2026-11-22T16:58:11",
-    "location": "E20",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
