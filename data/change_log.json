@@ -1,5 +1,33 @@
 [
   {
+    "id": "5340-20261217231815",
+    "inmateNumber": "5340",
+    "name": "PINO, BRANDON DEON",
+    "bookedAt": "2026-12-17T23:18:15",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T23:45:48",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "362738-20261217231015",
+    "inmateNumber": "362738",
+    "name": "THELIN, ASHTON CAMILLE",
+    "bookedAt": "2026-12-17T23:10:15",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T23:45:48",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362735-20261217223214",
     "inmateNumber": "362735",
     "name": "ORDINOLA, MARTIN NESEK",
