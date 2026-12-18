@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:55:24",
+  "generatedAt": "2026-12-17T20:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1089,
@@ -198,8 +198,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 61,
-      "pct": 2.6
+      "count": 62,
+      "pct": 2.7
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 340,
+      "count": 341,
       "pct": 14.7
     },
     {
@@ -400,27 +400,27 @@
     {
       "name": "C",
       "count": 20,
-      "pct": 12.1
+      "pct": 12
     },
     {
       "name": "D",
       "count": 12,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "E",
-      "count": 24,
-      "pct": 14.5
+      "count": 25,
+      "pct": 15.1
     },
     {
       "name": "F",
       "count": 9,
-      "pct": 5.5
+      "pct": 5.4
     },
     {
       "name": "G",
       "count": 31,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "name": "H",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.3
+      "pct": 7.2
     }
   ],
   "stay": {

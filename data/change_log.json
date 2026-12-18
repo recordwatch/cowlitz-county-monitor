@@ -3,11 +3,23 @@
     "id": "145381-20261217191327",
     "inmateNumber": "145381",
     "name": "LONGSTREET, ALESHA LYNN",
-    "bookedAt": "2026-12-17T19:13:27",
-    "location": "1-PENDING BOOKING",
+    "bookedAt": "2026-12-17T19:00:00",
+    "location": "E24",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-17T19:25:20",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0229164",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T19:55:24",
     "releasedAt": null,
