@@ -1,5 +1,19 @@
 [
   {
+    "id": "362735-20261217223214",
+    "inmateNumber": "362735",
+    "name": "ORDINOLA, MARTIN NESEK",
+    "bookedAt": "2026-12-17T22:32:14",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T23:15:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362733-20261217205027",
     "inmateNumber": "362733",
     "name": "FOLK, ALITHEA MARIE",
