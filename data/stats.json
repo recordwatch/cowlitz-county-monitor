@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T06:15:26",
+  "generatedAt": "2026-12-18T06:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1098,
-    "bookingsObserved": 932,
+    "bookingsTracked": 1099,
+    "bookingsObserved": 933,
     "releasesObserved": 927,
-    "inCustody": 171,
-    "uniquePeople": 957
+    "inCustody": 172,
+    "uniquePeople": 958
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 3,
+      "booked": 4,
       "released": 3
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 324,
-      "pct": 13.9
+      "pct": 13.8
     },
     {
       "name": "DWLS 3RD",
@@ -198,7 +198,7 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 62,
+      "count": 63,
       "pct": 2.7
     },
     {
@@ -272,13 +272,13 @@
     {
       "name": "CCSO",
       "count": 189,
-      "pct": 17.4,
+      "pct": 17.3,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 146,
-      "pct": 13.4,
+      "count": 147,
+      "pct": 13.5,
       "label": "Kelso Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 730,
+      "count": 731,
       "pct": 31.2
     },
     {
@@ -473,15 +473,15 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 25.6,
+    "currentMedianDaysHeld": 25.2,
     "currentLongestDaysHeld": 554.6
   },
   "bond": {
-    "withBond": 122,
+    "withBond": 123,
     "noBond": 49,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4432500
+    "totalBond": 4433500
   },
   "chargesPerBooking": 2.1
 }

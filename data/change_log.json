@@ -1,5 +1,31 @@
 [
   {
+    "id": "21961-20261218055048",
+    "inmateNumber": "21961",
+    "name": "CRAWFORD, RACHAEL ANN",
+    "bookedAt": "2026-12-18T05:50:48",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-18T06:04:31",
+        "arrestingAgency": "KEPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0328037",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T06:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "34157-20261218040300",
     "inmateNumber": "34157",
     "name": "LOWDER, EDWARD KENNTH",
