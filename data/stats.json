@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:35:24",
+  "generatedAt": "2026-12-18T02:55:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1096,
@@ -163,13 +163,13 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 323,
+      "count": 324,
       "pct": 13.9
     },
     {
       "name": "DWLS 3RD",
       "count": 190,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "DUI",
@@ -193,7 +193,7 @@
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 69,
+      "count": 70,
       "pct": 3
     },
     {
@@ -208,8 +208,8 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 52,
-      "pct": 2.2
+      "count": 53,
+      "pct": 2.3
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -223,12 +223,12 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 41,
+      "count": 42,
       "pct": 1.8
     },
     {
       "name": "FELONY HARASSMENT",
-      "count": 28,
+      "count": 29,
       "pct": 1.2
     },
     {
@@ -332,8 +332,8 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 623,
-      "pct": 26.7
+      "count": 629,
+      "pct": 26.9
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -343,7 +343,7 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 286,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "DOC COURT",
@@ -476,7 +476,7 @@
     "noBond": 50,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4432500
+    "totalBond": 4431500
   },
   "chargesPerBooking": 2.1
 }
