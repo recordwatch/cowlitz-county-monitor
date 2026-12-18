@@ -623,7 +623,7 @@
         "arrestingAgency": "CCCD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5a0549011",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -633,8 +633,8 @@
         "offenseDate": "2026-12-17T14:46:21",
         "arrestingAgency": "CCCD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6a0279310",
-        "disposition": null,
+        "warrantNumber": "6A0279310",
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
