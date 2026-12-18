@@ -4,7 +4,7 @@
     "inmateNumber": "332774",
     "name": "FALLON, EDIN MAE",
     "bookedAt": "2026-12-18T10:27:38",
-    "location": "1-PENDING BOOKING",
+    "location": "E23",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -770,6 +770,17 @@
         "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-18T11:08:04",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0291408",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -3071,7 +3082,7 @@
         "disposition": null,
         "billingAgency": "KAPD",
         "bondType": "Secured",
-        "bondAmount": 5000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
