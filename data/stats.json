@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:55:24",
+  "generatedAt": "2026-12-18T14:15:35",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1101,
@@ -188,7 +188,7 @@
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 71,
+      "count": 70,
       "pct": 3
     },
     {
@@ -474,9 +474,9 @@
   "bond": {
     "withBond": 119,
     "noBond": 45,
-    "medianBond": 4000,
+    "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4329500
+    "totalBond": 4332500
   },
   "chargesPerBooking": 2.1
 }
