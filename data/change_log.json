@@ -1,5 +1,31 @@
 [
   {
+    "id": "217545-20261217160658",
+    "inmateNumber": "217545",
+    "name": "LEHR, DAKOTA LEE",
+    "bookedAt": "2026-12-17T16:06:58",
+    "location": "A14",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-17T16:07:16",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0447675",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T17:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "347381-20261217150059",
     "inmateNumber": "347381",
     "name": "GARCIA FUNES, CRISTIAN E",
@@ -100,7 +126,7 @@
     "inmateNumber": "41386",
     "name": "WHITSON, CHRISTOPHER ALDEN",
     "bookedAt": "2026-12-17T13:53:44",
-    "location": "D20",
+    "location": "D16",
     "arrestingAgency": "CCCD",
     "bondTotal": 400000,
     "charges": [
@@ -2564,7 +2590,7 @@
     "inmateNumber": "184553",
     "name": "LORENZO, CHRISTIAN JAMES",
     "bookedAt": "2026-12-11T14:01:15",
-    "location": "D16",
+    "location": "D21",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -4064,7 +4090,7 @@
     "inmateNumber": "204275",
     "name": "GILSTRAP, PAUL TYSON",
     "bookedAt": "2026-12-08T04:48:54",
-    "location": "G-G03",
+    "location": "B25",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
