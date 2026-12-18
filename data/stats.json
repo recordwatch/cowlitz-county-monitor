@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T04:15:27",
+  "generatedAt": "2026-12-18T04:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1096,
-    "bookingsObserved": 930,
+    "bookingsTracked": 1098,
+    "bookingsObserved": 932,
     "releasesObserved": 924,
-    "inCustody": 172,
+    "inCustody": 174,
     "uniquePeople": 957
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 1,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -168,12 +168,12 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 190,
-      "pct": 8.1
+      "count": 191,
+      "pct": 8.2
     },
     {
       "name": "DUI",
-      "count": 173,
+      "count": 174,
       "pct": 7.4
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 53,
+      "count": 54,
       "pct": 2.3
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 410,
+      "count": 411,
       "pct": 37.7,
       "label": "Longview Police"
     },
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 145,
-      "pct": 13.3,
+      "count": 146,
+      "pct": 13.4,
       "label": "Kelso Police"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 730,
-      "pct": 31.3
+      "pct": 31.2
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 286,
-      "pct": 12.2
+      "count": 290,
+      "pct": 12.4
     },
     {
       "name": "DOC COURT",
@@ -468,15 +468,15 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 25.1,
+    "currentMedianDaysHeld": 24.8,
     "currentLongestDaysHeld": 554.5
   },
   "bond": {
-    "withBond": 122,
-    "noBond": 50,
+    "withBond": 123,
+    "noBond": 51,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4431500
+    "totalBond": 4433500
   },
   "chargesPerBooking": 2.1
 }

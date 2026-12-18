@@ -1,5 +1,78 @@
 [
   {
+    "id": "34157-20261218040300",
+    "inmateNumber": "34157",
+    "name": "LOWDER, EDWARD KENNTH",
+    "bookedAt": "2026-12-18T04:03:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T04:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "111210-20261218035121",
+    "inmateNumber": "111210",
+    "name": "MAZZA, CODY BRIAN",
+    "bookedAt": "2026-12-18T03:51:21",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-18T03:54:15",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438766",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "HIT RUN UNATTENDED VEHICLE",
+        "offenseDate": "2026-12-18T03:55:28",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438766",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-18T03:56:32",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438766",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-18T03:54:56",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0438766",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T04:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "326969-20261218002857",
     "inmateNumber": "326969",
     "name": "FIELDS, DARREN NOBLE",
