@@ -93,7 +93,7 @@
     "inmateNumber": "5340",
     "name": "PINO, BRANDON DEON",
     "bookedAt": "2026-12-17T23:18:15",
-    "location": "B20",
+    "location": "B10",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -226,7 +226,7 @@
     "inmateNumber": "362733",
     "name": "FOLK, ALITHEA MARIE",
     "bookedAt": "2026-12-17T20:50:27",
-    "location": "INTAKE H2",
+    "location": "D20",
     "arrestingAgency": "KEPD",
     "bondTotal": 1500,
     "charges": [
