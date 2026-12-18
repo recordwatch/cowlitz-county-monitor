@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:35:25",
+  "generatedAt": "2026-12-18T00:55:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1095,
@@ -183,8 +183,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 153,
-      "pct": 6.6
+      "count": 156,
+      "pct": 6.7
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 722,
-      "pct": 31.1
+      "count": 725,
+      "pct": 31.2
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -348,7 +348,7 @@
     {
       "name": "DOC COURT",
       "count": 145,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 554.3
   },
   "bond": {
-    "withBond": 119,
-    "noBond": 52,
-    "medianBond": 5000,
+    "withBond": 120,
+    "noBond": 51,
+    "medianBond": 4500,
     "maxBond": 500000,
-    "totalBond": 4426500
+    "totalBond": 4428500
   },
   "chargesPerBooking": 2.1
 }
