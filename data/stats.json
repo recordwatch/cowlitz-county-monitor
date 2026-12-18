@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T00:15:26",
+  "generatedAt": "2026-12-18T00:35:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1094,
-    "bookingsObserved": 928,
+    "bookingsTracked": 1095,
+    "bookingsObserved": 929,
     "releasesObserved": 924,
-    "inCustody": 170,
-    "uniquePeople": 955
+    "inCustody": 171,
+    "uniquePeople": 956
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 13,
+      "booked": 14,
       "released": 8
     },
     {
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 171,
+      "count": 172,
       "pct": 7.4
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 409,
-      "pct": 37.7,
+      "count": 410,
+      "pct": 37.8,
       "label": "Longview Police"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 342,
+      "count": 343,
       "pct": 14.8
     },
     {
@@ -468,15 +468,15 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 26.3,
+    "currentMedianDaysHeld": 25.3,
     "currentLongestDaysHeld": 554.3
   },
   "bond": {
-    "withBond": 118,
+    "withBond": 119,
     "noBond": 52,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4425500
+    "totalBond": 4426500
   },
   "chargesPerBooking": 2.1
 }

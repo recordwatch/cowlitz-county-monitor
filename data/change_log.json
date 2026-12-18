@@ -1,5 +1,19 @@
 [
   {
+    "id": "44013-20261217234451",
+    "inmateNumber": "44013",
+    "name": "AGUILERA NEGRETE, JOSE VIRGILIO",
+    "bookedAt": "2026-12-17T23:44:51",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T00:35:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362736-20261217232908",
     "inmateNumber": "362736",
     "name": "BRAVO LOPEZ, MARIO ENRIQUE",
@@ -34,8 +48,20 @@
     "bookedAt": "2026-12-17T23:10:15",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WSP",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-17T23:48:51",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T23:45:48",
     "releasedAt": null,
