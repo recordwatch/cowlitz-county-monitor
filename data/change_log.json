@@ -69,7 +69,7 @@
     "bookedAt": "2026-12-18T05:50:48",
     "location": "E13",
     "arrestingAgency": "KEPD",
-    "bondTotal": 4000,
+    "bondTotal": 7000,
     "charges": [
       {
         "description": "ANTIHARASSMENT PROTECTION ORDER VIO",
@@ -80,7 +80,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 2000
       },
       {
         "description": "PROTECTION ORDER VIOLATION",
@@ -91,7 +91,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 2000
       },
       {
         "description": "CRIM TRESPASS 2ND",
@@ -113,7 +113,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 2000
       }
     ],
     "status": "in_custody",
@@ -138,8 +138,8 @@
         "warrantNumber": "6A0447775",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -315,8 +315,8 @@
         "warrantNumber": "6A0314494",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 2000
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -576,10 +576,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447675",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -4187,8 +4187,8 @@
         "warrantNumber": "2510079408",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 10000
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
