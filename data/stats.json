@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T09:15:26",
+  "generatedAt": "2026-12-18T09:35:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1100,
     "bookingsObserved": 934,
-    "releasesObserved": 931,
-    "inCustody": 169,
+    "releasesObserved": 932,
+    "inCustody": 168,
     "uniquePeople": 958
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-18",
       "booked": 5,
-      "released": 7
+      "released": 8
     }
   ],
   "topCharges": [
@@ -389,18 +389,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 24,
-      "pct": 14.2
+      "count": 23,
+      "pct": 13.7
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 13.6
+      "pct": 13.7
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 11.2
+      "pct": 11.3
     },
     {
       "name": "D",
@@ -410,17 +410,17 @@
     {
       "name": "E",
       "count": 24,
-      "pct": 14.2
+      "pct": 14.3
     },
     {
       "name": "F",
       "count": 10,
-      "pct": 5.9
+      "pct": 6
     },
     {
       "name": "G",
       "count": 31,
-      "pct": 18.3
+      "pct": 18.5
     },
     {
       "name": "H",
@@ -430,7 +430,7 @@
     {
       "name": "INTAKE",
       "count": 9,
-      "pct": 5.3
+      "pct": 5.4
     },
     {
       "name": "WSH",
@@ -439,9 +439,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 931,
+    "releasedCount": 932,
     "medianDays": 2,
-    "meanDays": 12.7,
+    "meanDays": 12.9,
     "buckets": [
       {
         "label": "< 1 day",
@@ -465,18 +465,18 @@
       },
       {
         "label": "3+ months",
-        "count": 26
+        "count": 27
       }
     ],
-    "currentMedianDaysHeld": 27.6,
+    "currentMedianDaysHeld": 26.7,
     "currentLongestDaysHeld": 554.7
   },
   "bond": {
-    "withBond": 123,
+    "withBond": 122,
     "noBond": 46,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 4438000
+    "totalBond": 4363000
   },
   "chargesPerBooking": 2.1
 }

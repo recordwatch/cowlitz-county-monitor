@@ -33788,8 +33788,8 @@
         "warrantNumber": "2610021808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 10000
       },
       {
         "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
@@ -33799,8 +33799,8 @@
         "warrantNumber": "2610066808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 10000
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -41136,8 +41136,8 @@
     "bondTotal": 76000,
     "charges": [
       {
-        "description": "THEFT OF FIREARM",
-        "offenseDate": "2026-07-18T12:08:52",
+        "description": "ASSAULT-2 WITH DEADLY WEAPON",
+        "offenseDate": "2026-07-16T21:19:46",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610045308",
@@ -41149,17 +41149,6 @@
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-07-16T21:23:07",
-        "arrestingAgency": "LVPD",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2610045308",
-        "disposition": null,
-        "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "ASSAULT-2 WITH DEADLY WEAPON",
-        "offenseDate": "2026-07-16T21:19:46",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610045308",
@@ -41204,6 +41193,17 @@
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-07-16T21:24:49",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610045308",
+        "disposition": null,
+        "billingAgency": "SUPR",
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT OF FIREARM",
+        "offenseDate": "2026-07-18T12:08:52",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610045308",
@@ -42044,10 +42044,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:31:20",
-    "releasedAt": null,
-    "baseline": true
+    "releasedAt": "2026-12-18T09:35:24",
+    "baseline": true,
+    "releaseSource": "detected"
   },
   {
     "id": "40255-20260602094439",
