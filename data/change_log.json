@@ -1,5 +1,19 @@
 [
   {
+    "id": "362736-20261217232908",
+    "inmateNumber": "362736",
+    "name": "BRAVO LOPEZ, MARIO ENRIQUE",
+    "bookedAt": "2026-12-17T23:29:08",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CRPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T00:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "5340-20261217231815",
     "inmateNumber": "5340",
     "name": "PINO, BRANDON DEON",
