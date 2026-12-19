@@ -1,5 +1,19 @@
 [
   {
+    "id": "32887-20261218183732",
+    "inmateNumber": "32887",
+    "name": "SCOTT, LINZI JORDAN",
+    "bookedAt": "2026-12-18T18:37:32",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T19:15:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "29625-20261218173415",
     "inmateNumber": "29625",
     "name": "WARD, KATHERINE MAE",
