@@ -1245,10 +1245,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T16:43:48",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-19T08:15:26",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "69239-20261216155334",
@@ -1391,10 +1392,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T14:35:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-19T08:15:26",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "14229-20261216024151",
