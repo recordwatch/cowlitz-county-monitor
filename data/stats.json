@@ -1,0 +1,482 @@
+{
+  "generatedAt": "2026-12-19T03:35:27",
+  "monitoringSince": "2026-10-10T15:31:20",
+  "totals": {
+    "bookingsTracked": 1109,
+    "bookingsObserved": 943,
+    "releasesObserved": 947,
+    "inCustody": 162,
+    "uniquePeople": 967
+  },
+  "bookingsByDay": [
+    {
+      "date": "2026-11-20",
+      "booked": 21,
+      "released": 20
+    },
+    {
+      "date": "2026-11-21",
+      "booked": 20,
+      "released": 8
+    },
+    {
+      "date": "2026-11-22",
+      "booked": 12,
+      "released": 5
+    },
+    {
+      "date": "2026-11-23",
+      "booked": 11,
+      "released": 19
+    },
+    {
+      "date": "2026-11-24",
+      "booked": 15,
+      "released": 9
+    },
+    {
+      "date": "2026-11-25",
+      "booked": 6,
+      "released": 12
+    },
+    {
+      "date": "2026-11-26",
+      "booked": 10,
+      "released": 10
+    },
+    {
+      "date": "2026-11-27",
+      "booked": 8,
+      "released": 11
+    },
+    {
+      "date": "2026-11-28",
+      "booked": 16,
+      "released": 4
+    },
+    {
+      "date": "2026-11-29",
+      "booked": 15,
+      "released": 11
+    },
+    {
+      "date": "2026-11-30",
+      "booked": 13,
+      "released": 21
+    },
+    {
+      "date": "2026-12-01",
+      "booked": 16,
+      "released": 10
+    },
+    {
+      "date": "2026-12-02",
+      "booked": 13,
+      "released": 13
+    },
+    {
+      "date": "2026-12-03",
+      "booked": 21,
+      "released": 19
+    },
+    {
+      "date": "2026-12-04",
+      "booked": 8,
+      "released": 21
+    },
+    {
+      "date": "2026-12-05",
+      "booked": 16,
+      "released": 9
+    },
+    {
+      "date": "2026-12-06",
+      "booked": 10,
+      "released": 7
+    },
+    {
+      "date": "2026-12-07",
+      "booked": 17,
+      "released": 24
+    },
+    {
+      "date": "2026-12-08",
+      "booked": 17,
+      "released": 13
+    },
+    {
+      "date": "2026-12-09",
+      "booked": 4,
+      "released": 16
+    },
+    {
+      "date": "2026-12-10",
+      "booked": 20,
+      "released": 10
+    },
+    {
+      "date": "2026-12-11",
+      "booked": 12,
+      "released": 23
+    },
+    {
+      "date": "2026-12-12",
+      "booked": 11,
+      "released": 8
+    },
+    {
+      "date": "2026-12-13",
+      "booked": 8,
+      "released": 4
+    },
+    {
+      "date": "2026-12-14",
+      "booked": 14,
+      "released": 23
+    },
+    {
+      "date": "2026-12-15",
+      "booked": 22,
+      "released": 15
+    },
+    {
+      "date": "2026-12-16",
+      "booked": 10,
+      "released": 17
+    },
+    {
+      "date": "2026-12-17",
+      "booked": 14,
+      "released": 8
+    },
+    {
+      "date": "2026-12-18",
+      "booked": 13,
+      "released": 23
+    },
+    {
+      "date": "2026-12-19",
+      "booked": 1,
+      "released": 0
+    }
+  ],
+  "topCharges": [
+    {
+      "name": "CONTROLLED SUBSTANCE KNOW POSSES",
+      "count": 329,
+      "pct": 13.9
+    },
+    {
+      "name": "DWLS 3RD",
+      "count": 192,
+      "pct": 8.1
+    },
+    {
+      "name": "DUI",
+      "count": 176,
+      "pct": 7.5
+    },
+    {
+      "name": "DOC HOLD",
+      "count": 171,
+      "pct": 7.2
+    },
+    {
+      "name": "THEFT 3RD DEG",
+      "count": 161,
+      "pct": 6.8
+    },
+    {
+      "name": "CONTEMPT OF COURT",
+      "count": 70,
+      "pct": 3
+    },
+    {
+      "name": "OBSTRUCTING PUBLIC SERVANT",
+      "count": 70,
+      "pct": 3
+    },
+    {
+      "name": "PROTECTION ORDER VIOLATION",
+      "count": 64,
+      "pct": 2.7
+    },
+    {
+      "name": "ASSAULT 4 DOMESTIC VIOLENCE",
+      "count": 56,
+      "pct": 2.4
+    },
+    {
+      "name": "OPER VEH W/O IGN INTERLOCK",
+      "count": 54,
+      "pct": 2.3
+    },
+    {
+      "name": "CRIM TRESPASS 2ND",
+      "count": 49,
+      "pct": 2.1
+    },
+    {
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 48,
+      "pct": 2
+    },
+    {
+      "name": "RESISTING ARREST",
+      "count": 42,
+      "pct": 1.8
+    },
+    {
+      "name": "FELONY HARASSMENT",
+      "count": 29,
+      "pct": 1.2
+    },
+    {
+      "name": "CRIM TRESPASS 1ST",
+      "count": 28,
+      "pct": 1.2
+    },
+    {
+      "name": "RECKLESS DRIVING",
+      "count": 28,
+      "pct": 1.2
+    },
+    {
+      "name": "DWLS 2ND",
+      "count": 26,
+      "pct": 1.1
+    },
+    {
+      "name": "POSS W/INTENT",
+      "count": 23,
+      "pct": 1
+    },
+    {
+      "name": "UNLAWFUL CAMPING",
+      "count": 23,
+      "pct": 1
+    },
+    {
+      "name": "THEFT 2ND DEGREE > $750",
+      "count": 22,
+      "pct": 0.9
+    }
+  ],
+  "topAgencies": [
+    {
+      "name": "LVPD",
+      "count": 414,
+      "pct": 37.6,
+      "label": "Longview Police"
+    },
+    {
+      "name": "CCSO",
+      "count": 191,
+      "pct": 17.4,
+      "label": "Cowlitz County Sheriff's Office"
+    },
+    {
+      "name": "KEPD",
+      "count": 150,
+      "pct": 13.6,
+      "label": "Kelso Police"
+    },
+    {
+      "name": "CCCD",
+      "count": 136,
+      "pct": 12.4,
+      "label": "Cowlitz County Corrections"
+    },
+    {
+      "name": "DOC",
+      "count": 77,
+      "pct": 7,
+      "label": "Dept. of Corrections"
+    },
+    {
+      "name": "WSP",
+      "count": 59,
+      "pct": 5.4,
+      "label": "Washington State Patrol"
+    },
+    {
+      "name": "WDPD",
+      "count": 33,
+      "pct": 3,
+      "label": "Woodland Police"
+    },
+    {
+      "name": "CRPD",
+      "count": 21,
+      "pct": 1.9,
+      "label": "Castle Rock Police"
+    },
+    {
+      "name": "KAPD",
+      "count": 11,
+      "pct": 1,
+      "label": "KAPD"
+    },
+    {
+      "name": "DFW",
+      "count": 4,
+      "pct": 0.4,
+      "label": "DFW"
+    }
+  ],
+  "courts": [
+    {
+      "name": "LONGVIEW MUNICIPAL COURT",
+      "count": 739,
+      "pct": 31.3
+    },
+    {
+      "name": "COWLITZ COUNTY SUPERIOR COURT",
+      "count": 632,
+      "pct": 26.8
+    },
+    {
+      "name": "COWLITZ COUNTY DISTRICT COURT",
+      "count": 347,
+      "pct": 14.7
+    },
+    {
+      "name": "KELSO MUNICIPAL COURT",
+      "count": 295,
+      "pct": 12.5
+    },
+    {
+      "name": "DOC COURT",
+      "count": 145,
+      "pct": 6.1
+    },
+    {
+      "name": "WOODLAND MUNICIPAL COURT",
+      "count": 85,
+      "pct": 3.6
+    },
+    {
+      "name": "CASTLE ROCK MUNICIPAL COURT",
+      "count": 34,
+      "pct": 1.4
+    },
+    {
+      "name": "DOC CONTRACT COURT",
+      "count": 18,
+      "pct": 0.8
+    },
+    {
+      "name": "DRUG COURT",
+      "count": 15,
+      "pct": 0.6
+    },
+    {
+      "name": "KALAMA MUNICIPAL COURT",
+      "count": 15,
+      "pct": 0.6
+    },
+    {
+      "name": "OTHER - OUT OF COUNTY",
+      "count": 11,
+      "pct": 0.5
+    },
+    {
+      "name": "MENTAL HEALTH COURT",
+      "count": 11,
+      "pct": 0.5
+    }
+  ],
+  "housingUnits": [
+    {
+      "name": "A",
+      "count": 24,
+      "pct": 14.8
+    },
+    {
+      "name": "B",
+      "count": 21,
+      "pct": 13
+    },
+    {
+      "name": "C",
+      "count": 20,
+      "pct": 12.3
+    },
+    {
+      "name": "D",
+      "count": 12,
+      "pct": 7.4
+    },
+    {
+      "name": "E",
+      "count": 23,
+      "pct": 14.2
+    },
+    {
+      "name": "F",
+      "count": 10,
+      "pct": 6.2
+    },
+    {
+      "name": "G",
+      "count": 29,
+      "pct": 17.9
+    },
+    {
+      "name": "H",
+      "count": 5,
+      "pct": 3.1
+    },
+    {
+      "name": "INTAKE",
+      "count": 6,
+      "pct": 3.7
+    },
+    {
+      "name": "WSH",
+      "count": 12,
+      "pct": 7.4
+    }
+  ],
+  "stay": {
+    "releasedCount": 947,
+    "medianDays": 2,
+    "meanDays": 13.2,
+    "buckets": [
+      {
+        "label": "< 1 day",
+        "count": 326
+      },
+      {
+        "label": "1–3 days",
+        "count": 239
+      },
+      {
+        "label": "3–7 days",
+        "count": 87
+      },
+      {
+        "label": "1–4 weeks",
+        "count": 195
+      },
+      {
+        "label": "1–3 months",
+        "count": 71
+      },
+      {
+        "label": "3+ months",
+        "count": 29
+      }
+    ],
+    "currentMedianDaysHeld": 26.1,
+    "currentLongestDaysHeld": 555.4
+  },
+  "bond": {
+    "withBond": 118,
+    "noBond": 44,
+    "medianBond": 4000,
+    "maxBond": 500000,
+    "totalBond": 3930500
+  },
+  "chargesPerBooking": 2.1
+}
