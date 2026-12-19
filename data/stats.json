@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:35:28",
+  "generatedAt": "2026-12-18T18:55:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1103,
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 174,
+      "count": 175,
       "pct": 7.4
     },
     {
@@ -333,7 +333,7 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 631,
-      "pct": 26.9
+      "pct": 26.8
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 292,
-      "pct": 12.4
+      "count": 293,
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
@@ -477,11 +477,11 @@
     "currentLongestDaysHeld": 555.1
   },
   "bond": {
-    "withBond": 116,
-    "noBond": 45,
+    "withBond": 117,
+    "noBond": 44,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4324500
+    "totalBond": 4325500
   },
   "chargesPerBooking": 2.1
 }
