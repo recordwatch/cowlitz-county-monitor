@@ -1,5 +1,42 @@
 [
   {
+    "id": "33526-20261219003647",
+    "inmateNumber": "33526",
+    "name": "FROWNFELDER, DAVID JORDAN",
+    "bookedAt": "2026-12-19T00:36:47",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "TRIP PERMIT VIOLATION-USAGE",
+        "offenseDate": "2026-12-19T00:44:23",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0321000",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-19T00:43:37",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0321001",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T01:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362767-20261218220311",
     "inmateNumber": "362767",
     "name": "BURNETT, DANIEL DOLLINE",
