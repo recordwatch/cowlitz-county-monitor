@@ -1,5 +1,31 @@
 [
   {
+    "id": "362759-20261218200857",
+    "inmateNumber": "362759",
+    "name": "YANCE, BRYAN JOSEPH",
+    "bookedAt": "2026-12-18T20:08:57",
+    "location": "INTAKE H1",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "offenseDate": "2026-12-18T20:10:51",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01076525",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T20:55:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "32887-20261218183732",
     "inmateNumber": "32887",
     "name": "SCOTT, LINZI JORDAN",
