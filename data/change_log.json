@@ -6,8 +6,31 @@
     "bookedAt": "2026-12-18T18:37:32",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "offenseDate": "2026-12-18T18:55:41",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-18T18:50:03",
+        "arrestingAgency": "LVPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "4A0730671",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-18T19:15:27",
     "releasedAt": null,
@@ -31,7 +54,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -1472,7 +1495,7 @@
     "inmateNumber": "209819",
     "name": "HIXSON, ERIC SCOTT",
     "bookedAt": "2026-12-15T19:44:14",
-    "location": "G-G15",
+    "location": "G-G40",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -13372,7 +13395,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "G-G35",
+    "location": "G-G38",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
