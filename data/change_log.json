@@ -1,5 +1,19 @@
 [
   {
+    "id": "314627-20261219034307",
+    "inmateNumber": "314627",
+    "name": "PHELAN, JOSEPH RYAN",
+    "bookedAt": "2026-12-19T03:43:07",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CRPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T04:15:35",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "33526-20261219003647",
     "inmateNumber": "33526",
     "name": "FROWNFELDER, DAVID JORDAN",
