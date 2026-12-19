@@ -18024,7 +18024,7 @@
     "bookedAt": "2026-11-11T15:15:16",
     "location": "B10",
     "arrestingAgency": "LVPD",
-    "bondTotal": 6500,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "MALICIOUS MISCHIEF-3 PHYSICAL DMAGE",
@@ -18068,7 +18068,7 @@
         "disposition": null,
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -18079,7 +18079,7 @@
         "disposition": null,
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "POSS FIREARM W/ALTERED SER NUM",
