@@ -1,5 +1,19 @@
 [
   {
+    "id": "362766-20261218210129",
+    "inmateNumber": "362766",
+    "name": "CONTI, JACOB LEONARD",
+    "bookedAt": "2026-12-18T21:01:29",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WDPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T21:35:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362759-20261218200857",
     "inmateNumber": "362759",
     "name": "YANCE, BRYAN JOSEPH",
