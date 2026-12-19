@@ -1,5 +1,57 @@
 [
   {
+    "id": "360579-20261219094433",
+    "inmateNumber": "360579",
+    "name": "SPEARS, PAULETTE LYNN",
+    "bookedAt": "2026-12-19T09:44:33",
+    "location": "E20",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-19T09:46:49",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0348168",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T10:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "360719-20261219094344",
+    "inmateNumber": "360719",
+    "name": "HAMAR, ESSY LYN",
+    "bookedAt": "2026-12-19T09:43:44",
+    "location": "E20",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-19T09:51:50",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00885219",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T10:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "314627-20261219034307",
     "inmateNumber": "314627",
     "name": "PHELAN, JOSEPH RYAN",
@@ -3514,7 +3566,7 @@
     "inmateNumber": "170835",
     "name": "COATES, WESLIE ERIC SCOTT",
     "bookedAt": "2026-12-11T11:13:47",
-    "location": "G-G17",
+    "location": "G-G18",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -6974,7 +7026,7 @@
     "inmateNumber": "361606",
     "name": "SPLAINE, JUSTIN TYLOR",
     "bookedAt": "2026-12-03T16:09:03",
-    "location": "G-G08",
+    "location": "G-G45",
     "arrestingAgency": "CCCD",
     "bondTotal": 2500,
     "charges": [
@@ -7174,7 +7226,7 @@
     "inmateNumber": "322078",
     "name": "CLEVELAND, JAMES JAVON",
     "bookedAt": "2026-12-03T13:18:48",
-    "location": "G-G46",
+    "location": "G-G10",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [

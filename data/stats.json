@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T10:15:24",
+  "generatedAt": "2026-12-19T10:35:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1110,
-    "bookingsObserved": 944,
+    "bookingsTracked": 1112,
+    "bookingsObserved": 946,
     "releasesObserved": 953,
-    "inCustody": 157,
-    "uniquePeople": 968
+    "inCustody": 159,
+    "uniquePeople": 970
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 2,
+      "booked": 4,
       "released": 6
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 176,
+      "count": 178,
       "pct": 7.5
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 414,
-      "pct": 37.6,
+      "pct": 37.5,
       "label": "Longview Police"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 136,
-      "pct": 12.4,
+      "count": 138,
+      "pct": 12.5,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "WSP",
       "count": 59,
-      "pct": 5.4,
+      "pct": 5.3,
       "label": "Washington State Patrol"
     },
     {
@@ -333,12 +333,12 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 632,
-      "pct": 26.8
+      "pct": 26.7
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 347,
-      "pct": 14.7
+      "count": 349,
+      "pct": 14.8
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 22,
-      "pct": 14
+      "pct": 13.8
     },
     {
       "name": "B",
       "count": 21,
-      "pct": 13.4
+      "pct": 13.2
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 13.4
+      "pct": 13.2
     },
     {
       "name": "D",
       "count": 12,
-      "pct": 7.6
+      "pct": 7.5
     },
     {
       "name": "E",
-      "count": 21,
-      "pct": 13.4
+      "count": 23,
+      "pct": 14.5
     },
     {
       "name": "F",
@@ -420,12 +420,12 @@
     {
       "name": "G",
       "count": 28,
-      "pct": 17.8
+      "pct": 17.6
     },
     {
       "name": "H",
       "count": 5,
-      "pct": 3.2
+      "pct": 3.1
     },
     {
       "name": "INTAKE",
@@ -435,7 +435,7 @@
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.6
+      "pct": 7.5
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 28.6,
+    "currentMedianDaysHeld": 26.7,
     "currentLongestDaysHeld": 555.7
   },
   "bond": {
     "withBond": 117,
-    "noBond": 40,
+    "noBond": 42,
     "medianBond": 4000,
     "maxBond": 500000,
     "totalBond": 3930500
