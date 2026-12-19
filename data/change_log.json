@@ -1,5 +1,19 @@
 [
   {
+    "id": "29625-20261218173415",
+    "inmateNumber": "29625",
+    "name": "WARD, KATHERINE MAE",
+    "bookedAt": "2026-12-18T17:34:15",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T18:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "33373-20261218171555",
     "inmateNumber": "33373",
     "name": "HENDERSON, CASEY LEE",
@@ -3594,7 +3608,7 @@
     "inmateNumber": "111242",
     "name": "LEWIS, PERRY LEE",
     "bookedAt": "2026-12-10T17:15:23",
-    "location": "A26",
+    "location": "A21",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -16004,7 +16018,7 @@
     "inmateNumber": "151550",
     "name": "CASS, WADE PAUL LEE",
     "bookedAt": "2026-11-16T15:18:55",
-    "location": "C15",
+    "location": "C22",
     "arrestingAgency": "WSP",
     "bondTotal": 40000,
     "charges": [
