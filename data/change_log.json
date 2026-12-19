@@ -1,5 +1,56 @@
 [
   {
+    "id": "362767-20261218220311",
+    "inmateNumber": "362767",
+    "name": "BURNETT, DANIEL DOLLINE",
+    "bookedAt": "2026-12-18T22:03:11",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T22:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "136578-20261218213634",
+    "inmateNumber": "136578",
+    "name": "PETERSON, MATTHEW THOMAS",
+    "bookedAt": "2026-12-18T21:36:34",
+    "location": "INTAKE H1",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-18T21:47:23",
+        "arrestingAgency": "CCSO",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0261135",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-18T21:43:33",
+        "arrestingAgency": "CCSO",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0279047",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T22:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362766-20261218210129",
     "inmateNumber": "362766",
     "name": "CONTI, JACOB LEONARD",

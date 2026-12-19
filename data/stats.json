@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T22:15:26",
+  "generatedAt": "2026-12-18T22:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1106,
-    "bookingsObserved": 940,
+    "bookingsTracked": 1108,
+    "bookingsObserved": 942,
     "releasesObserved": 946,
-    "inCustody": 160,
-    "uniquePeople": 964
+    "inCustody": 162,
+    "uniquePeople": 966
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 11,
+      "booked": 13,
       "released": 22
     }
   ],
@@ -183,7 +183,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 160,
+      "count": 161,
       "pct": 6.8
     },
     {
@@ -232,14 +232,14 @@
       "pct": 1.2
     },
     {
-      "name": "RECKLESS DRIVING",
+      "name": "CRIM TRESPASS 1ST",
       "count": 28,
       "pct": 1.2
     },
     {
-      "name": "CRIM TRESPASS 1ST",
-      "count": 27,
-      "pct": 1.1
+      "name": "RECKLESS DRIVING",
+      "count": 28,
+      "pct": 1.2
     },
     {
       "name": "DWLS 2ND",
@@ -271,14 +271,14 @@
     },
     {
       "name": "CCSO",
-      "count": 190,
-      "pct": 17.3,
+      "count": 191,
+      "pct": 17.4,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 150,
-      "pct": 13.7,
+      "pct": 13.6,
       "label": "Kelso Police"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 58,
-      "pct": 5.3,
+      "count": 59,
+      "pct": 5.4,
       "label": "Washington State Patrol"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 735,
+      "count": 736,
       "pct": 31.2
     },
     {
@@ -342,7 +342,7 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 294,
+      "count": 295,
       "pct": 12.5
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 24,
-      "pct": 15
+      "pct": 14.9
     },
     {
       "name": "B",
       "count": 19,
-      "pct": 11.9
+      "pct": 11.8
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "D",
@@ -410,17 +410,17 @@
     {
       "name": "E",
       "count": 23,
-      "pct": 14.4
+      "pct": 14.3
     },
     {
       "name": "F",
       "count": 10,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "G",
       "count": 29,
-      "pct": 18.1
+      "pct": 18
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.8
+      "count": 7,
+      "pct": 4.3
     },
     {
       "name": "WSH",
@@ -468,15 +468,15 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 27.2,
+    "currentMedianDaysHeld": 25.9,
     "currentLongestDaysHeld": 555.2
   },
   "bond": {
-    "withBond": 116,
-    "noBond": 44,
-    "medianBond": 4500,
+    "withBond": 117,
+    "noBond": 45,
+    "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3925500
+    "totalBond": 3928500
   },
   "chargesPerBooking": 2.1
 }
