@@ -4,7 +4,7 @@
     "inmateNumber": "33526",
     "name": "FROWNFELDER, DAVID JORDAN",
     "bookedAt": "2026-12-19T00:36:47",
-    "location": "1-PENDING BOOKING",
+    "location": "B10",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -18,6 +18,17 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-19T00:45:08",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0321000",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
