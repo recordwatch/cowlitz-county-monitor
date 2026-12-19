@@ -7026,7 +7026,7 @@
     "inmateNumber": "361606",
     "name": "SPLAINE, JUSTIN TYLOR",
     "bookedAt": "2026-12-03T16:09:03",
-    "location": "G-G45",
+    "location": "G-G46",
     "arrestingAgency": "CCCD",
     "bondTotal": 2500,
     "charges": [
@@ -7226,7 +7226,7 @@
     "inmateNumber": "322078",
     "name": "CLEVELAND, JAMES JAVON",
     "bookedAt": "2026-12-03T13:18:48",
-    "location": "G-G10",
+    "location": "G-G08",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -16836,7 +16836,7 @@
     "inmateNumber": "302487",
     "name": "TAKEMASA, KN",
     "bookedAt": "2026-11-15T19:06:18",
-    "location": "B15",
+    "location": "B13",
     "arrestingAgency": "KEPD",
     "bondTotal": 125000,
     "charges": [
