@@ -4,7 +4,7 @@
     "inmateNumber": "29625",
     "name": "WARD, KATHERINE MAE",
     "bookedAt": "2026-12-18T17:34:15",
-    "location": "1-PENDING BOOKING",
+    "location": "GROUP",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [],
@@ -192,7 +192,7 @@
     "inmateNumber": "111210",
     "name": "MAZZA, CODY BRIAN",
     "bookedAt": "2026-12-18T03:51:21",
-    "location": "F10",
+    "location": "A14",
     "arrestingAgency": "KEPD",
     "bondTotal": 7000,
     "charges": [
@@ -7434,7 +7434,7 @@
     "inmateNumber": "18883",
     "name": "WRIGHT, CASEY ALLAN",
     "bookedAt": "2026-12-02T10:48:58",
-    "location": "B22",
+    "location": "F10",
     "arrestingAgency": "CCSO",
     "bondTotal": 23000,
     "charges": [
