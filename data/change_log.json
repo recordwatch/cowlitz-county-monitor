@@ -4,10 +4,22 @@
     "inmateNumber": "314627",
     "name": "PHELAN, JOSEPH RYAN",
     "bookedAt": "2026-12-19T03:43:07",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "CRPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "MAKE FALSE STATEMENT",
+        "offenseDate": "2026-12-19T03:49:18",
+        "arrestingAgency": "CRPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "4A0928210",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-19T04:15:35",
     "releasedAt": null,
