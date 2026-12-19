@@ -4,10 +4,22 @@
     "inmateNumber": "362766",
     "name": "CONTI, JACOB LEONARD",
     "bookedAt": "2026-12-18T21:01:29",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "WDPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-18T21:17:20",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0374124",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-18T21:35:19",
     "releasedAt": null,
@@ -34,10 +46,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T20:55:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-18T21:55:20",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "32887-20261218183732",
