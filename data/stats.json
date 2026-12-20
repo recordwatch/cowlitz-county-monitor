@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:35:22",
+  "generatedAt": "2026-12-20T12:55:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1123,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 331,
+      "count": 332,
       "pct": 13.9
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 171,
+      "count": 172,
       "pct": 7.2
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 742,
-      "pct": 31.1
+      "pct": 31
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -342,12 +342,12 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 301,
+      "count": 302,
       "pct": 12.6
     },
     {
       "name": "DOC COURT",
-      "count": 145,
+      "count": 146,
       "pct": 6.1
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 556.8
   },
   "bond": {
-    "withBond": 122,
-    "noBond": 42,
+    "withBond": 123,
+    "noBond": 41,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3951500
+    "totalBond": 3954500
   },
   "chargesPerBooking": 2.1
 }
