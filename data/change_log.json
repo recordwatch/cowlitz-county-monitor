@@ -1,5 +1,19 @@
 [
   {
+    "id": "25294-20261220102956",
+    "inmateNumber": "25294",
+    "name": "FISHER, DANIEL JAMES",
+    "bookedAt": "2026-12-20T10:29:56",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T11:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "574-20261220101401",
     "inmateNumber": "574",
     "name": "MCKINNEY, JAMES ROBERT",
@@ -119,10 +133,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T07:47:27",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-20T11:15:26",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "305365-20261220010843",
@@ -209,7 +224,7 @@
     "bondTotal": 1000,
     "charges": [
       {
-        "description": "ASSAULT 4TH DEGREE",
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-12-19T21:47:08",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
@@ -238,7 +253,7 @@
         "description": "CRIMINAL IMPERSONATE 1",
         "offenseDate": "2026-12-19T22:17:20",
         "arrestingAgency": "LVPD",
-        "court": "OTHER - OUT OF COUNTY",
+        "court": "CLARK COUNTY SUPERIOR COURT",
         "warrantNumber": "20261028406",
         "disposition": null,
         "billingAgency": null,
@@ -249,7 +264,7 @@
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-12-19T22:22:08",
         "arrestingAgency": "LVPD",
-        "court": "OTHER - OUT OF COUNTY",
+        "court": "CLARK COUNTY SUPERIOR COURT",
         "warrantNumber": "202610284806",
         "disposition": null,
         "billingAgency": null,
@@ -260,7 +275,7 @@
         "description": "RETAIL THEFT W/ CIRCUMSTANCES",
         "offenseDate": "2026-12-19T22:20:39",
         "arrestingAgency": "LVPD",
-        "court": "OTHER - OUT OF COUNTY",
+        "court": "CLARK COUNTY SUPERIOR COURT",
         "warrantNumber": "202610284806",
         "disposition": null,
         "billingAgency": null,
@@ -395,7 +410,7 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0348168",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null

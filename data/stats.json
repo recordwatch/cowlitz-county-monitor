@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T10:55:23",
+  "generatedAt": "2026-12-20T11:15:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1122,
-    "bookingsObserved": 956,
-    "releasesObserved": 958,
+    "bookingsTracked": 1123,
+    "bookingsObserved": 957,
+    "releasesObserved": 959,
     "inCustody": 164,
     "uniquePeople": 978
   },
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-20",
-      "booked": 5,
-      "released": 5
+      "booked": 6,
+      "released": 6
     }
   ],
   "topCharges": [
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 57,
+      "count": 58,
       "pct": 2.4
     },
     {
@@ -212,14 +212,14 @@
       "pct": 2.3
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "CRIM TRESPASS 2ND",
       "count": 49,
       "pct": 2.1
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 49,
-      "pct": 2.1
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 48,
+      "pct": 2
     },
     {
       "name": "RESISTING ARREST",
@@ -277,7 +277,7 @@
     },
     {
       "name": "KEPD",
-      "count": 151,
+      "count": 152,
       "pct": 13.6,
       "label": "Kelso Police"
     },
@@ -377,8 +377,8 @@
     },
     {
       "name": "OTHER - OUT OF COUNTY",
-      "count": 14,
-      "pct": 0.6
+      "count": 11,
+      "pct": 0.5
     },
     {
       "name": "MENTAL HEALTH COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 23,
-      "pct": 14.3
+      "pct": 14.4
     },
     {
       "name": "B",
       "count": 22,
-      "pct": 13.7
+      "pct": 13.8
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 11.8
+      "pct": 11.9
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 23,
-      "pct": 14.3
+      "pct": 14.4
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 28,
-      "pct": 17.4
+      "pct": 17.5
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 7,
-      "pct": 4.3
+      "count": 6,
+      "pct": 3.8
     },
     {
       "name": "WSH",
@@ -439,13 +439,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 958,
+    "releasedCount": 959,
     "medianDays": 2,
     "meanDays": 13.3,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 327
+        "count": 328
       },
       {
         "label": "1–3 days",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 556.8
   },
   "bond": {
-    "withBond": 122,
-    "noBond": 42,
+    "withBond": 121,
+    "noBond": 43,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3949500
+    "totalBond": 3948500
   },
   "chargesPerBooking": 2.1
 }
