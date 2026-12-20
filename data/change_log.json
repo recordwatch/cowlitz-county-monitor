@@ -1,5 +1,31 @@
 [
   {
+    "id": "330171-20261220071345",
+    "inmateNumber": "330171",
+    "name": "HERNANDEZ CASTANEDA, LUIS FERNANDO",
+    "bookedAt": "2026-12-20T07:13:45",
+    "location": "INTAKE H8",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-20T07:18:56",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447784",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T07:47:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "305365-20261220010843",
     "inmateNumber": "305365",
     "name": "GOMEZ BRACKEN, LUIS FERNANDO",

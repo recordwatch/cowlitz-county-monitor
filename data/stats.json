@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T07:15:26",
+  "generatedAt": "2026-12-20T07:47:27",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1118,
-    "bookingsObserved": 952,
+    "bookingsTracked": 1119,
+    "bookingsObserved": 953,
     "releasesObserved": 955,
-    "inCustody": 163,
-    "uniquePeople": 976
+    "inCustody": 164,
+    "uniquePeople": 977
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-20",
-      "booked": 1,
+      "booked": 2,
       "released": 2
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI",
-      "count": 179,
-      "pct": 7.5
+      "count": 180,
+      "pct": 7.6
     },
     {
       "name": "DOC HOLD",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 416,
-      "pct": 37.5,
+      "count": 417,
+      "pct": 37.6,
       "label": "Longview Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 739,
+      "count": 740,
       "pct": 31.1
     },
     {
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 23,
-      "pct": 14.1
+      "pct": 14
     },
     {
       "name": "B",
       "count": 22,
-      "pct": 13.5
+      "pct": 13.4
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "D",
       "count": 13,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "E",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "F",
@@ -420,22 +420,22 @@
     {
       "name": "G",
       "count": 28,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "H",
       "count": 5,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.7
+      "count": 7,
+      "pct": 4.3
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.4
+      "pct": 7.3
     }
   ],
   "stay": {
@@ -468,15 +468,15 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 26.8,
+    "currentMedianDaysHeld": 26.3,
     "currentLongestDaysHeld": 556.6
   },
   "bond": {
-    "withBond": 121,
+    "withBond": 122,
     "noBond": 42,
     "medianBond": 4000,
     "maxBond": 500000,
-    "totalBond": 3948500
+    "totalBond": 3949500
   },
   "chargesPerBooking": 2.1
 }
