@@ -1,5 +1,19 @@
 [
   {
+    "id": "325761-20261220093333",
+    "inmateNumber": "325761",
+    "name": "JOHNSON, LASHAUN DENISE",
+    "bookedAt": "2026-12-20T09:33:33",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T10:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "330171-20261220071345",
     "inmateNumber": "330171",
     "name": "HERNANDEZ CASTANEDA, LUIS FERNANDO",
