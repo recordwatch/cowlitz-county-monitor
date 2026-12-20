@@ -1168,7 +1168,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 4000
+        "bondAmount": null
       },
       {
         "description": "THEFT 3RD DEG",
@@ -1223,7 +1223,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -43792,7 +43792,7 @@
     "inmateNumber": "207948",
     "name": "RUDD, TAMARA LYNN",
     "bookedAt": "2025-12-26T14:24:43",
-    "location": "H-H10",
+    "location": "E24",
     "arrestingAgency": "LVPD",
     "bondTotal": 200000,
     "charges": [
