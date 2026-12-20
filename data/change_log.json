@@ -1,5 +1,56 @@
 [
   {
+    "id": "574-20261220101401",
+    "inmateNumber": "574",
+    "name": "MCKINNEY, JAMES ROBERT",
+    "bookedAt": "2026-12-20T10:14:01",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-20T10:22:20",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0427155",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-20T10:23:14",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0427155",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T10:55:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "27096-20261220100625",
+    "inmateNumber": "27096",
+    "name": "CURTIS, CRYSTAL NICOLE",
+    "bookedAt": "2026-12-20T10:06:25",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T10:55:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "325761-20261220093333",
     "inmateNumber": "325761",
     "name": "JOHNSON, LASHAUN DENISE",
