@@ -702,7 +702,7 @@
     "inmateNumber": "362787",
     "name": "VILLALOBOS, VICTOR MANUEL",
     "bookedAt": "2026-12-19T20:50:59",
-    "location": "D12",
+    "location": "D14",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -39334,7 +39334,7 @@
         "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 75000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
