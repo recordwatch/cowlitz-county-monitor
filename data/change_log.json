@@ -19,9 +19,32 @@
     "name": "REID, KEVIN PAUL",
     "bookedAt": "2026-12-21T11:00:24",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-21T11:39:40",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610010208",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-21T11:29:48",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610063308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-21T11:55:24",
     "releasedAt": null,
@@ -1654,7 +1677,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0715790",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -1665,7 +1688,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0715790",
         "disposition": "Dismissed",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -1676,7 +1699,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0715790",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -1702,7 +1725,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5a0549011",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -1713,7 +1736,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279310",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -1788,7 +1811,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0712353",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -1799,7 +1822,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0280787",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -1810,7 +1833,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0291407",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "None",
         "bondAmount": null
       },
@@ -1821,7 +1844,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0291408",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": null,
         "bondAmount": null
       }
@@ -1847,7 +1870,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0225603",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -1858,7 +1881,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0325762",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -1971,7 +1994,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0405445",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -3718,7 +3741,7 @@
     "inmateNumber": "29193",
     "name": "CARD, SHON ALLEN",
     "bookedAt": "2026-12-12T23:14:34",
-    "location": "A15",
+    "location": "C26",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
