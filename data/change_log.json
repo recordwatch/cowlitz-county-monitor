@@ -1,5 +1,33 @@
 [
   {
+    "id": "82745-20261220181734",
+    "inmateNumber": "82745",
+    "name": "JOHNSON, KARRIE LEIGH",
+    "bookedAt": "2026-12-20T18:17:34",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T18:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "49470-20261220181619",
+    "inmateNumber": "49470",
+    "name": "MACKEY, DANIEL JOSEPH",
+    "bookedAt": "2026-12-20T18:16:19",
+    "location": "INTAKE H6",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T18:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "108582-20261220152641",
     "inmateNumber": "108582",
     "name": "HOMER, KADIN XANTHUS",
