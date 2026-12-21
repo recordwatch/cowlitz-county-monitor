@@ -1,5 +1,31 @@
 [
   {
+    "id": "178108-20261221102417",
+    "inmateNumber": "178108",
+    "name": "PALMER, JASON CHARLES",
+    "bookedAt": "2026-12-21T10:24:17",
+    "location": "A11",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT CHILD 3RD DEGREE",
+        "offenseDate": "2026-12-21T10:26:55",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610058708",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T11:15:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362805-20261220214854",
     "inmateNumber": "362805",
     "name": "TUELL, JEREMY RICHARD",
@@ -195,10 +221,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0413771",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -3251,7 +3277,7 @@
     "inmateNumber": "214271",
     "name": "WILSON, STEPHANIE ANN",
     "bookedAt": "2026-12-14T04:55:28",
-    "location": "E14",
+    "location": "H-H04",
     "arrestingAgency": "WDPD",
     "bondTotal": 1000,
     "charges": [
@@ -7658,6 +7684,28 @@
     "arrestingAgency": "CCCD",
     "bondTotal": 2500,
     "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-21T10:31:50",
+        "arrestingAgency": "CCCD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0097314",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-21T10:31:50",
+        "arrestingAgency": "CCCD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0097314",
+        "disposition": "Guilty",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
       {
         "description": "PROTECTION ORDER VIOLATION",
         "offenseDate": "2026-12-08T09:50:30",
