@@ -1,5 +1,75 @@
 [
   {
+    "id": "362805-20261220214854",
+    "inmateNumber": "362805",
+    "name": "TUELL, JEREMY RICHARD",
+    "bookedAt": "2026-12-20T21:48:54",
+    "location": "INTAKE H1",
+    "arrestingAgency": "KAPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-20T22:01:20",
+        "arrestingAgency": "KAPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "BURGLARY 2ND",
+        "offenseDate": "2026-12-20T22:02:33",
+        "arrestingAgency": "KAPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "HARASSMENT DV",
+        "offenseDate": "2026-12-20T22:03:33",
+        "arrestingAgency": "KAPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "MAL MISCH 3RD > $50",
+        "offenseDate": "2026-12-20T22:03:03",
+        "arrestingAgency": "KAPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "STALKING",
+        "offenseDate": "2026-12-20T22:02:03",
+        "arrestingAgency": "KAPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T22:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "82745-20261220181734",
     "inmateNumber": "82745",
     "name": "JOHNSON, KARRIE LEIGH",
