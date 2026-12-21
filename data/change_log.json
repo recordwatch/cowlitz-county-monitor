@@ -526,10 +526,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T10:15:25",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-21T15:55:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "330171-20261220071345",
@@ -4002,9 +4003,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T19:55:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-21T15:55:23",
     "baseline": false,
     "releaseReversals": [
       {
@@ -4012,7 +4013,8 @@
         "releaseSource": "detected",
         "reversedAt": "2026-12-12T20:55:18"
       }
-    ]
+    ],
+    "releaseSource": "detected"
   },
   {
     "id": "40311-20261212172844",
@@ -12385,13 +12387,13 @@
     "name": "PORTER, KENTON DAVID",
     "bookedAt": "2026-11-23T12:50:28",
     "location": "G-G14",
-    "arrestingAgency": "WDPD",
-    "bondTotal": 1000,
+    "arrestingAgency": "CCCD",
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "ATTEMPT TO ELUDE",
         "offenseDate": "2026-11-23T13:26:50",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076108",
         "disposition": "Guilty",
@@ -12402,7 +12404,7 @@
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-11-23T13:29:49",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076108",
         "disposition": "Dismissed",
@@ -12413,7 +12415,7 @@
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-11-23T13:29:04",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076108",
         "disposition": "Dismissed",
@@ -12424,7 +12426,7 @@
       {
         "description": "POSSESSION OF STOLEN VEHICLE",
         "offenseDate": "2026-11-23T13:28:23",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076108",
         "disposition": "Guilty",
@@ -12433,9 +12435,20 @@
         "bondAmount": null
       },
       {
+        "description": "POSSESSION OF STOLEN VEHICLE",
+        "offenseDate": "2026-12-21T15:19:33",
+        "arrestingAgency": "CCCD",
+        "court": "OTHER - OUT OF COUNTY",
+        "warrantNumber": "2610253106",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 5000
+      },
+      {
         "description": "ANTIHARASSMENT PROTECTION ORDER VIO",
         "offenseDate": "2026-11-23T14:02:48",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "5A0080070",
         "disposition": null,
@@ -12446,7 +12459,7 @@
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-11-23T14:06:24",
-        "arrestingAgency": "WDPD",
+        "arrestingAgency": "CCCD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "5A0631601",
         "disposition": null,
@@ -35060,8 +35073,8 @@
         "warrantNumber": "2610021808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 10000
       },
       {
         "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
@@ -35071,8 +35084,8 @@
         "warrantNumber": "2610066808",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 10000
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -39337,6 +39350,17 @@
     "arrestingAgency": "LVPD",
     "bondTotal": 75000,
     "charges": [
+      {
+        "description": "ASSAULT CHILD 2ND",
+        "offenseDate": "2026-12-21T15:22:29",
+        "arrestingAgency": "LVPD",
+        "court": "OTHER - OUT OF COUNTY",
+        "warrantNumber": "251035681",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
       {
         "description": "ASSAULT 3RD",
         "offenseDate": "2026-09-22T01:00:48",
