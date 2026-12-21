@@ -155,7 +155,11 @@ async function run() {
         // county corrected the booking we already have. A time after our last
         // run means they were released and booked again in between, so that
         // falls through to a new booking (and the old one is released below).
-        console.log(`  BOOKING TIME CORRECTED: ${inmate.inmateNumber} ${open.bookedAt} -> ${inmate.bookedAt}`);
+        // Log only a real change: a corrected booking keeps its original id, so
+        // it comes through here every run with the time it already has.
+        if (open.bookedAt !== inmate.bookedAt) {
+          console.log(`  BOOKING TIME CORRECTED: ${inmate.inmateNumber} ${open.bookedAt} -> ${inmate.bookedAt}`);
+        }
         open.bookedAt = inmate.bookedAt;
         existing = open;
       }
