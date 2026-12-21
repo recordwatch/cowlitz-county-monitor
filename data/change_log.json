@@ -548,7 +548,7 @@
     "bookedAt": "2026-12-19T19:57:39",
     "location": "E14",
     "arrestingAgency": "CCSO",
-    "bondTotal": 5000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
@@ -556,10 +556,10 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0228367",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       },
       {
         "description": "MINOR POSS AND/OR CONSUMPTION LIQUOR",
@@ -567,7 +567,7 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0228367",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -578,7 +578,7 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0228367",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
