@@ -69,7 +69,7 @@
     "inmateNumber": "321353",
     "name": "MIGUEL GONZALEZ, PEDRO ANDRES",
     "bookedAt": "2026-12-21T10:44:23",
-    "location": "INTAKE H8",
+    "location": "A11",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -1238,7 +1238,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0438766",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 7000
       },
@@ -1249,7 +1249,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0438766",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -1260,7 +1260,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0438766",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -1271,7 +1271,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0438766",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -4310,7 +4310,7 @@
     "inmateNumber": "170835",
     "name": "COATES, WESLIE ERIC SCOTT",
     "bookedAt": "2026-12-11T11:13:47",
-    "location": "G-G18",
+    "location": "G-G47",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
