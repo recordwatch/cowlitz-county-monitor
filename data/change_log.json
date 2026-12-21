@@ -981,7 +981,7 @@
         "description": "DOC HOLD",
         "offenseDate": "2026-12-18T10:35:43",
         "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "court": "DOC COURT",
         "warrantNumber": "2510021708",
         "disposition": null,
         "billingAgency": null,
@@ -14518,7 +14518,7 @@
     "inmateNumber": "75303",
     "name": "MINOR, ALICIA LEANNE",
     "bookedAt": "2026-11-19T23:49:02",
-    "location": "D15",
+    "location": "WSH",
     "arrestingAgency": "CCSO",
     "bondTotal": 1000,
     "charges": [
