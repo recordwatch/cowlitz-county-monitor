@@ -1,13 +1,62 @@
 [
   {
+    "id": "157598-20261221134125",
+    "inmateNumber": "157598",
+    "name": "SHULER, TREVOR LEE",
+    "bookedAt": "2026-12-21T13:41:25",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-21T13:43:35",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T14:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "39576-20261221114512",
     "inmateNumber": "39576",
     "name": "KILLITZ, JULIE MICHELLE",
     "bookedAt": "2026-12-21T11:45:12",
     "location": "INTAKE H2",
-    "arrestingAgency": null,
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2026-12-21T13:27:03",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-21T13:30:13",
+        "arrestingAgency": "LVPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2410084608",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-21T12:35:23",
     "releasedAt": null,
@@ -18,7 +67,7 @@
     "inmateNumber": "315691",
     "name": "HARRIS, BLAKE STEWART",
     "bookedAt": "2026-12-21T11:13:35",
-    "location": "1-PENDING BOOKING",
+    "location": "B10",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -45,13 +94,13 @@
     "name": "REID, KEVIN PAUL",
     "bookedAt": "2026-12-21T11:00:24",
     "location": "B10",
-    "arrestingAgency": "CCCD",
+    "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-12-21T11:39:40",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610010208",
         "disposition": null,
@@ -62,7 +111,7 @@
       {
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-12-21T11:29:48",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610063308",
         "disposition": null,
@@ -437,7 +486,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610079708",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -448,7 +497,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610079708",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -459,7 +508,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610079708",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -1007,7 +1056,7 @@
     "bookedAt": "2026-12-18T18:37:32",
     "location": "E14",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 4500,
     "charges": [
       {
         "description": "FUGITIVE FRM JUSTICE",
@@ -1017,8 +1066,8 @@
         "warrantNumber": "2610079508",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 3500
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -3326,7 +3375,7 @@
     "bookedAt": "2026-12-14T13:16:52",
     "location": "F11",
     "arrestingAgency": "LVPD",
-    "bondTotal": 2500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "BURGLARY 2ND",
@@ -3337,7 +3386,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 2500
+        "bondAmount": 1000
       },
       {
         "description": "THEFT 3RD DEG",
@@ -3923,10 +3972,10 @@
         "arrestingAgency": null,
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610073808",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "CRIMINAL IMPERSONATE 1",
