@@ -1,5 +1,31 @@
 [
   {
+    "id": "321353-20261221104423",
+    "inmateNumber": "321353",
+    "name": "MIGUEL GONZALEZ, PEDRO ANDRES",
+    "bookedAt": "2026-12-21T10:44:23",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-21T10:45:01",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2510052708",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T11:35:36",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "178108-20261221102417",
     "inmateNumber": "178108",
     "name": "PALMER, JASON CHARLES",
