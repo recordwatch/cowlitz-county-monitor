@@ -281,10 +281,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T16:15:25",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-21T13:15:32",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "25294-20261220102956",
@@ -355,10 +356,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T10:55:23",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-21T13:15:32",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "27096-20261220100625",
@@ -734,10 +736,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T04:35:24",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-21T13:15:32",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "360579-20261219094433",
@@ -951,10 +954,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T21:35:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-21T13:15:32",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "362759-20261218200857",
@@ -2982,10 +2986,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T08:55:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-21T13:15:32",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "15798-20261215021603",
