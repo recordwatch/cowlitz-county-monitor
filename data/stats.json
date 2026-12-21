@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:35:22",
+  "generatedAt": "2026-12-21T13:55:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1132,
@@ -188,8 +188,8 @@
     },
     {
       "name": "CONTEMPT OF COURT",
-      "count": 73,
-      "pct": 3
+      "count": 74,
+      "pct": 3.1
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 421,
-      "pct": 37.6,
+      "pct": 37.5,
       "label": "Longview Police"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 140,
-      "pct": 12.5,
+      "count": 141,
+      "pct": 12.6,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 644,
+      "count": 645,
       "pct": 26.8
     },
     {
@@ -348,7 +348,7 @@
     {
       "name": "DOC COURT",
       "count": 148,
-      "pct": 6.2
+      "pct": 6.1
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 557.9
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 43,
-    "medianBond": 4000,
+    "withBond": 118,
+    "noBond": 42,
+    "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 3900750
+    "totalBond": 3931250
   },
   "chargesPerBooking": 2.1
 }
