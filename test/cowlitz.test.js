@@ -233,3 +233,23 @@ test('label: reappearance keeps the label in releaseReversals and drops it from 
   assert.ok(!('releaseSource' in e));
   assert.equal(e.releaseReversals[0].releaseSource, 'detected');
 });
+
+// ── Booking-time corrections: log only when the time really changes ─────────
+
+test('corrected booking listed again with its corrected time: no CORRECTED line, no new row', () => {
+  // id keeps the original 20:15 time; bookedAt was already corrected to 18:00.
+  const seed = log => { log[0].bookedAt = '2026-12-03T18:00:00'; };
+  const r = scrapeWith(3, page([{ ...person(1), booked: '2026-12-03 18:00:00' }, person(2), person(3)]), {}, seed);
+  assert.equal(r.code, 0, r.out);
+  assert.doesNotMatch(r.out, /BOOKING TIME CORRECTED/);
+  assert.equal(r.rows, 3);
+  assert.equal(r.after.find(e => e.inmateNumber === '100001').bookedAt, '2026-12-03T18:00:00');
+});
+
+test('a real correction to an earlier time is still logged and applied in place', () => {
+  const r = scrapeWith(3, page([{ ...person(1), booked: '2026-12-03 17:00:00' }, person(2), person(3)]));
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /BOOKING TIME CORRECTED: 100001 2026-12-03T20:15:00 -> 2026-12-03T17:00:00/);
+  assert.equal(r.rows, 3);
+  assert.equal(r.released, 0);
+});
