@@ -35,8 +35,8 @@ confirmed, noting the date and evidence.
 
 ## What it is
 A public jail roster monitor for Cowlitz County, WA, modeled on the Kitsap
-monitor (`recordwatch/ksco-scraper`). Scrapes the Corrections Dept. roster every
-30 minutes, tracks bookings and releases, and serves a static site.
+monitor (`recordwatch/ksco-scraper`). Scrapes the Corrections Dept. roster about every
+20 minutes, tracks bookings and releases, and serves a static site.
 
 ## Source
 https://apps.co.cowlitz.wa.us/CCCD/custody/default/Index.html — one static HTML
@@ -62,7 +62,7 @@ and cell; each inmate's profile and charges sit in a hidden modal
   false release plus a duplicate; the two cases are merged by
   `repairCorrectedBookings()` in `scrape.js`.
 - No release feed exists. `releasedAt` = the scrape where the person first
-  went missing, so it's accurate to ~30 min (one run interval). Every
+  went missing, so it's accurate to ~20 min (one run interval). Every
   release is labeled `releaseSource: 'detected'` (added 2026-12-09; the 804
   releases before that were labeled by `labelDetectedReleases()` in
   `scrape.js`, which only acts while an unlabeled release exists).
@@ -101,8 +101,8 @@ and cell; each inmate's profile and charges sit in a hidden modal
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
   measured gaps were 3–9 hours (median ~5.5 h), not 30 minutes.
-- The real trigger is an external **cron-job.org** job that POSTs every 30
-  minutes to
+- The real trigger is an external **cron-job.org** job that POSTs about
+  every 20 minutes (measured 2026-12-21: median gap 20 min over the last 100 runs) to
   `https://api.github.com/repos/recordwatch/cowlitz-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`. The workflow's own `schedule:` stays as a backup.
 - It authenticates with a fine-grained GitHub token (Actions: read & write on
