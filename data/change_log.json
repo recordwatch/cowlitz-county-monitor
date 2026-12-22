@@ -177,10 +177,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T22:35:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T14:55:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "71297-20261221205050",
@@ -1734,10 +1735,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T06:35:23",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T14:55:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "34157-20261218040300",
@@ -4820,7 +4822,7 @@
         "arrestingAgency": "LVPD",
         "court": "DOC COURT",
         "warrantNumber": "2410001135",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -5208,7 +5210,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "011008878",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -5703,7 +5705,7 @@
         "arrestingAgency": "LVPD",
         "court": "DOC COURT",
         "warrantNumber": "2310044008",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
