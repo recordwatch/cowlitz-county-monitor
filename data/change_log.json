@@ -551,7 +551,7 @@
     "inmateNumber": "49470",
     "name": "MACKEY, DANIEL JOSEPH",
     "bookedAt": "2026-12-20T18:16:19",
-    "location": "INTAKE H6",
+    "location": "INTAKE H7",
     "arrestingAgency": "KEPD",
     "bondTotal": 5000,
     "charges": [
@@ -1353,7 +1353,7 @@
     "bookedAt": "2026-12-18T18:37:32",
     "location": "E14",
     "arrestingAgency": "LVPD",
-    "bondTotal": 4500,
+    "bondTotal": 31000,
     "charges": [
       {
         "description": "FUGITIVE FRM JUSTICE",
@@ -1364,7 +1364,7 @@
         "disposition": null,
         "billingAgency": "SUPR",
         "bondType": "Secured",
-        "bondAmount": 3500
+        "bondAmount": 30000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
