@@ -17612,10 +17612,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-16T04:55:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-21T17:55:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "361872-20261116014807",
