@@ -4,20 +4,20 @@
     "inmateNumber": "198455",
     "name": "LUMSDEN, TRISTIAN MALACHI",
     "bookedAt": "2026-12-22T14:51:26",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-12-22T14:54:39",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": null,
+        "warrantNumber": "6A0447704",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -30,16 +30,27 @@
     "inmateNumber": "3550",
     "name": "DANIELS, JEFFREY RUSSELL",
     "bookedAt": "2026-12-22T14:50:00",
-    "location": "INTAKE H1",
-    "arrestingAgency": "DOC",
+    "location": "INTAKE H6",
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
       {
         "description": "DOC HOLD",
         "offenseDate": "2026-12-22T14:52:28",
-        "arrestingAgency": "DOC",
+        "arrestingAgency": "LVPD",
         "court": "DOC COURT",
         "warrantNumber": "2010028908",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-22T15:15:19",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0372921",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
@@ -3908,7 +3919,7 @@
     "inmateNumber": "362630",
     "name": "FUGE, BRIAN SCOTT",
     "bookedAt": "2026-12-14T13:16:52",
-    "location": "F11",
+    "location": "A12",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [

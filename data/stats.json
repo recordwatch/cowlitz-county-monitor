@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:35:39",
+  "generatedAt": "2026-12-22T15:55:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1148,
@@ -203,8 +203,8 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 59,
-      "pct": 2.4
+      "count": 60,
+      "pct": 2.5
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 424,
-      "pct": 37.2,
+      "count": 425,
+      "pct": 37.3,
       "label": "Longview Police"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 82,
-      "pct": 7.2,
+      "count": 81,
+      "pct": 7.1,
       "label": "Dept. of Corrections"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 754,
+      "count": 755,
       "pct": 30.9
     },
     {
@@ -338,7 +338,7 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 360,
-      "pct": 14.8
+      "pct": 14.7
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -389,18 +389,18 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 24,
-      "pct": 15.4
+      "count": 25,
+      "pct": 15.9
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 12.2
+      "pct": 12.1
     },
     {
       "name": "D",
@@ -410,27 +410,27 @@
     {
       "name": "E",
       "count": 23,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "F",
-      "count": 10,
-      "pct": 6.4
+      "count": 9,
+      "pct": 5.7
     },
     {
       "name": "G",
       "count": 24,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.6
+      "count": 5,
+      "pct": 3.2
     },
     {
       "name": "WSH",
@@ -469,14 +469,14 @@
       }
     ],
     "currentMedianDaysHeld": 24.8,
-    "currentLongestDaysHeld": 558.9
+    "currentLongestDaysHeld": 559
   },
   "bond": {
-    "withBond": 115,
-    "noBond": 42,
-    "medianBond": 5500,
+    "withBond": 116,
+    "noBond": 41,
+    "medianBond": 5250,
     "maxBond": 500000,
-    "totalBond": 4103750
+    "totalBond": 4104750
   },
   "chargesPerBooking": 2.1
 }
