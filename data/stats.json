@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T17:55:24",
+  "generatedAt": "2026-12-21T18:15:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1135,
-    "bookingsObserved": 969,
+    "bookingsTracked": 1137,
+    "bookingsObserved": 971,
     "releasesObserved": 980,
-    "inCustody": 155,
-    "uniquePeople": 985
+    "inCustody": 157,
+    "uniquePeople": 987
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 8,
+      "booked": 10,
       "released": 19
     }
   ],
@@ -257,7 +257,7 @@
       "pct": 1
     },
     {
-      "name": "ASSAULT 3RD",
+      "name": "MAL MISCH 3RD > $50",
       "count": 22,
       "pct": 0.9
     }
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 422,
-      "pct": 37.5,
+      "pct": 37.4,
       "label": "Longview Police"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 154,
-      "pct": 13.7,
+      "count": 156,
+      "pct": 13.8,
       "label": "Kelso Police"
     },
     {
@@ -328,12 +328,12 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 748,
-      "pct": 31
+      "pct": 30.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 647,
-      "pct": 26.8
+      "count": 651,
+      "pct": 26.9
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -348,7 +348,7 @@
     {
       "name": "DOC COURT",
       "count": 151,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 26,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "B",
       "count": 22,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "C",
       "count": 17,
-      "pct": 11
+      "pct": 10.9
     },
     {
       "name": "D",
@@ -410,17 +410,17 @@
     {
       "name": "E",
       "count": 20,
-      "pct": 12.9
+      "pct": 12.8
     },
     {
       "name": "F",
       "count": 10,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "G",
       "count": 25,
-      "pct": 16.1
+      "pct": 16
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.9
+      "count": 7,
+      "pct": 4.5
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.4
+      "pct": 8.3
     }
   ],
   "stay": {
@@ -469,11 +469,11 @@
       }
     ],
     "currentMedianDaysHeld": 27.2,
-    "currentLongestDaysHeld": 558
+    "currentLongestDaysHeld": 558.1
   },
   "bond": {
     "withBond": 112,
-    "noBond": 43,
+    "noBond": 45,
     "medianBond": 5250,
     "maxBond": 500000,
     "totalBond": 3906250
