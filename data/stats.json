@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T20:55:39",
+  "generatedAt": "2026-12-21T21:15:28",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1137,
-    "bookingsObserved": 971,
+    "bookingsTracked": 1138,
+    "bookingsObserved": 972,
     "releasesObserved": 980,
-    "inCustody": 157,
-    "uniquePeople": 987
+    "inCustody": 158,
+    "uniquePeople": 988
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 10,
+      "booked": 11,
       "released": 19
     }
   ],
@@ -272,7 +272,7 @@
     {
       "name": "CCSO",
       "count": 197,
-      "pct": 17.5,
+      "pct": 17.4,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -301,14 +301,14 @@
     },
     {
       "name": "WDPD",
-      "count": 32,
-      "pct": 2.8,
+      "count": 33,
+      "pct": 2.9,
       "label": "Woodland Police"
     },
     {
       "name": "CRPD",
       "count": 22,
-      "pct": 2,
+      "pct": 1.9,
       "label": "Castle Rock Police"
     },
     {
@@ -468,12 +468,12 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 27.3,
+    "currentMedianDaysHeld": 27,
     "currentLongestDaysHeld": 558.2
   },
   "bond": {
     "withBond": 112,
-    "noBond": 45,
+    "noBond": 46,
     "medianBond": 5250,
     "maxBond": 500000,
     "totalBond": 3906250

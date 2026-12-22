@@ -1,5 +1,19 @@
 [
   {
+    "id": "272401-20261221203726",
+    "inmateNumber": "272401",
+    "name": "MARSTON, JONATHAN THOMAS",
+    "bookedAt": "2026-12-21T20:37:26",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WDPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T21:15:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "159990-20261221173322",
     "inmateNumber": "159990",
     "name": "SIZEMORE, MIA ANI",
