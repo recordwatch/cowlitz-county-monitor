@@ -21,7 +21,7 @@
       },
       {
         "description": "MAL MISCH 3RD > $50",
-        "offenseDate": null,
+        "offenseDate": "2026-12-21T17:48:03",
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
@@ -81,7 +81,19 @@
     "location": "INTAKE H1",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "offenseDate": "2026-12-21T16:32:00",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-21T17:15:26",
     "releasedAt": null,
