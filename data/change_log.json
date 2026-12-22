@@ -4,10 +4,22 @@
     "inmateNumber": "132873",
     "name": "VOLPE, CHENOA MARIA WILSON",
     "bookedAt": "2026-12-22T10:34:52",
-    "location": "1-PENDING BOOKING",
+    "location": "E11",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "PROB/PAROLE VIOL",
+        "offenseDate": "2026-12-22T10:45:45",
+        "arrestingAgency": "DOC",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2510078708",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-22T11:15:26",
     "releasedAt": null,
@@ -2971,10 +2983,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T19:15:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T11:35:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "342670-20261215175450",
