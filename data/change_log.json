@@ -4,7 +4,7 @@
     "inmateNumber": "149497",
     "name": "LOVEN, BRENDON WESLEY",
     "bookedAt": "2026-12-22T12:51:05",
-    "location": "INTAKE H1",
+    "location": "INTAKE H3",
     "arrestingAgency": "WSP",
     "bondTotal": 1000,
     "charges": [
@@ -13,7 +13,7 @@
         "offenseDate": "2026-12-22T12:53:09",
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": null,
+        "warrantNumber": "T01005302",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -320,7 +320,7 @@
     "inmateNumber": "135177",
     "name": "CHANDLER, KYLEE MARIE",
     "bookedAt": "2026-12-21T17:23:40",
-    "location": "INTAKE H3",
+    "location": "INTAKE H6",
     "arrestingAgency": "KEPD",
     "bondTotal": 2000,
     "charges": [
@@ -3376,7 +3376,7 @@
         "arrestingAgency": "KEPD",
         "court": "DOC COURT",
         "warrantNumber": "2410045108",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -5288,7 +5288,7 @@
         "arrestingAgency": "CCCD",
         "court": "DOC COURT",
         "warrantNumber": "2110026108",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -5379,7 +5379,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "2510062608",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
