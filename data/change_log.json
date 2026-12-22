@@ -1,13 +1,50 @@
 [
   {
+    "id": "188083-20261221163123",
+    "inmateNumber": "188083",
+    "name": "ANDREWS, JONATHAN JAMES",
+    "bookedAt": "2026-12-21T16:31:23",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T17:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "36678-20261221162014",
     "inmateNumber": "36678",
     "name": "KENNEDY, NATHAN JAMES",
     "bookedAt": "2026-12-21T16:20:14",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": null,
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0438954",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1500
+      },
+      {
+        "description": "HIT & RUN",
+        "offenseDate": "2026-12-21T16:38:36",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0438954",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-21T16:55:23",
     "releasedAt": null,
