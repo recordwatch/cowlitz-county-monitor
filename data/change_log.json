@@ -1,5 +1,31 @@
 [
   {
+    "id": "36109-20261222111716",
+    "inmateNumber": "36109",
+    "name": "MCJUNKIN, CLAYTON PATRICK",
+    "bookedAt": "2026-12-22T11:17:16",
+    "location": "INTAKE H2",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-22T11:22:57",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0089307",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T12:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "132873-20261222103452",
     "inmateNumber": "132873",
     "name": "VOLPE, CHENOA MARIA WILSON",
