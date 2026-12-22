@@ -1,5 +1,31 @@
 [
   {
+    "id": "23434-20261222100706",
+    "inmateNumber": "23434",
+    "name": "WILLIAMS, EDWARD MACK",
+    "bookedAt": "2026-12-22T10:07:06",
+    "location": "INTAKE H1",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-22T10:14:59",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339268",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T10:55:40",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "94673-20261222094236",
     "inmateNumber": "94673",
     "name": "DAVIS, STEPHANIE MARIE",
@@ -579,7 +605,7 @@
     "bookedAt": "2026-12-20T18:16:19",
     "location": "INTAKE H7",
     "arrestingAgency": "KEPD",
-    "bondTotal": 5000,
+    "bondTotal": 4000,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -633,8 +659,8 @@
         "warrantNumber": "6A0442349",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -1676,7 +1702,7 @@
     "inmateNumber": "326969",
     "name": "FIELDS, DARREN NOBLE",
     "bookedAt": "2026-12-18T00:28:57",
-    "location": "D11",
+    "location": "A23",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -31319,7 +31345,7 @@
     "bookedAt": "2026-10-19T00:25:31",
     "location": "B21",
     "arrestingAgency": "KEPD",
-    "bondTotal": 43000,
+    "bondTotal": 40000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -31360,10 +31386,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0052187",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "THEFT 3RD DEG",
@@ -31371,10 +31397,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0159977",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 1ST",
@@ -31393,10 +31419,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0425022",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "CRIM TRESPASS 1ST",
@@ -31404,7 +31430,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0425022",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
