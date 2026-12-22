@@ -6,18 +6,18 @@
     "bookedAt": "2026-12-21T21:53:36",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND",
         "offenseDate": "2026-12-21T22:04:10",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": null,
+        "warrantNumber": "6A0447818",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
