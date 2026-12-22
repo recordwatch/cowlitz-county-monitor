@@ -1,10 +1,24 @@
 [
   {
+    "id": "36678-20261221162014",
+    "inmateNumber": "36678",
+    "name": "KENNEDY, NATHAN JAMES",
+    "bookedAt": "2026-12-21T16:20:14",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T16:55:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "157598-20261221134125",
     "inmateNumber": "157598",
     "name": "SHULER, TREVOR LEE",
     "bookedAt": "2026-12-21T13:41:25",
-    "location": "INTAKE H1",
+    "location": "D23",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
