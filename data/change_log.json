@@ -5626,7 +5626,7 @@
     "inmateNumber": "28260",
     "name": "SMITH, NATHAN JAMES",
     "bookedAt": "2026-12-10T10:57:03",
-    "location": "G-G43",
+    "location": "G-G42",
     "arrestingAgency": "CCCD",
     "bondTotal": 75000,
     "charges": [
@@ -13229,7 +13229,7 @@
     "inmateNumber": "362083",
     "name": "BULLINGTON, MICHAEL DON C",
     "bookedAt": "2026-11-23T10:47:24",
-    "location": "G-G42",
+    "location": "G-G43",
     "arrestingAgency": "LVPD",
     "bondTotal": 35000,
     "charges": [
