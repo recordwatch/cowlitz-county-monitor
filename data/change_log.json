@@ -7,7 +7,19 @@
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "THEFT OF MOTOR VEHICLE",
+        "offenseDate": "2026-12-22T19:44:23",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-22T19:15:28",
     "releasedAt": null,
@@ -22,6 +34,28 @@
     "arrestingAgency": "CCSO",
     "bondTotal": 1000,
     "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-22T19:40:42",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "INTRODUCE CONTR SUB TO JAIL",
+        "offenseDate": "2026-12-22T19:41:07",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
       {
         "description": "CRIM TRESPASS 1ST",
         "offenseDate": "2026-12-22T19:15:34",
