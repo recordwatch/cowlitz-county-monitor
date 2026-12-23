@@ -1,5 +1,31 @@
 [
   {
+    "id": "185375-20261222234014",
+    "inmateNumber": "185375",
+    "name": "VEATCH, MATTHEW DANIEL",
+    "bookedAt": "2026-12-22T23:40:14",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-22T23:41:05",
+        "arrestingAgency": "WSP",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0026856",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T00:15:42",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "354879-20261222224320",
     "inmateNumber": "354879",
     "name": "PEDRO, MIATSON",
