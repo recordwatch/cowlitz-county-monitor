@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:35:25",
+  "generatedAt": "2026-12-23T10:55:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1161,
@@ -187,12 +187,12 @@
       "pct": 6.7
     },
     {
-      "name": "CONTEMPT OF COURT",
-      "count": 74,
+      "name": "OBSTRUCTING PUBLIC SERVANT",
+      "count": 73,
       "pct": 3
     },
     {
-      "name": "OBSTRUCTING PUBLIC SERVANT",
+      "name": "CONTEMPT OF COURT",
       "count": 73,
       "pct": 3
     },
@@ -332,8 +332,8 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 666,
-      "pct": 27
+      "count": 667,
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -348,7 +348,7 @@
     {
       "name": "DOC COURT",
       "count": 154,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -469,7 +469,7 @@
       }
     ],
     "currentMedianDaysHeld": 22.2,
-    "currentLongestDaysHeld": 559.7
+    "currentLongestDaysHeld": 559.8
   },
   "bond": {
     "withBond": 113,

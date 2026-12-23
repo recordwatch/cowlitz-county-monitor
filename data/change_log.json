@@ -549,6 +549,17 @@
     "bondTotal": null,
     "charges": [
       {
+        "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
+        "offenseDate": "2026-12-23T10:14:53",
+        "arrestingAgency": "DOC",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "DOC HOLD",
         "offenseDate": "2026-12-22T12:37:09",
         "arrestingAgency": "DOC",
@@ -9582,12 +9593,12 @@
     "bondTotal": 3000,
     "charges": [
       {
-        "description": "CONTEMPT OF COURT",
+        "description": "CRIMINAL MISCHIEF ARMED DEADLY WEAPON",
         "offenseDate": "2026-12-02T11:05:20",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410008108",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": null
