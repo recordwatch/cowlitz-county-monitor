@@ -4,10 +4,22 @@
     "inmateNumber": "147107",
     "name": "BAKER, KYLE THOMAS",
     "bookedAt": "2026-12-23T09:19:11",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "location": "A22",
+    "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "PROB/PAROLE VIOL",
+        "offenseDate": "2026-12-23T09:27:47",
+        "arrestingAgency": "DOC",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2110035308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-23T09:55:24",
     "releasedAt": null,
@@ -942,10 +954,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T14:15:22",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-23T10:15:37",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "39576-20261221114512",
@@ -15492,7 +15505,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "G-G38",
+    "location": "B10",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [

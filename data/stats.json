@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T09:55:24",
+  "generatedAt": "2026-12-23T10:15:37",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1161,
     "bookingsObserved": 995,
-    "releasesObserved": 1008,
-    "inCustody": 153,
+    "releasesObserved": 1009,
+    "inCustody": 152,
     "uniquePeople": 1002
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-23",
       "booked": 6,
-      "released": 12
+      "released": 13
     }
   ],
   "topCharges": [
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 82,
-      "pct": 7.1,
+      "count": 83,
+      "pct": 7.2,
       "label": "Dept. of Corrections"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 665,
+      "count": 666,
       "pct": 27
     },
     {
@@ -389,13 +389,13 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 24,
-      "pct": 15.8
+      "count": 25,
+      "pct": 16.4
     },
     {
       "name": "B",
-      "count": 25,
-      "pct": 16.4
+      "count": 26,
+      "pct": 17.1
     },
     {
       "name": "C",
@@ -404,8 +404,8 @@
     },
     {
       "name": "D",
-      "count": 10,
-      "pct": 6.6
+      "count": 9,
+      "pct": 5.9
     },
     {
       "name": "E",
@@ -419,8 +419,8 @@
     },
     {
       "name": "G",
-      "count": 22,
-      "pct": 14.5
+      "count": 21,
+      "pct": 13.8
     },
     {
       "name": "H",
@@ -439,8 +439,8 @@
     }
   ],
   "stay": {
-    "releasedCount": 1008,
-    "medianDays": 2.1,
+    "releasedCount": 1009,
+    "medianDays": 2,
     "meanDays": 13.3,
     "buckets": [
       {
@@ -449,7 +449,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 252
+        "count": 253
       },
       {
         "label": "3–7 days",
@@ -468,12 +468,12 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 21.9,
+    "currentMedianDaysHeld": 22.2,
     "currentLongestDaysHeld": 559.7
   },
   "bond": {
     "withBond": 113,
-    "noBond": 40,
+    "noBond": 39,
     "medianBond": 5000,
     "maxBond": 500000,
     "totalBond": 4002750
