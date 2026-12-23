@@ -13,7 +13,7 @@
         "offenseDate": "2026-12-23T11:28:21",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0",
+        "warrantNumber": "6A0447805",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -1922,10 +1922,11 @@
         "bondAmount": 2000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T04:15:35",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-23T12:35:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "33526-20261219003647",
@@ -15553,7 +15554,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "B10",
+    "location": "B23",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
