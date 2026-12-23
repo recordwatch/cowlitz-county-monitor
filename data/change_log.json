@@ -1,5 +1,19 @@
 [
   {
+    "id": "267128-20261223081943",
+    "inmateNumber": "267128",
+    "name": "SOFIANOS, DAVID LEE",
+    "bookedAt": "2026-12-23T08:19:43",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T08:55:33",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "8283-20261223071317",
     "inmateNumber": "8283",
     "name": "KLINKE, DAVID ALLEN",
@@ -6360,10 +6374,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T00:15:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-23T08:55:33",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "158832-20261208204804",
@@ -18002,10 +18017,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-16T20:35:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-23T08:55:33",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "189788-20261116164933",
@@ -19385,10 +19401,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-13T09:35:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-23T08:55:33",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "325411-20261113022237",
