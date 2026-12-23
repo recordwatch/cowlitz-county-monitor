@@ -1,5 +1,19 @@
 [
   {
+    "id": "53517-20261222173741",
+    "inmateNumber": "53517",
+    "name": "MCDONALD, SCOTT MICHAEL",
+    "bookedAt": "2026-12-22T17:37:41",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T18:15:39",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "67088-20261222152927",
     "inmateNumber": "67088",
     "name": "HARRIS, ZACHARIAH CHARLES",
@@ -652,10 +666,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T11:55:24",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T18:15:39",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "321353-20261221104423",
@@ -872,10 +887,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T18:55:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T18:15:39",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "108582-20261220152641",
