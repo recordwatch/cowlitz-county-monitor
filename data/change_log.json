@@ -341,7 +341,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -463,7 +463,7 @@
     "bookedAt": "2026-12-22T18:38:07",
     "location": "INTAKE H7",
     "arrestingAgency": "CCSO",
-    "bondTotal": 3500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -495,8 +495,8 @@
         "warrantNumber": "6A0273252",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -2102,10 +2102,10 @@
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279047",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
