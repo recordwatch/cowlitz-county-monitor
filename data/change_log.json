@@ -176,22 +176,22 @@
     "bookedAt": "2026-12-23T08:19:43",
     "location": "B20",
     "arrestingAgency": null,
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
-        "description": "DOC HOLD",
-        "offenseDate": "2026-12-23T08:36:59",
+        "description": "POSS W/ INTENT TO MANUF METH",
+        "offenseDate": "2026-12-23T08:30:44",
         "arrestingAgency": null,
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410096908",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 15000
       },
       {
-        "description": "POSS W/ INTENT TO MANUF METH",
-        "offenseDate": "2026-12-23T08:30:44",
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-23T08:36:59",
         "arrestingAgency": null,
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410096908",
@@ -266,7 +266,7 @@
     "bookedAt": "2026-12-23T02:04:53",
     "location": "B22",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 75000,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOLATION",
@@ -276,8 +276,8 @@
         "warrantNumber": "2610080608",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 75000
       },
       {
         "description": "STALKING",
