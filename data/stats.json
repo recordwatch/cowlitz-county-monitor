@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T15:55:22",
+  "generatedAt": "2026-12-22T16:35:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1148,
-    "bookingsObserved": 982,
+    "bookingsTracked": 1149,
+    "bookingsObserved": 983,
     "releasesObserved": 991,
-    "inCustody": 157,
+    "inCustody": 158,
     "uniquePeople": 993
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 8,
+      "booked": 9,
       "released": 11
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 178,
+      "count": 179,
       "pct": 7.3
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 425,
-      "pct": 37.3,
+      "count": 426,
+      "pct": 37.4,
       "label": "Longview Police"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "CCCD",
       "count": 143,
-      "pct": 12.6,
+      "pct": 12.5,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 656,
+      "count": 657,
       "pct": 26.9
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 153,
+      "count": 154,
       "pct": 6.3
     },
     {
@@ -468,12 +468,12 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 24.8,
+    "currentMedianDaysHeld": 23.5,
     "currentLongestDaysHeld": 559
   },
   "bond": {
     "withBond": 116,
-    "noBond": 41,
+    "noBond": 42,
     "medianBond": 5250,
     "maxBond": 500000,
     "totalBond": 4104750

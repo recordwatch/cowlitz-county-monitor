@@ -1,5 +1,31 @@
 [
   {
+    "id": "67088-20261222152927",
+    "inmateNumber": "67088",
+    "name": "HARRIS, ZACHARIAH CHARLES",
+    "bookedAt": "2026-12-22T15:29:27",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-22T15:38:55",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "22CR60069",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T16:35:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "198455-20261222145126",
     "inmateNumber": "198455",
     "name": "LUMSDEN, TRISTIAN MALACHI",
@@ -94,13 +120,24 @@
     "name": "STAATZ, BRIAN NICHOLAS",
     "bookedAt": "2026-12-22T12:24:02",
     "location": "INTAKE H2",
-    "arrestingAgency": "DOC",
+    "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
       {
+        "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
+        "offenseDate": "2026-12-22T15:31:37",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "DOC HOLD",
         "offenseDate": "2026-12-22T12:37:09",
-        "arrestingAgency": "DOC",
+        "arrestingAgency": "LVPD",
         "court": "DOC COURT",
         "warrantNumber": "161039571",
         "disposition": null,
