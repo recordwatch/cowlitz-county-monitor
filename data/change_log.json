@@ -140,10 +140,10 @@
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T01019233",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -248,7 +248,7 @@
     "bookedAt": "2026-12-22T21:06:38",
     "location": "C11",
     "arrestingAgency": "CCSO",
-    "bondTotal": 4000,
+    "bondTotal": 7000,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -270,7 +270,7 @@
         "disposition": null,
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 2000
       },
       {
         "description": "PROTECTION ORDER VIOLATION",
@@ -281,7 +281,7 @@
         "disposition": null,
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": 4000
       }
     ],
     "status": "in_custody",
@@ -528,10 +528,10 @@
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "T01005302",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
