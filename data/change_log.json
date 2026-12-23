@@ -20,17 +20,18 @@
         "bondAmount": 2000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-23T00:15:42",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-23T01:33:02",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "354879-20261222224320",
     "inmateNumber": "354879",
     "name": "PEDRO, MIATSON",
     "bookedAt": "2026-12-22T22:43:20",
-    "location": "INTAKE H6",
+    "location": "B24",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
