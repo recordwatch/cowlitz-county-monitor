@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:15:25",
+  "generatedAt": "2026-12-22T20:35:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1152,
@@ -178,7 +178,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 179,
+      "count": 180,
       "pct": 7.3
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
       "count": 60,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
@@ -332,8 +332,8 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 659,
-      "pct": 26.9
+      "count": 661,
+      "pct": 27
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -362,8 +362,8 @@
     },
     {
       "name": "DOC CONTRACT COURT",
-      "count": 18,
-      "pct": 0.7
+      "count": 19,
+      "pct": 0.8
     },
     {
       "name": "DRUG COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 26,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "B",
       "count": 24,
-      "pct": 15.5
+      "pct": 15.4
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "D",
       "count": 10,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "E",
       "count": 22,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 25,
-      "pct": 16.1
+      "pct": 16
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.9
+      "count": 4,
+      "pct": 2.6
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.4
+      "pct": 8.3
     }
   ],
   "stay": {
@@ -469,7 +469,7 @@
       }
     ],
     "currentMedianDaysHeld": 26.3,
-    "currentLongestDaysHeld": 559.1
+    "currentLongestDaysHeld": 559.2
   },
   "bond": {
     "withBond": 113,

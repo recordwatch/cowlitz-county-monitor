@@ -4,7 +4,7 @@
     "inmateNumber": "21229",
     "name": "GRIFFIN, STEVEN LEROY",
     "bookedAt": "2026-12-22T18:39:39",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
@@ -14,6 +14,39 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "FIREARM POSSESSION UNLAWFUL-1",
+        "offenseDate": "2026-12-22T19:48:59",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT OF FIREARM",
+        "offenseDate": "2026-12-22T19:46:36",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-22T19:50:31",
+        "arrestingAgency": "CCSO",
+        "court": "DOC CONTRACT COURT",
+        "warrantNumber": "2110052608",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
