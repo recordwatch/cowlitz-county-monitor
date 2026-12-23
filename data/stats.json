@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T02:55:25",
+  "generatedAt": "2026-12-23T03:15:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1155,
-    "bookingsObserved": 989,
+    "bookingsTracked": 1157,
+    "bookingsObserved": 991,
     "releasesObserved": 997,
-    "inCustody": 158,
-    "uniquePeople": 998
+    "inCustody": 160,
+    "uniquePeople": 1000
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 0,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 183,
+      "count": 184,
       "pct": 7.5
     },
     {
@@ -198,7 +198,7 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 71,
+      "count": 72,
       "pct": 2.9
     },
     {
@@ -224,7 +224,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 43,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "CRIM TRESPASS 1ST",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 426,
+      "count": 427,
       "pct": 37.2,
       "label": "Longview Police"
     },
@@ -290,13 +290,13 @@
     {
       "name": "DOC",
       "count": 82,
-      "pct": 7.2,
+      "pct": 7.1,
       "label": "Dept. of Corrections"
     },
     {
       "name": "WSP",
-      "count": 61,
-      "pct": 5.3,
+      "count": 62,
+      "pct": 5.4,
       "label": "Washington State Patrol"
     },
     {
@@ -328,22 +328,22 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 760,
-      "pct": 31
+      "pct": 30.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 661,
-      "pct": 26.9
+      "count": 663,
+      "pct": 27
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 362,
-      "pct": 14.7
+      "count": 363,
+      "pct": 14.8
     },
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 306,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "DOC COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 26,
-      "pct": 16.5
+      "pct": 16.4
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.7
+      "pct": 12.6
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 22,
-      "pct": 13.9
+      "pct": 13.8
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 25,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.5
+      "count": 5,
+      "pct": 3.1
     },
     {
       "name": "WSH",
@@ -468,12 +468,12 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 23.9,
+    "currentMedianDaysHeld": 22.4,
     "currentLongestDaysHeld": 559.4
   },
   "bond": {
     "withBond": 115,
-    "noBond": 43,
+    "noBond": 45,
     "medianBond": 5000,
     "maxBond": 500000,
     "totalBond": 4086250

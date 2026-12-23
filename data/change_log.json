@@ -1,5 +1,68 @@
 [
   {
+    "id": "362877-20261223023322",
+    "inmateNumber": "362877",
+    "name": "GERGES, MIRIAM ALESSANDRA",
+    "bookedAt": "2026-12-23T02:33:22",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-23T02:37:50",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T03:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "61295-20261223020453",
+    "inmateNumber": "61295",
+    "name": "HANSEN, MICHAEL NICHOLAS CHARLES",
+    "bookedAt": "2026-12-23T02:04:53",
+    "location": "INTAKE H3",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-23T02:21:41",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "STALKING",
+        "offenseDate": "2026-12-23T02:22:04",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T03:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "185375-20261222234014",
     "inmateNumber": "185375",
     "name": "VEATCH, MATTHEW DANIEL",
