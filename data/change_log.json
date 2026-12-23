@@ -46,17 +46,18 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T15:35:39",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T17:35:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "3550-20261222145000",
     "inmateNumber": "3550",
     "name": "DANIELS, JEFFREY RUSSELL",
     "bookedAt": "2026-12-22T14:50:00",
-    "location": "INTAKE H6",
+    "location": "A26",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -449,10 +450,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-21T18:15:24",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T17:35:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "188083-20261221163123",
