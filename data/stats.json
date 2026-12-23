@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T21:35:22",
+  "generatedAt": "2026-12-22T21:55:33",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1152,
-    "bookingsObserved": 986,
+    "bookingsTracked": 1153,
+    "bookingsObserved": 987,
     "releasesObserved": 996,
-    "inCustody": 156,
-    "uniquePeople": 995
+    "inCustody": 157,
+    "uniquePeople": 996
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 12,
+      "booked": 13,
       "released": 16
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 337,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "name": "DWLS 3RD",
@@ -183,8 +183,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 165,
-      "pct": 6.7
+      "count": 166,
+      "pct": 6.8
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -198,8 +198,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 69,
-      "pct": 2.8
+      "count": 71,
+      "pct": 2.9
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 200,
-      "pct": 17.5,
+      "count": 201,
+      "pct": 17.6,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -327,18 +327,18 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 757,
+      "count": 758,
       "pct": 30.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 661,
-      "pct": 27
+      "pct": 26.9
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 360,
-      "pct": 14.7
+      "count": 362,
+      "pct": 14.8
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -353,7 +353,7 @@
     {
       "name": "WOODLAND MUNICIPAL COURT",
       "count": 87,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -468,15 +468,15 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 26.4,
+    "currentMedianDaysHeld": 25.1,
     "currentLongestDaysHeld": 559.2
   },
   "bond": {
-    "withBond": 113,
+    "withBond": 114,
     "noBond": 43,
-    "medianBond": 5500,
+    "medianBond": 5250,
     "maxBond": 500000,
-    "totalBond": 4081250
+    "totalBond": 4085250
   },
   "chargesPerBooking": 2.1
 }
