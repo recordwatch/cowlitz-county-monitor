@@ -1,5 +1,42 @@
 [
   {
+    "id": "193124-20261223084307",
+    "inmateNumber": "193124",
+    "name": "DANIEL, HALEY MARIE",
+    "bookedAt": "2026-12-23T08:43:07",
+    "location": "E21",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 4000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-23T08:50:49",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0372696",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 3000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-23T08:53:38",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0447118",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T09:35:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "267128-20261223081943",
     "inmateNumber": "267128",
     "name": "SOFIANOS, DAVID LEE",
@@ -429,7 +466,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2010028908",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -440,7 +477,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0372921",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -492,7 +529,7 @@
         "court": "DOC COURT",
         "warrantNumber": "161039571",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -518,7 +555,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0089307",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -597,7 +634,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0287145",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
