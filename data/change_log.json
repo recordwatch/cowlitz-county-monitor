@@ -18,10 +18,22 @@
     "inmateNumber": "116417",
     "name": "BACA, AQUISHA ANN",
     "bookedAt": "2026-12-22T18:38:07",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H7",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "offenseDate": "2026-12-22T19:15:34",
+        "arrestingAgency": "CCSO",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0273252",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-22T19:15:28",
     "releasedAt": null,
@@ -48,10 +60,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T18:15:39",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-22T19:55:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "67088-20261222152927",
