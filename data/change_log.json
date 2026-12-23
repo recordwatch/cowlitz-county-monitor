@@ -1,5 +1,33 @@
 [
   {
+    "id": "21229-20261222183939",
+    "inmateNumber": "21229",
+    "name": "GRIFFIN, STEVEN LEROY",
+    "bookedAt": "2026-12-22T18:39:39",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T19:15:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "116417-20261222183807",
+    "inmateNumber": "116417",
+    "name": "BACA, AQUISHA ANN",
+    "bookedAt": "2026-12-22T18:38:07",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T19:15:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "53517-20261222173741",
     "inmateNumber": "53517",
     "name": "MCDONALD, SCOTT MICHAEL",
@@ -147,24 +175,13 @@
     "name": "STAATZ, BRIAN NICHOLAS",
     "bookedAt": "2026-12-22T12:24:02",
     "location": "INTAKE H2",
-    "arrestingAgency": "LVPD",
+    "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
       {
-        "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
-        "offenseDate": "2026-12-22T15:31:37",
-        "arrestingAgency": "LVPD",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
-      {
         "description": "DOC HOLD",
         "offenseDate": "2026-12-22T12:37:09",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "161039571",
         "disposition": null,
