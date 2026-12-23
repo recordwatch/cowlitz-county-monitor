@@ -13395,7 +13395,7 @@
     "bookedAt": "2026-11-23T12:50:28",
     "location": "G-G14",
     "arrestingAgency": "CCCD",
-    "bondTotal": 6000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "ATTEMPT TO ELUDE",
@@ -13458,10 +13458,10 @@
         "arrestingAgency": "CCCD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "5A0080070",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "WDPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -13469,10 +13469,10 @@
         "arrestingAgency": "CCCD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "5A0631601",
-        "disposition": null,
+        "disposition": "Amended",
         "billingAgency": "WDPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
