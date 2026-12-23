@@ -9579,7 +9579,7 @@
     "bookedAt": "2026-12-02T10:48:58",
     "location": "F10",
     "arrestingAgency": "CCSO",
-    "bondTotal": 23000,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "CONTEMPT OF COURT",
@@ -9590,7 +9590,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 20000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -10535,15 +10535,15 @@
     "bondTotal": 10000,
     "charges": [
       {
-        "description": "BURGLARY 2ND",
+        "description": "CRIMINAL MISCHIEF ARMED DEADLY WEAPON",
         "offenseDate": "2026-11-30T20:51:16",
         "arrestingAgency": "WDPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610076908",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 10000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -17872,15 +17872,15 @@
     "bondTotal": 25000,
     "charges": [
       {
-        "description": "POSS W/INTENT",
+        "description": "CONSPIRE/ATTEMPT TO VUCSA",
         "offenseDate": "2026-11-17T02:39:36",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610074108",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 25000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
