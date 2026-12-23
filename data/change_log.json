@@ -1,5 +1,31 @@
 [
   {
+    "id": "354879-20261222224320",
+    "inmateNumber": "354879",
+    "name": "PEDRO, MIATSON",
+    "bookedAt": "2026-12-22T22:43:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-22T22:44:25",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0422611",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T23:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "41671-20261222210638",
     "inmateNumber": "41671",
     "name": "IBARRA, SHANE ANTHONY",
