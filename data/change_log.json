@@ -3517,7 +3517,7 @@
     "inmateNumber": "311762",
     "name": "STEWART, JACK HADLEY",
     "bookedAt": "2026-12-15T10:39:03",
-    "location": "A14",
+    "location": "G-G16",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -5520,7 +5520,7 @@
     "inmateNumber": "220164",
     "name": "RIETH, JENNIFER DIANE",
     "bookedAt": "2026-12-10T11:33:04",
-    "location": "E12",
+    "location": "E10",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -23332,7 +23332,7 @@
     "inmateNumber": "359486",
     "name": "MAYER, BRIAN ALLAN",
     "bookedAt": "2026-11-05T00:37:04",
-    "location": "F13",
+    "location": "F11",
     "arrestingAgency": "CCSO",
     "bondTotal": 75000,
     "charges": [
@@ -35670,7 +35670,7 @@
     "inmateNumber": "13547",
     "name": "WYMORE, JOSHUA DEAN",
     "bookedAt": "2026-10-11T22:45:48",
-    "location": "F13",
+    "location": "F11",
     "arrestingAgency": "CCSO",
     "bondTotal": 10000,
     "charges": [
@@ -43526,7 +43526,7 @@
     "inmateNumber": "29234",
     "name": "ROUTT, MARIE ANN",
     "bookedAt": "2026-06-29T11:48:59",
-    "location": "E11",
+    "location": "E12",
     "arrestingAgency": "CCSO",
     "bondTotal": 50000,
     "charges": [
