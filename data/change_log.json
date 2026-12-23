@@ -1,5 +1,19 @@
 [
   {
+    "id": "8283-20261223071317",
+    "inmateNumber": "8283",
+    "name": "KLINKE, DAVID ALLEN",
+    "bookedAt": "2026-12-23T07:13:17",
+    "location": "INTAKE H8",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T07:55:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362877-20261223023322",
     "inmateNumber": "362877",
     "name": "GERGES, MIRIAM ALESSANDRA",
