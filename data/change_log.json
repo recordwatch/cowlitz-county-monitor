@@ -1,5 +1,19 @@
 [
   {
+    "id": "362890-20261223125120",
+    "inmateNumber": "362890",
+    "name": "BOOKING, NO NAME 12-23-26",
+    "bookedAt": "2026-12-23T12:51:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T13:35:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "93404-20261223112727",
     "inmateNumber": "93404",
     "name": "POTTS, BRENDEN DAVID",
