@@ -1,5 +1,19 @@
 [
   {
+    "id": "26277-20261223192044",
+    "inmateNumber": "26277",
+    "name": "CUBBISON, WILLIAM JOSEPH",
+    "bookedAt": "2026-12-23T19:20:44",
+    "location": "D12",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T19:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "87724-20261223185712",
     "inmateNumber": "87724",
     "name": "MUNRO, COREY PHILIP",
@@ -8,6 +22,17 @@
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-23T19:06:36",
+        "arrestingAgency": "LVPD",
+        "court": "DOC CONTRACT COURT",
+        "warrantNumber": "2310101208",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
       {
         "description": "THEFT 3RD DEG",
         "offenseDate": "2026-12-23T19:01:08",
