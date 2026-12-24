@@ -1,5 +1,42 @@
 [
   {
+    "id": "362085-20261224101151",
+    "inmateNumber": "362085",
+    "name": "JOHNSON, JESSE SHAWN",
+    "bookedAt": "2026-12-24T10:11:51",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "MAKE FALSE STATEMENT",
+        "offenseDate": "2026-12-24T10:16:07",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0453175",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-24T10:14:58",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0453175",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T10:55:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "323817-20261224034348",
     "inmateNumber": "323817",
     "name": "BROCKWAY, BLAKE WILLIAM",
@@ -110,26 +147,26 @@
     "bondTotal": 1500,
     "charges": [
       {
-        "description": "DWLS 3RD",
-        "offenseDate": "2026-12-24T01:45:56",
-        "arrestingAgency": "KEPD",
-        "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "6A0449235",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 500
-      },
-      {
-        "description": "OPER VEH W/O IGN INTERLOCK",
+        "description": "DEFECTIVE EQUIPMENT",
         "offenseDate": "2026-12-24T01:49:54",
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0449235",
-        "disposition": null,
+        "disposition": "Amended",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
+      },
+      {
+        "description": "NVOL - WITH ID",
+        "offenseDate": "2026-12-24T01:45:56",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0449235",
+        "disposition": "Amended",
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -253,10 +290,10 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0228347",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -2682,7 +2719,7 @@
     "bookedAt": "2026-12-18T18:37:32",
     "location": "E14",
     "arrestingAgency": "LVPD",
-    "bondTotal": 31000,
+    "bondTotal": 30000,
     "charges": [
       {
         "description": "FUGITIVE FRM JUSTICE",
@@ -2701,10 +2738,10 @@
         "arrestingAgency": "LVPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "4A0730671",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -4702,7 +4739,7 @@
         "arrestingAgency": "CCSO",
         "court": "DOC CONTRACT COURT",
         "warrantNumber": "2310088708",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
@@ -10714,10 +10751,21 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": "Secured",
-        "bondAmount": 4000
+        "bondAmount": null
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2026-12-01T13:46:59",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0395344",
+        "disposition": "Guilty",
+        "billingAgency": "KEPD",
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "INDECENT EXPOSURE",
@@ -10725,7 +10773,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
@@ -10736,7 +10784,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
@@ -10747,18 +10795,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395344",
-        "disposition": null,
-        "billingAgency": "KEPD",
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "RESISTING ARREST",
-        "offenseDate": "2026-12-01T13:46:59",
-        "arrestingAgency": "KEPD",
-        "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "6A0395344",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
@@ -10769,7 +10806,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0395345",
-        "disposition": "Per. Recogn.",
+        "disposition": "Guilty",
         "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null

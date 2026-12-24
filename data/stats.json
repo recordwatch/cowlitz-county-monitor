@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T10:35:24",
+  "generatedAt": "2026-12-24T10:55:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1176,
-    "bookingsObserved": 1010,
+    "bookingsTracked": 1177,
+    "bookingsObserved": 1011,
     "releasesObserved": 1017,
-    "inCustody": 159,
+    "inCustody": 160,
     "uniquePeople": 1015
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 5,
+      "booked": 6,
       "released": 2
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 201,
+      "count": 200,
       "pct": 8
     },
     {
@@ -183,8 +183,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 168,
-      "pct": 6.7
+      "count": 169,
+      "pct": 6.8
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -208,8 +208,8 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 57,
-      "pct": 2.3
+      "count": 56,
+      "pct": 2.2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 162,
-      "pct": 13.9,
+      "count": 163,
+      "pct": 14,
       "label": "Kelso Police"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 769,
-      "pct": 30.8
+      "pct": 30.7
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -342,7 +342,7 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 312,
+      "count": 314,
       "pct": 12.5
     },
     {
@@ -468,15 +468,15 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 21,
-    "currentLongestDaysHeld": 560.7
+    "currentMedianDaysHeld": 19.9,
+    "currentLongestDaysHeld": 560.8
   },
   "bond": {
-    "withBond": 120,
+    "withBond": 121,
     "noBond": 39,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4112750
+    "totalBond": 4113750
   },
   "chargesPerBooking": 2.1
 }
