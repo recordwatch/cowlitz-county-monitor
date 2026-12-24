@@ -1,5 +1,31 @@
 [
   {
+    "id": "26073-20261223210350",
+    "inmateNumber": "26073",
+    "name": "HELGERSON, ANTHONY VON",
+    "bookedAt": "2026-12-23T21:03:50",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-23T21:04:52",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0452537",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T21:35:34",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "26277-20261223192044",
     "inmateNumber": "26277",
     "name": "CUBBISON, WILLIAM JOSEPH",
