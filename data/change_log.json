@@ -1,10 +1,36 @@
 [
   {
+    "id": "45058-20261224012609",
+    "inmateNumber": "45058",
+    "name": "MILLER, JOHN CHARLES",
+    "bookedAt": "2026-12-24T01:26:09",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-24T01:28:28",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01019235",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T02:15:29",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "127810-20261224011220",
     "inmateNumber": "127810",
     "name": "SHERARD, KEGAN HALE",
     "bookedAt": "2026-12-24T01:12:20",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H6",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [],
