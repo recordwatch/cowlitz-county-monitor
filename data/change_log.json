@@ -1,13 +1,50 @@
 [
   {
+    "id": "127810-20261224011220",
+    "inmateNumber": "127810",
+    "name": "SHERARD, KEGAN HALE",
+    "bookedAt": "2026-12-24T01:12:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T01:55:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "279068-20261224005625",
     "inmateNumber": "279068",
     "name": "BOYD, JENASEY ROSE",
     "bookedAt": "2026-12-24T00:56:25",
-    "location": "1-PENDING BOOKING",
+    "location": "D21",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2026-12-24T01:08:59",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2026-12-24T01:09:32",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-24T01:35:23",
     "releasedAt": null,
