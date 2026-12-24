@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T22:55:23",
+  "generatedAt": "2026-12-23T23:15:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1170,
-    "bookingsObserved": 1004,
+    "bookingsTracked": 1171,
+    "bookingsObserved": 1005,
     "releasesObserved": 1014,
-    "inCustody": 156,
-    "uniquePeople": 1009
+    "inCustody": 157,
+    "uniquePeople": 1010
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 15,
+      "booked": 16,
       "released": 18
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 199,
+      "count": 200,
       "pct": 8
     },
     {
@@ -184,7 +184,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 168,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -209,7 +209,7 @@
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
       "count": 56,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 433,
-      "pct": 37.3,
+      "count": 434,
+      "pct": 37.4,
       "label": "Longview Police"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "DOC",
       "count": 83,
-      "pct": 7.2,
+      "pct": 7.1,
       "label": "Dept. of Corrections"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 765,
+      "count": 767,
       "pct": 30.8
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 560.3
   },
   "bond": {
-    "withBond": 117,
+    "withBond": 118,
     "noBond": 39,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4107750
+    "totalBond": 4109250
   },
   "chargesPerBooking": 2.1
 }

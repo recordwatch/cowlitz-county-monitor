@@ -1,5 +1,42 @@
 [
   {
+    "id": "146540-20261223223238",
+    "inmateNumber": "146540",
+    "name": "GREEN, TASHA LYNN",
+    "bookedAt": "2026-12-23T22:32:38",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "TRIP PERMIT VIOLATION-USAGE",
+        "offenseDate": "2026-12-23T22:43:54",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0422600",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-23T22:43:54",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0422600",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T23:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "26073-20261223210350",
     "inmateNumber": "26073",
     "name": "HELGERSON, ANTHONY VON",
@@ -44301,7 +44338,7 @@
     "inmateNumber": "29234",
     "name": "ROUTT, MARIE ANN",
     "bookedAt": "2026-06-29T11:48:59",
-    "location": "E12",
+    "location": "E11",
     "arrestingAgency": "CCSO",
     "bondTotal": 50000,
     "charges": [
