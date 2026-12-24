@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:35:26",
+  "generatedAt": "2026-12-23T17:55:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1167,
@@ -252,12 +252,12 @@
       "pct": 1
     },
     {
-      "name": "DISORDERLY CONDUCT",
-      "count": 22,
+      "name": "THEFT 2ND DEGREE > $750",
+      "count": 23,
       "pct": 0.9
     },
     {
-      "name": "MAL MISCH 3RD > $50",
+      "name": "DISORDERLY CONDUCT",
       "count": 22,
       "pct": 0.9
     }
@@ -271,7 +271,7 @@
     },
     {
       "name": "CCSO",
-      "count": 202,
+      "count": 203,
       "pct": 17.5,
       "label": "Cowlitz County Sheriff's Office"
     },
@@ -295,7 +295,7 @@
     },
     {
       "name": "WSP",
-      "count": 63,
+      "count": 62,
       "pct": 5.4,
       "label": "Washington State Patrol"
     },
@@ -328,12 +328,12 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 763,
-      "pct": 30.8
+      "pct": 30.7
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 675,
-      "pct": 27.2
+      "count": 679,
+      "pct": 27.3
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -404,8 +404,8 @@
     },
     {
       "name": "D",
-      "count": 10,
-      "pct": 6.5
+      "count": 11,
+      "pct": 7.2
     },
     {
       "name": "E",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 3.3
+      "count": 4,
+      "pct": 2.6
     },
     {
       "name": "WSH",

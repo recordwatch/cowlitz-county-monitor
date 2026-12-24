@@ -9,7 +9,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "IDENTITY THEFT 2ND DEGREE",
+        "description": "THEFT 2ND DEGREE > $750",
         "offenseDate": "2026-12-23T16:50:23",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
@@ -142,24 +142,35 @@
     "name": "CORCORAN, EVAN LEE",
     "bookedAt": "2026-12-23T12:51:20",
     "location": "INTAKE H5",
-    "arrestingAgency": "WSP",
+    "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
       {
         "description": "ASSAULT 1ST",
         "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "WSP",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "BURGLARY 2ND",
+        "offenseDate": "2026-12-23T17:15:29",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
         "bondAmount": null
       },
       {
         "description": "ASSAULT 2ND",
         "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "WSP",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
@@ -170,7 +181,18 @@
       {
         "description": "DISORDERLY CONDUCT",
         "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "WSP",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "IDENTITY THEFT 2ND DEGREE",
+        "offenseDate": "2026-12-23T17:20:35",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
@@ -181,7 +203,18 @@
       {
         "description": "INDECENT EXPOSURE",
         "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "WSP",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT OF FIREARM",
+        "offenseDate": "2026-12-23T17:19:41",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
@@ -192,7 +225,18 @@
       {
         "description": "UNLAW POSS FIREARM",
         "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "WSP",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "VEHICLE PROWLING 2ND DEGREE",
+        "offenseDate": "2026-12-23T17:16:43",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
         "disposition": null,
@@ -211,7 +255,7 @@
     "inmateNumber": "93404",
     "name": "POTTS, BRENDEN DAVID",
     "bookedAt": "2026-12-23T11:27:27",
-    "location": "INTAKE H3",
+    "location": "D23",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
@@ -5033,7 +5077,7 @@
     "inmateNumber": "341652",
     "name": "HOLEMAN, WILLIAM JOSEPH",
     "bookedAt": "2026-12-13T00:29:38",
-    "location": "G-G12",
+    "location": "G-G47",
     "arrestingAgency": "KAPD",
     "bondTotal": null,
     "charges": [
@@ -5642,7 +5686,7 @@
     "inmateNumber": "170835",
     "name": "COATES, WESLIE ERIC SCOTT",
     "bookedAt": "2026-12-11T11:13:47",
-    "location": "G-G47",
+    "location": "G-G48",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -6927,7 +6971,7 @@
     "inmateNumber": "25396",
     "name": "BODINE, ADAM ROBERT",
     "bookedAt": "2026-12-08T10:39:52",
-    "location": "G-G04",
+    "location": "G-G25",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
