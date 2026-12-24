@@ -1,5 +1,31 @@
 [
   {
+    "id": "362910-20261224024520",
+    "inmateNumber": "362910",
+    "name": "ESPINOZA, MONICA SUZANNE",
+    "bookedAt": "2026-12-24T02:45:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-24T03:01:23",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01057564",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T03:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "45058-20261224012609",
     "inmateNumber": "45058",
     "name": "MILLER, JOHN CHARLES",
@@ -20,10 +46,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T02:15:29",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-24T03:35:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "127810-20261224011220",
