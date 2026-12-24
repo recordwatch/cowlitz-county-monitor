@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T13:49:42",
+  "generatedAt": "2026-12-24T14:15:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1177,
-    "bookingsObserved": 1011,
+    "bookingsTracked": 1178,
+    "bookingsObserved": 1012,
     "releasesObserved": 1024,
-    "inCustody": 153,
+    "inCustody": 154,
     "uniquePeople": 1015
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 6,
+      "booked": 7,
       "released": 9
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 182,
+      "count": 183,
       "pct": 7.3
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 435,
-      "pct": 37.3,
+      "pct": 37.2,
       "label": "Longview Police"
     },
     {
@@ -277,14 +277,14 @@
     },
     {
       "name": "KEPD",
-      "count": 163,
+      "count": 164,
       "pct": 14,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
       "count": 143,
-      "pct": 12.3,
+      "pct": 12.2,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 154,
+      "count": 155,
       "pct": 6.2
     },
     {
@@ -390,37 +390,37 @@
     {
       "name": "A",
       "count": 28,
-      "pct": 18.3
+      "pct": 18.2
     },
     {
       "name": "B",
       "count": 22,
-      "pct": 14.4
+      "pct": 14.3
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 7.2
+      "pct": 7.1
     },
     {
       "name": "E",
       "count": 20,
-      "pct": 13.1
+      "pct": 13
     },
     {
       "name": "F",
       "count": 9,
-      "pct": 5.9
+      "pct": 5.8
     },
     {
       "name": "G",
       "count": 23,
-      "pct": 15
+      "pct": 14.9
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 2
+      "count": 4,
+      "pct": 2.6
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.5
+      "pct": 8.4
     }
   ],
   "stay": {
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 119,
-    "noBond": 34,
+    "noBond": 35,
     "medianBond": 5000,
     "maxBond": 500000,
     "totalBond": 4293750
