@@ -705,7 +705,7 @@
     "inmateNumber": "8283",
     "name": "KLINKE, DAVID ALLEN",
     "bookedAt": "2026-12-23T07:13:17",
-    "location": "F13",
+    "location": "A16",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -2325,6 +2325,17 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 3RD",
+        "offenseDate": "2026-12-24T09:25:12",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610079608",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
         "bondAmount": null
       }
     ],
