@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:55:19",
+  "generatedAt": "2026-12-23T20:15:28",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1169,
@@ -218,7 +218,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 49,
+      "count": 50,
       "pct": 2
     },
     {
@@ -342,7 +342,7 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 308,
+      "count": 309,
       "pct": 12.4
     },
     {
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 29,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "name": "B",
-      "count": 26,
-      "pct": 16.9
+      "count": 24,
+      "pct": 15.5
     },
     {
       "name": "C",
-      "count": 19,
-      "pct": 12.3
+      "count": 20,
+      "pct": 12.9
     },
     {
       "name": "D",
       "count": 12,
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "name": "E",
       "count": 18,
-      "pct": 11.7
+      "pct": 11.6
     },
     {
       "name": "F",
@@ -419,8 +419,8 @@
     },
     {
       "name": "G",
-      "count": 21,
-      "pct": 13.6
+      "count": 23,
+      "pct": 14.8
     },
     {
       "name": "H",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 560.1
   },
   "bond": {
-    "withBond": 115,
-    "noBond": 40,
+    "withBond": 116,
+    "noBond": 39,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4105750
+    "totalBond": 4106750
   },
   "chargesPerBooking": 2.1
 }
