@@ -29816,9 +29816,9 @@
         "description": "CONTEMPT OF COURT",
         "offenseDate": "2026-10-26T11:58:15",
         "arrestingAgency": "KEPD",
-        "court": "DRUG COURT",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610039708",
-        "disposition": "Per. Recogn.",
+        "disposition": null,
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -29831,8 +29831,8 @@
         "warrantNumber": "2610069608",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       },
       {
         "description": "DWLS 3RD",
