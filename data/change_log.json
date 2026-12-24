@@ -1,5 +1,19 @@
 [
   {
+    "id": "279068-20261224005625",
+    "inmateNumber": "279068",
+    "name": "BOYD, JENASEY ROSE",
+    "bookedAt": "2026-12-24T00:56:25",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T01:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "146540-20261223223238",
     "inmateNumber": "146540",
     "name": "GREEN, TASHA LYNN",
