@@ -52,7 +52,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0553861",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -153,7 +153,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0449235",
         "disposition": "Amended",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -164,7 +164,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0449235",
         "disposition": "Amended",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -227,7 +227,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0422600",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1500
       },
@@ -238,7 +238,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0422600",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -291,7 +291,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0228347",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -317,7 +317,7 @@
         "court": "DOC CONTRACT COURT",
         "warrantNumber": "2310101208",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -328,7 +328,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0444736",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -417,7 +417,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0272709",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -428,7 +428,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6a0453172",
         "disposition": "No PC Found",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -485,61 +485,6 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "ASSAULT 1ST",
-        "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
-      {
-        "description": "BURGLARY 2ND",
-        "offenseDate": "2026-12-23T17:15:29",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
-      {
-        "description": "ASSAULT 2ND",
-        "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "DISORDERLY CONDUCT",
-        "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "INDECENT EXPOSURE",
-        "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
         "description": "THEFT 2ND DEGREE > $750",
         "offenseDate": "2026-12-23T17:20:35",
         "arrestingAgency": "CCSO",
@@ -562,8 +507,8 @@
         "bondAmount": null
       },
       {
-        "description": "UNLAW POSS FIREARM",
-        "offenseDate": "2026-12-23T13:17:18",
+        "description": "VEHICLE PROWLING 2ND DEGREE",
+        "offenseDate": "2026-12-23T17:16:43",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
@@ -573,11 +518,66 @@
         "bondAmount": null
       },
       {
-        "description": "VEHICLE PROWLING 2ND DEGREE",
-        "offenseDate": "2026-12-23T17:16:43",
+        "description": "ASSAULT 2ND",
+        "offenseDate": "2026-12-23T13:17:18",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610080808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "BURGLARY 2ND",
+        "offenseDate": "2026-12-23T17:15:29",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 1ST",
+        "offenseDate": "2026-12-23T13:17:18",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
+        "disposition": "No PC Found",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DISORDERLY CONDUCT",
+        "offenseDate": "2026-12-23T13:17:18",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "INDECENT EXPOSURE",
+        "offenseDate": "2026-12-23T13:17:18",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "UNLAW POSS FIREARM",
+        "offenseDate": "2026-12-23T13:17:18",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
@@ -2322,7 +2322,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0348431",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -2333,7 +2333,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0348431",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
