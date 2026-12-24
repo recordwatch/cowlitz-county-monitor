@@ -611,14 +611,14 @@
     "bookedAt": "2026-12-23T08:43:07",
     "location": "E21",
     "arrestingAgency": "KEPD",
-    "bondTotal": 3000,
+    "bondTotal": 4000,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-12-23T08:53:38",
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610080908",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
@@ -629,7 +629,7 @@
         "offenseDate": "2026-12-23T11:38:17",
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610080908",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
@@ -645,6 +645,17 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 3000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-23T08:53:38",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0447118",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -4113,7 +4124,7 @@
     "bondTotal": 5000,
     "charges": [
       {
-        "description": "ROBBERY 2ND DEGREE",
+        "description": "ROBBERY 1ST DEGREE",
         "offenseDate": "2026-12-15T22:03:27",
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",

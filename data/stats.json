@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:15:25",
+  "generatedAt": "2026-12-24T09:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1176,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 340,
+      "count": 341,
       "pct": 13.6
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 311,
-      "pct": 12.4
+      "count": 312,
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
@@ -476,7 +476,7 @@
     "noBond": 39,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4111750
+    "totalBond": 4112750
   },
   "chargesPerBooking": 2.1
 }
