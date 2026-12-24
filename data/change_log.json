@@ -77,10 +77,10 @@
         "arrestingAgency": "WDPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0553861",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -677,7 +677,7 @@
     "bookedAt": "2026-12-23T08:43:07",
     "location": "E21",
     "arrestingAgency": "KEPD",
-    "bondTotal": 4000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -707,10 +707,10 @@
         "arrestingAgency": "KEPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0372696",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
