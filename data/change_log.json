@@ -1,5 +1,19 @@
 [
   {
+    "id": "143859-20261223154251",
+    "inmateNumber": "143859",
+    "name": "CLAYPOOL, RICKY LYNN",
+    "bookedAt": "2026-12-23T15:42:51",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T16:15:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "3676-20261223144900",
     "inmateNumber": "3676",
     "name": "FROSTAD, BENJAMIN MEKHAIL",
