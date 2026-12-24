@@ -106,7 +106,7 @@ and cell; each inmate's profile and charges sit in a hidden modal
   `https://api.github.com/repos/recordwatch/cowlitz-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`. The workflow's own `schedule:` stays as a backup.
 - It authenticates with a fine-grained GitHub token (Actions: read & write on
-  the county repos only). **The token expires in August 2027** — after that, runs
+  the county repos only). **The token expires Aug 20, 2027** — after that, runs
   silently fall back to GitHub's slow schedule. Renew the token and update
   the cron-job.org job before then.
 
