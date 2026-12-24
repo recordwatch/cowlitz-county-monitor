@@ -41,7 +41,7 @@
     "inmateNumber": "143859",
     "name": "CLAYPOOL, RICKY LYNN",
     "bookedAt": "2026-12-23T15:42:51",
-    "location": "1-PENDING BOOKING",
+    "location": "A13",
     "arrestingAgency": "KEPD",
     "bondTotal": 500,
     "charges": [
@@ -7072,7 +7072,7 @@
     "inmateNumber": "204275",
     "name": "GILSTRAP, PAUL TYSON",
     "bookedAt": "2026-12-08T04:48:54",
-    "location": "B25",
+    "location": "C13",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -15739,7 +15739,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "B23",
+    "location": "B21",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
