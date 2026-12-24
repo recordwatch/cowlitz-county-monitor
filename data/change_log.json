@@ -1,5 +1,31 @@
 [
   {
+    "id": "9330-20261224144910",
+    "inmateNumber": "9330",
+    "name": "SNOW, ALLEN DAVID",
+    "bookedAt": "2026-12-24T14:49:10",
+    "location": "INTAKE H2",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-24T14:52:04",
+        "arrestingAgency": "KEPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0449200",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T15:35:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "123345-20261224133647",
     "inmateNumber": "123345",
     "name": "CARSTEN, BLAKE ALLEN",
