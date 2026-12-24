@@ -189,7 +189,7 @@
         "offenseDate": "2026-12-24T01:08:59",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610080708",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
@@ -200,7 +200,7 @@
         "offenseDate": "2026-12-24T01:09:32",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610080708",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
@@ -1006,8 +1006,8 @@
         "warrantNumber": "2610080408",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "Secured",
-        "bondAmount": 2500
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "INTRODUCE CONTR SUB TO JAIL",
@@ -10815,10 +10815,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T13:55:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-24T12:35:21",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "34541-20261201120351",
