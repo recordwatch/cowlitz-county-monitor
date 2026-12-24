@@ -4,7 +4,7 @@
     "inmateNumber": "362085",
     "name": "JOHNSON, JESSE SHAWN",
     "bookedAt": "2026-12-24T10:11:51",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "KEPD",
     "bondTotal": 2000,
     "charges": [
@@ -76,10 +76,21 @@
         "offenseDate": "2026-12-24T03:01:23",
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610081008",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "POSS DRUG PARAPHERNALIA",
+        "offenseDate": "2026-12-24T04:15:30",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610081008",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
         "bondAmount": null
       },
       {
@@ -87,18 +98,7 @@
         "offenseDate": "2026-12-24T05:34:12",
         "arrestingAgency": "WSP",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "POSSESS DRUG PARAPHERNALIA",
-        "offenseDate": "2026-12-24T04:15:30",
-        "arrestingAgency": "WSP",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
+        "warrantNumber": "2610081008",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,
@@ -454,7 +454,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0313090",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "None",
         "bondAmount": null
       },
@@ -465,7 +465,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0426571",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -605,7 +605,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447805",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 500
       }
@@ -657,7 +657,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080908",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": "None",
         "bondAmount": null
       },
@@ -668,7 +668,7 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080908",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "SUPR",
         "bondType": null,
         "bondAmount": null
       },
@@ -679,7 +679,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0372696",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 3000
       },
@@ -690,7 +690,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0447118",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -753,7 +753,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "3A0145913",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -4745,10 +4745,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T02:55:20",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-24T11:15:26",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "342246-20261214213934",
