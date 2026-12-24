@@ -69,7 +69,7 @@
     "bookedAt": "2026-12-24T02:45:20",
     "location": "E24",
     "arrestingAgency": "WSP",
-    "bondTotal": 1500,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "DUI",
@@ -79,8 +79,8 @@
         "warrantNumber": "2610081008",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 25000
       },
       {
         "description": "POSS DRUG PARAPHERNALIA",
@@ -453,7 +453,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0313090",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "DIST",
         "bondType": "None",
         "bondAmount": null
@@ -482,37 +482,15 @@
     "bookedAt": "2026-12-23T12:51:20",
     "location": "INTAKE H5",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 150000,
     "charges": [
       {
-        "description": "THEFT 2ND DEGREE > $750",
-        "offenseDate": "2026-12-23T17:20:35",
+        "description": "ASSAULT 1ST",
+        "offenseDate": "2026-12-23T13:17:18",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "THEFT OF FIREARM",
-        "offenseDate": "2026-12-23T17:19:41",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
-      },
-      {
-        "description": "VEHICLE PROWLING 2ND DEGREE",
-        "offenseDate": "2026-12-23T17:16:43",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
+        "disposition": "No PC Found",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -525,8 +503,8 @@
         "warrantNumber": "2610080808",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 150000
       },
       {
         "description": "BURGLARY 2ND",
@@ -535,17 +513,6 @@
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080808",
         "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
-      {
-        "description": "ASSAULT 1ST",
-        "offenseDate": "2026-12-23T13:17:18",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": "2610080808",
-        "disposition": "No PC Found",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -573,8 +540,41 @@
         "bondAmount": null
       },
       {
+        "description": "THEFT 2ND DEGREE > $750",
+        "offenseDate": "2026-12-23T17:20:35",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT OF FIREARM",
+        "offenseDate": "2026-12-23T17:19:41",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
         "description": "UNLAW POSS FIREARM",
         "offenseDate": "2026-12-23T13:17:18",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610080808",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "VEHICLE PROWLING 2ND DEGREE",
+        "offenseDate": "2026-12-23T17:16:43",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080808",
@@ -1187,19 +1187,8 @@
     "bookedAt": "2026-12-22T12:24:02",
     "location": "A21",
     "arrestingAgency": "DOC",
-    "bondTotal": null,
+    "bondTotal": 20000,
     "charges": [
-      {
-        "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
-        "offenseDate": "2026-12-23T10:14:53",
-        "arrestingAgency": "DOC",
-        "court": "COWLITZ COUNTY SUPERIOR COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
       {
         "description": "DOC HOLD",
         "offenseDate": "2026-12-22T12:37:09",
@@ -1210,6 +1199,17 @@
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
+      },
+      {
+        "description": "SEX OFFEND/FLN FAIL TO REG 2 PRIORS",
+        "offenseDate": "2026-12-23T10:14:53",
+        "arrestingAgency": "DOC",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610081208",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 20000
       }
     ],
     "status": "in_custody",
@@ -7915,7 +7915,7 @@
         "arrestingAgency": "DOC",
         "court": "DOC COURT",
         "warrantNumber": "2310500128",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
