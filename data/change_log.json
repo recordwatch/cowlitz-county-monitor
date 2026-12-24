@@ -4,10 +4,33 @@
     "inmateNumber": "43454",
     "name": "RICH, JAMIE LEE",
     "bookedAt": "2026-12-23T15:57:21",
-    "location": "E14",
+    "location": "D21",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-23T16:07:29",
+        "arrestingAgency": "LVPD",
+        "court": "MENTAL HEALTH COURT",
+        "warrantNumber": "2010067008",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-23T16:06:41",
+        "arrestingAgency": "LVPD",
+        "court": "MENTAL HEALTH COURT",
+        "warrantNumber": "2010067108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-23T16:35:23",
     "releasedAt": null,
@@ -19,9 +42,32 @@
     "name": "CLAYPOOL, RICKY LYNN",
     "bookedAt": "2026-12-23T15:42:51",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
-    "bondTotal": null,
-    "charges": [],
+    "arrestingAgency": "KEPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-23T16:20:59",
+        "arrestingAgency": "KEPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a0272709",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-23T16:22:06",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6a0453172",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-23T16:15:28",
     "releasedAt": null,
@@ -468,7 +514,7 @@
     "inmateNumber": "21229",
     "name": "GRIFFIN, STEVEN LEROY",
     "bookedAt": "2026-12-22T18:39:39",
-    "location": "INTAKE H6",
+    "location": "C12",
     "arrestingAgency": "CCSO",
     "bondTotal": 35000,
     "charges": [
@@ -3129,7 +3175,7 @@
     "inmateNumber": "273068",
     "name": "SANDERS, JOSHUA MICHAEL",
     "bookedAt": "2026-12-17T07:49:07",
-    "location": "C12",
+    "location": "B10",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -3908,7 +3954,7 @@
     "inmateNumber": "167015",
     "name": "CISSELL, JOSHUA DAVID",
     "bookedAt": "2026-12-15T17:42:39",
-    "location": "C12",
+    "location": "B10",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
