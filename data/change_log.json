@@ -1,5 +1,31 @@
 [
   {
+    "id": "323817-20261224034348",
+    "inmateNumber": "323817",
+    "name": "BROCKWAY, BLAKE WILLIAM",
+    "bookedAt": "2026-12-24T03:43:48",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WDPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "HIT RUN UNATTENDED VEHICLE",
+        "offenseDate": "2026-12-24T03:44:54",
+        "arrestingAgency": "WDPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0553861",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T04:35:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362910-20261224024520",
     "inmateNumber": "362910",
     "name": "ESPINOZA, MONICA SUZANNE",
