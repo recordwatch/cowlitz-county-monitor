@@ -1,5 +1,19 @@
 [
   {
+    "id": "43454-20261223155721",
+    "inmateNumber": "43454",
+    "name": "RICH, JAMIE LEE",
+    "bookedAt": "2026-12-23T15:57:21",
+    "location": "E14",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T16:35:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "143859-20261223154251",
     "inmateNumber": "143859",
     "name": "CLAYPOOL, RICKY LYNN",
