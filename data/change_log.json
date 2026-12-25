@@ -4,10 +4,22 @@
     "inmateNumber": "53685",
     "name": "MILLIKAN, MICHAEL DOUGLAS",
     "bookedAt": "2026-12-25T13:51:10",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "PHYSICAL CONTROL",
+        "offenseDate": "2026-12-25T15:12:00",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0441739",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-25T14:35:31",
     "releasedAt": null,
