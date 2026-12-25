@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T14:15:25",
+  "generatedAt": "2026-12-25T14:35:31",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1190,
-    "bookingsObserved": 1024,
+    "bookingsTracked": 1191,
+    "bookingsObserved": 1025,
     "releasesObserved": 1038,
-    "inCustody": 152,
-    "uniquePeople": 1022
+    "inCustody": 153,
+    "uniquePeople": 1023
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-25",
-      "booked": 5,
+      "booked": 6,
       "released": 4
     }
   ],
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 203,
-      "pct": 17.2,
+      "count": 204,
+      "pct": 17.3,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 27,
-      "pct": 17.9
+      "pct": 17.8
     },
     {
       "name": "B",
       "count": 22,
-      "pct": 14.6
+      "pct": 14.5
     },
     {
       "name": "C",
-      "count": 17,
-      "pct": 11.3
+      "count": 18,
+      "pct": 11.8
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "E",
       "count": 16,
-      "pct": 10.6
+      "pct": 10.5
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17.9
+      "pct": 17.8
     },
     {
       "name": "H",
@@ -468,12 +468,12 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 23.9,
+    "currentMedianDaysHeld": 23.2,
     "currentLongestDaysHeld": 561.9
   },
   "bond": {
     "withBond": 116,
-    "noBond": 36,
+    "noBond": 37,
     "medianBond": 6500,
     "maxBond": 500000,
     "totalBond": 4311500

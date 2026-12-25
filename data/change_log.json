@@ -1,10 +1,24 @@
 [
   {
+    "id": "53685-20261225135110",
+    "inmateNumber": "53685",
+    "name": "MILLIKAN, MICHAEL DOUGLAS",
+    "bookedAt": "2026-12-25T13:51:10",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T14:35:31",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "100133-20261225132522",
     "inmateNumber": "100133",
     "name": "RICHTER, BRIAN DOUGLAS",
     "bookedAt": "2026-12-25T13:25:22",
-    "location": "1-PENDING BOOKING",
+    "location": "C10",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
