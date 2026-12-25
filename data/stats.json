@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T04:35:24",
+  "generatedAt": "2026-12-25T04:55:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1187,
-    "bookingsObserved": 1021,
+    "bookingsTracked": 1188,
+    "bookingsObserved": 1022,
     "releasesObserved": 1035,
-    "inCustody": 152,
+    "inCustody": 153,
     "uniquePeople": 1021
   },
   "bookingsByDay": [
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-25",
-      "booked": 2,
+      "booked": 3,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 341,
+      "count": 342,
       "pct": 13.5
     },
     {
       "name": "DWLS 3RD",
-      "count": 202,
-      "pct": 8
+      "count": 204,
+      "pct": 8.1
     },
     {
       "name": "DUI",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 439,
-      "pct": 37.3,
+      "count": 440,
+      "pct": 37.4,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 203,
-      "pct": 17.3,
+      "pct": 17.2,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 779,
+      "count": 780,
       "pct": 30.9
     },
     {
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 367,
-      "pct": 14.5
+      "count": 369,
+      "pct": 14.6
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -468,15 +468,15 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 23.5,
+    "currentMedianDaysHeld": 22.8,
     "currentLongestDaysHeld": 561.5
   },
   "bond": {
-    "withBond": 115,
+    "withBond": 116,
     "noBond": 37,
-    "medianBond": 6000,
+    "medianBond": 6500,
     "maxBond": 500000,
-    "totalBond": 4268500
+    "totalBond": 4280500
   },
   "chargesPerBooking": 2.1
 }
