@@ -4,7 +4,7 @@
     "inmateNumber": "360851",
     "name": "ARAIZA RIOS, JESUS HERIBERTO",
     "bookedAt": "2026-12-24T18:52:08",
-    "location": "B23",
+    "location": "G-G12",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -32,25 +32,36 @@
     "bookedAt": "2026-12-24T17:41:56",
     "location": "C13",
     "arrestingAgency": "LVPD",
-    "bondTotal": 3000,
+    "bondTotal": 4000,
     "charges": [
-      {
-        "description": "POSSESS ANOTHERS ID",
-        "offenseDate": "2026-12-24T18:15:06",
-        "arrestingAgency": "LVPD",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": null,
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
-      },
       {
         "description": "THEFT 3RD DEG",
         "offenseDate": "2026-12-24T17:45:32",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0407327",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "POSSESS ANOTHERS ID",
+        "offenseDate": "2026-12-24T18:15:06",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447760",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "POSSESS ANOTHERS ID",
+        "offenseDate": "2026-12-24T19:42:13",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447760",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -5179,7 +5190,7 @@
     "inmateNumber": "362630",
     "name": "FUGE, BRIAN SCOTT",
     "bookedAt": "2026-12-14T13:16:52",
-    "location": "A12",
+    "location": "G-G10",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
