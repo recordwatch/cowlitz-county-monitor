@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:55:29",
+  "generatedAt": "2026-12-25T00:15:42",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1185,
@@ -9,11 +9,6 @@
     "uniquePeople": 1021
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-25",
-      "booked": 6,
-      "released": 12
-    },
     {
       "date": "2026-11-26",
       "booked": 10,
@@ -158,6 +153,11 @@
       "date": "2026-12-24",
       "booked": 14,
       "released": 19
+    },
+    {
+      "date": "2026-12-25",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -394,13 +394,13 @@
     },
     {
       "name": "B",
-      "count": 21,
-      "pct": 13.9
+      "count": 22,
+      "pct": 14.6
     },
     {
       "name": "C",
-      "count": 19,
-      "pct": 12.6
+      "count": 18,
+      "pct": 11.9
     },
     {
       "name": "D",
