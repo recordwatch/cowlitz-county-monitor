@@ -1,5 +1,19 @@
 [
   {
+    "id": "333906-20261224174156",
+    "inmateNumber": "333906",
+    "name": "RAMIREZ, FRANCISCO JAVIER",
+    "bookedAt": "2026-12-24T17:41:56",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T18:09:33",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "9330-20261224144910",
     "inmateNumber": "9330",
     "name": "SNOW, ALLEN DAVID",
