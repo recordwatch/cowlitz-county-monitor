@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:15:27",
+  "generatedAt": "2026-12-25T09:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1189,
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 343,
-      "pct": 13.6
+      "pct": 13.5
     },
     {
       "name": "DWLS 3RD",
@@ -247,17 +247,17 @@
       "pct": 1.1
     },
     {
+      "name": "UNLAWFUL CAMPING",
+      "count": 25,
+      "pct": 1
+    },
+    {
       "name": "ASSAULT 3RD",
       "count": 24,
       "pct": 0.9
     },
     {
       "name": "THEFT 2ND DEGREE > $750",
-      "count": 24,
-      "pct": 0.9
-    },
-    {
-      "name": "UNLAWFUL CAMPING",
       "count": 24,
       "pct": 0.9
     }
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 314,
-      "pct": 12.4
+      "count": 316,
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 26,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 11.9
+      "pct": 11.8
     },
     {
       "name": "D",
-      "count": 10,
-      "pct": 6.6
+      "count": 11,
+      "pct": 7.2
     },
     {
       "name": "E",
       "count": 16,
-      "pct": 10.6
+      "pct": 10.5
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17.9
+      "pct": 17.8
     },
     {
       "name": "H",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 561.7
   },
   "bond": {
-    "withBond": 115,
-    "noBond": 37,
-    "medianBond": 7000,
+    "withBond": 116,
+    "noBond": 36,
+    "medianBond": 6500,
     "maxBond": 500000,
-    "totalBond": 4309500
+    "totalBond": 4311500
   },
   "chargesPerBooking": 2.1
 }

@@ -4,10 +4,33 @@
     "inmateNumber": "46752",
     "name": "MORRISON, RONALD CURTIS",
     "bookedAt": "2026-12-25T08:41:01",
-    "location": "1-PENDING BOOKING",
+    "location": "D12",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "UNLAWFUL CAMPING",
+        "offenseDate": "2026-12-25T08:46:44",
+        "arrestingAgency": "LVPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0378015",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "CARRY CONCEAL WEAPON",
+        "offenseDate": "2026-12-25T08:47:39",
+        "arrestingAgency": "LVPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0378015",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-25T09:15:27",
     "releasedAt": null,
