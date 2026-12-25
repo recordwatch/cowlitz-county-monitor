@@ -1,5 +1,19 @@
 [
   {
+    "id": "46752-20261225084101",
+    "inmateNumber": "46752",
+    "name": "MORRISON, RONALD CURTIS",
+    "bookedAt": "2026-12-25T08:41:01",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T09:15:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "35769-20261225041901",
     "inmateNumber": "35769",
     "name": "PARVI, MORGAN LEE JUSTINE",
