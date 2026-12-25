@@ -4,7 +4,7 @@
     "inmateNumber": "9330",
     "name": "SNOW, ALLEN DAVID",
     "bookedAt": "2026-12-24T14:49:10",
-    "location": "INTAKE H2",
+    "location": "A14",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -30,7 +30,7 @@
     "inmateNumber": "123345",
     "name": "CARSTEN, BLAKE ALLEN",
     "bookedAt": "2026-12-24T13:36:47",
-    "location": "INTAKE H1",
+    "location": "C13",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
