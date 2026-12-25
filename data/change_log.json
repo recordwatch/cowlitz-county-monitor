@@ -4,7 +4,7 @@
     "inmateNumber": "286154",
     "name": "LUKAS, AJ",
     "bookedAt": "2026-12-25T00:30:38",
-    "location": "1-PENDING BOOKING",
+    "location": "B23",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -32,7 +32,7 @@
     "bookedAt": "2026-12-25T00:23:09",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WDPD",
-    "bondTotal": 2000,
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -40,6 +40,50 @@
         "arrestingAgency": "WDPD",
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0177844",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-25T12:24:23",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0177844",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-25T12:24:03",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0177844",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2026-12-25T12:24:16",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0284228",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-25T12:24:26",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0295347",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
