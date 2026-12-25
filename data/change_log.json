@@ -1,5 +1,31 @@
 [
   {
+    "id": "362918-20261224210013",
+    "inmateNumber": "362918",
+    "name": "SMITH, DAVID GUTHRIE",
+    "bookedAt": "2026-12-24T21:00:13",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-24T21:02:20",
+        "arrestingAgency": null,
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01019237",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T21:35:40",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "318337-20261224194636",
     "inmateNumber": "318337",
     "name": "ANTON, TORGY",

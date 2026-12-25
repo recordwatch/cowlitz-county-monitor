@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T21:15:25",
+  "generatedAt": "2026-12-24T21:35:40",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1182,
-    "bookingsObserved": 1016,
+    "bookingsTracked": 1183,
+    "bookingsObserved": 1017,
     "releasesObserved": 1032,
-    "inCustody": 150,
-    "uniquePeople": 1018
+    "inCustody": 151,
+    "uniquePeople": 1019
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 11,
+      "booked": 12,
       "released": 17
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 187,
+      "count": 188,
       "pct": 7.5
     },
     {
@@ -184,7 +184,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 172,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "CONTEMPT OF COURT",
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 366,
+      "count": 367,
       "pct": 14.6
     },
     {
@@ -468,15 +468,15 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 25.5,
+    "currentMedianDaysHeld": 24,
     "currentLongestDaysHeld": 561.2
   },
   "bond": {
-    "withBond": 114,
+    "withBond": 115,
     "noBond": 36,
-    "medianBond": 6500,
+    "medianBond": 6000,
     "maxBond": 500000,
-    "totalBond": 4262500
+    "totalBond": 4263500
   },
   "chargesPerBooking": 2.1
 }
