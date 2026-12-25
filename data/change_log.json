@@ -32,8 +32,20 @@
     "bookedAt": "2026-12-25T00:23:09",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WDPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-25T12:24:44",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0177844",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-25T00:55:22",
     "releasedAt": null,
@@ -44,7 +56,7 @@
     "inmateNumber": "350008",
     "name": "GRIFFIN, BRETT JAMES",
     "bookedAt": "2026-12-24T22:04:08",
-    "location": "A25",
+    "location": "B25",
     "arrestingAgency": "KAPD",
     "bondTotal": 1000,
     "charges": [
