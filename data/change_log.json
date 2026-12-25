@@ -1,5 +1,19 @@
 [
   {
+    "id": "14292-20261224220305",
+    "inmateNumber": "14292",
+    "name": "GREEN, TODDRA KARLEE ANNE",
+    "bookedAt": "2026-12-24T22:03:05",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T22:35:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362918-20261224210013",
     "inmateNumber": "362918",
     "name": "SMITH, DAVID GUTHRIE",
