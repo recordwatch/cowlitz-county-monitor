@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T19:15:32",
+  "generatedAt": "2026-12-24T19:35:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1180,
-    "bookingsObserved": 1014,
-    "releasesObserved": 1031,
+    "bookingsTracked": 1181,
+    "bookingsObserved": 1015,
+    "releasesObserved": 1032,
     "inCustody": 149,
-    "uniquePeople": 1016
+    "uniquePeople": 1017
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 9,
-      "released": 16
+      "booked": 10,
+      "released": 17
     }
   ],
   "topCharges": [
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI",
-      "count": 186,
-      "pct": 7.4
+      "count": 187,
+      "pct": 7.5
     },
     {
       "name": "DOC HOLD",
@@ -266,13 +266,13 @@
     {
       "name": "LVPD",
       "count": 436,
-      "pct": 37.3,
+      "pct": 37.2,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 203,
-      "pct": 17.4,
+      "pct": 17.3,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 143,
-      "pct": 12.2,
+      "count": 144,
+      "pct": 12.3,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 365,
+      "count": 366,
       "pct": 14.6
     },
     {
@@ -439,7 +439,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1031,
+    "releasedCount": 1032,
     "medianDays": 2,
     "meanDays": 13.1,
     "buckets": [
@@ -453,7 +453,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 100
+        "count": 101
       },
       {
         "label": "1–4 weeks",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 561.1
   },
   "bond": {
-    "withBond": 114,
-    "noBond": 35,
-    "medianBond": 6500,
+    "withBond": 113,
+    "noBond": 36,
+    "medianBond": 7000,
     "maxBond": 500000,
-    "totalBond": 4260750
+    "totalBond": 4260500
   },
   "chargesPerBooking": 2.1
 }
