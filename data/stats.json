@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:55:23",
+  "generatedAt": "2026-12-24T23:15:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1185,
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 341,
-      "pct": 13.6
+      "pct": 13.5
     },
     {
       "name": "DWLS 3RD",
@@ -192,18 +192,18 @@
       "pct": 3
     },
     {
+      "name": "PROTECTION ORDER VIOLATION",
+      "count": 73,
+      "pct": 2.9
+    },
+    {
       "name": "OBSTRUCTING PUBLIC SERVANT",
       "count": 73,
       "pct": 2.9
     },
     {
-      "name": "PROTECTION ORDER VIOLATION",
-      "count": 72,
-      "pct": 2.9
-    },
-    {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 62,
+      "count": 63,
       "pct": 2.5
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 437,
+      "count": 438,
       "pct": 37.3,
       "label": "Longview Police"
     },
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 775,
-      "pct": 30.8
+      "count": 779,
+      "pct": 30.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 561.3
   },
   "bond": {
-    "withBond": 114,
-    "noBond": 37,
-    "medianBond": 6500,
+    "withBond": 115,
+    "noBond": 36,
+    "medianBond": 6000,
     "maxBond": 500000,
-    "totalBond": 4262500
+    "totalBond": 4266000
   },
   "chargesPerBooking": 2.1
 }
