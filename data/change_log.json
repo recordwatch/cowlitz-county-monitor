@@ -1,5 +1,19 @@
 [
   {
+    "id": "342025-20261225002309",
+    "inmateNumber": "342025",
+    "name": "GARCIA TOMAS, MAICON EZEQUIEL",
+    "bookedAt": "2026-12-25T00:23:09",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T00:55:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "350008-20261224220408",
     "inmateNumber": "350008",
     "name": "GRIFFIN, BRETT JAMES",
@@ -90,10 +104,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T22:35:25",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-25T00:55:22",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "362918-20261224210013",
