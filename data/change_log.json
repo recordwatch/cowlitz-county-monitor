@@ -30,7 +30,7 @@
     "inmateNumber": "123345",
     "name": "CARSTEN, BLAKE ALLEN",
     "bookedAt": "2026-12-24T13:36:47",
-    "location": "C13",
+    "location": "INTAKE H2",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -854,7 +854,7 @@
     "inmateNumber": "61295",
     "name": "HANSEN, MICHAEL NICHOLAS CHARLES",
     "bookedAt": "2026-12-23T02:04:53",
-    "location": "B22",
+    "location": "B21",
     "arrestingAgency": "LVPD",
     "bondTotal": 75000,
     "charges": [
@@ -1585,7 +1585,7 @@
     "inmateNumber": "188083",
     "name": "ANDREWS, JONATHAN JAMES",
     "bookedAt": "2026-12-21T16:31:23",
-    "location": "B22",
+    "location": "B11",
     "arrestingAgency": "KEPD",
     "bondTotal": 100000,
     "charges": [
@@ -10233,7 +10233,7 @@
     "inmateNumber": "362288",
     "name": "PURSE, JUSTIN DAVID",
     "bookedAt": "2026-12-02T11:54:42",
-    "location": "B21",
+    "location": "B22",
     "arrestingAgency": "LVPD",
     "bondTotal": 25000,
     "charges": [
@@ -16237,7 +16237,7 @@
     "inmateNumber": "39650",
     "name": "JOHNSTON, JAREMY NORMAN",
     "bookedAt": "2026-11-20T09:20:07",
-    "location": "B21",
+    "location": "B22",
     "arrestingAgency": "CCCD",
     "bondTotal": 200000,
     "charges": [
@@ -18020,7 +18020,7 @@
     "inmateNumber": "358851",
     "name": "LEVAN, MIKHAIL QUINCY",
     "bookedAt": "2026-11-17T20:04:18",
-    "location": "B21",
+    "location": "B22",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -22217,7 +22217,7 @@
     "inmateNumber": "110060",
     "name": "THOMPSON RISMOEN, BRYAN MATTHEW",
     "bookedAt": "2026-11-09T19:13:29",
-    "location": "B21",
+    "location": "B22",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -32736,7 +32736,7 @@
     "inmateNumber": "26256",
     "name": "JOHNSON, ERIC ALAN",
     "bookedAt": "2026-10-19T00:25:31",
-    "location": "B21",
+    "location": "B22",
     "arrestingAgency": "KEPD",
     "bondTotal": 40000,
     "charges": [
