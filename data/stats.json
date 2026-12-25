@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T00:55:22",
+  "generatedAt": "2026-12-25T01:15:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1186,
-    "bookingsObserved": 1020,
+    "bookingsTracked": 1187,
+    "bookingsObserved": 1021,
     "releasesObserved": 1035,
-    "inCustody": 151,
+    "inCustody": 152,
     "uniquePeople": 1021
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-25",
-      "booked": 1,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 183,
+      "count": 184,
       "pct": 7.3
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 438,
+      "count": 439,
       "pct": 37.3,
       "label": "Longview Police"
     },
@@ -278,13 +278,13 @@
     {
       "name": "KEPD",
       "count": 165,
-      "pct": 14.1,
+      "pct": 14,
       "label": "Kelso Police"
     },
     {
       "name": "CCCD",
       "count": 144,
-      "pct": 12.3,
+      "pct": 12.2,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -296,13 +296,13 @@
     {
       "name": "WSP",
       "count": 64,
-      "pct": 5.5,
+      "pct": 5.4,
       "label": "Washington State Patrol"
     },
     {
       "name": "WDPD",
-      "count": 34,
-      "pct": 2.9,
+      "count": 35,
+      "pct": 3,
       "label": "Woodland Police"
     },
     {
@@ -333,7 +333,7 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 686,
-      "pct": 27.3
+      "pct": 27.2
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 155,
+      "count": 156,
       "pct": 6.2
     },
     {
@@ -468,12 +468,12 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 24.2,
-    "currentLongestDaysHeld": 561.3
+    "currentMedianDaysHeld": 23.4,
+    "currentLongestDaysHeld": 561.4
   },
   "bond": {
     "withBond": 114,
-    "noBond": 37,
+    "noBond": 38,
     "medianBond": 6500,
     "maxBond": 500000,
     "totalBond": 4262500

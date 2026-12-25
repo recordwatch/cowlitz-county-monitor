@@ -1,11 +1,37 @@
 [
   {
+    "id": "286154-20261225003038",
+    "inmateNumber": "286154",
+    "name": "LUKAS, AJ",
+    "bookedAt": "2026-12-25T00:30:38",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-25T00:38:27",
+        "arrestingAgency": "LVPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2410031608",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T01:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "342025-20261225002309",
     "inmateNumber": "342025",
     "name": "GARCIA TOMAS, MAICON EZEQUIEL",
     "bookedAt": "2026-12-25T00:23:09",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "WDPD",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
