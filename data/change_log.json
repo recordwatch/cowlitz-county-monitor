@@ -1,5 +1,31 @@
 [
   {
+    "id": "318337-20261224194636",
+    "inmateNumber": "318337",
+    "name": "ANTON, TORGY",
+    "bookedAt": "2026-12-24T19:46:36",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-24T19:48:17",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0075501",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T20:35:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "360851-20261224185208",
     "inmateNumber": "360851",
     "name": "ARAIZA RIOS, JESUS HERIBERTO",
