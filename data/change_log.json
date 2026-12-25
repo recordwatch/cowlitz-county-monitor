@@ -4,9 +4,9 @@
     "inmateNumber": "35769",
     "name": "PARVI, MORGAN LEE JUSTINE",
     "bookedAt": "2026-12-25T04:19:01",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H8",
     "arrestingAgency": "LVPD",
-    "bondTotal": 12000,
+    "bondTotal": 42000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -32,6 +32,17 @@
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-25T04:25:32",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0098033",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 10000
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-12-25T04:22:36",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
@@ -40,6 +51,39 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-25T04:28:35",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0279323",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 10000
+      },
+      {
+        "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
+        "offenseDate": "2026-12-25T04:30:37",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0279323",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-25T04:26:41",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A098035",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 10000
       }
     ],
     "status": "in_custody",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:55:24",
+  "generatedAt": "2026-12-25T05:15:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1188,
@@ -163,12 +163,12 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 342,
-      "pct": 13.5
+      "count": 343,
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
-      "count": 204,
+      "count": 206,
       "pct": 8.1
     },
     {
@@ -249,17 +249,17 @@
     {
       "name": "ASSAULT 3RD",
       "count": 24,
-      "pct": 1
+      "pct": 0.9
     },
     {
       "name": "THEFT 2ND DEGREE > $750",
       "count": 24,
-      "pct": 1
+      "pct": 0.9
     },
     {
       "name": "UNLAWFUL CAMPING",
       "count": 24,
-      "pct": 1
+      "pct": 0.9
     }
   ],
   "topAgencies": [
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 780,
-      "pct": 30.9
+      "count": 784,
+      "pct": 31
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 686,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 28,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 15.1
+      "pct": 15
     },
     {
       "name": "C",
@@ -405,7 +405,7 @@
     {
       "name": "D",
       "count": 10,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "E",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17.8
+      "pct": 17.6
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.9
+      "count": 7,
+      "pct": 4.6
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.6
+      "pct": 8.5
     }
   ],
   "stay": {
@@ -476,7 +476,7 @@
     "noBond": 37,
     "medianBond": 6500,
     "maxBond": 500000,
-    "totalBond": 4280500
+    "totalBond": 4310500
   },
   "chargesPerBooking": 2.1
 }
