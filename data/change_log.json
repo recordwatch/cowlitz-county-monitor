@@ -4,7 +4,7 @@
     "inmateNumber": "286154",
     "name": "LUKAS, AJ",
     "bookedAt": "2026-12-25T00:30:38",
-    "location": "B23",
+    "location": "INTAKE H1",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -30,7 +30,7 @@
     "inmateNumber": "342025",
     "name": "GARCIA TOMAS, MAICON EZEQUIEL",
     "bookedAt": "2026-12-25T00:23:09",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H6",
     "arrestingAgency": "WDPD",
     "bondTotal": 6000,
     "charges": [
