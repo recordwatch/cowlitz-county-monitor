@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T22:35:25",
+  "generatedAt": "2026-12-24T22:55:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1184,
-    "bookingsObserved": 1018,
-    "releasesObserved": 1033,
+    "bookingsTracked": 1185,
+    "bookingsObserved": 1019,
+    "releasesObserved": 1034,
     "inCustody": 151,
-    "uniquePeople": 1020
+    "uniquePeople": 1021
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 13,
-      "released": 18
+      "booked": 14,
+      "released": 19
     }
   ],
   "topCharges": [
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 199,
-      "pct": 7.9
+      "count": 201,
+      "pct": 8
     },
     {
       "name": "DUI",
@@ -313,8 +313,8 @@
     },
     {
       "name": "KAPD",
-      "count": 12,
-      "pct": 1,
+      "count": 13,
+      "pct": 1.1,
       "label": "KAPD"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 775,
-      "pct": 30.9
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -352,7 +352,7 @@
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
-      "count": 87,
+      "count": 88,
       "pct": 3.5
     },
     {
@@ -367,7 +367,7 @@
     },
     {
       "name": "KALAMA MUNICIPAL COURT",
-      "count": 15,
+      "count": 16,
       "pct": 0.6
     },
     {
@@ -389,63 +389,63 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 30,
-      "pct": 20.1
+      "count": 28,
+      "pct": 18.5
     },
     {
       "name": "B",
       "count": 21,
-      "pct": 14.1
+      "pct": 13.9
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 12.8
+      "pct": 12.6
     },
     {
       "name": "D",
       "count": 10,
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "name": "E",
       "count": 16,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "F",
       "count": 7,
-      "pct": 4.7
+      "pct": 4.6
     },
     {
       "name": "G",
-      "count": 25,
-      "pct": 16.8
+      "count": 27,
+      "pct": 17.9
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "INTAKE",
-      "count": 4,
-      "pct": 2.7
+      "count": 6,
+      "pct": 4
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.7
+      "pct": 8.6
     }
   ],
   "stay": {
-    "releasedCount": 1033,
+    "releasedCount": 1034,
     "medianDays": 2,
     "meanDays": 13.1,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 349
+        "count": 350
       },
       {
         "label": "1–3 days",
@@ -469,7 +469,7 @@
       }
     ],
     "currentMedianDaysHeld": 24.1,
-    "currentLongestDaysHeld": 561.2
+    "currentLongestDaysHeld": 561.3
   },
   "bond": {
     "withBond": 114,
