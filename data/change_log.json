@@ -4,7 +4,7 @@
     "inmateNumber": "220277",
     "name": "KEITH, NICHOLAS ALEXANDER",
     "bookedAt": "2026-12-26T01:04:05",
-    "location": "INTAKE H6",
+    "location": "C10",
     "arrestingAgency": "LVPD",
     "bondTotal": null,
     "charges": [
@@ -68,10 +68,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-26T00:35:25",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-26T02:15:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "299105-20261225231805",
