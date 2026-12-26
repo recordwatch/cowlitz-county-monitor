@@ -1138,7 +1138,7 @@
     "inmateNumber": "3676",
     "name": "FROSTAD, BENJAMIN MEKHAIL",
     "bookedAt": "2026-12-23T14:49:00",
-    "location": "A21",
+    "location": "A20",
     "arrestingAgency": "CCSO",
     "bondTotal": 500,
     "charges": [
@@ -14101,7 +14101,7 @@
     "inmateNumber": "360153",
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
-    "location": "F12",
+    "location": "F13",
     "arrestingAgency": "CCSO",
     "bondTotal": 20000,
     "charges": [
