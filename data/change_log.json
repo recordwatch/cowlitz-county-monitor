@@ -179,7 +179,7 @@
     "inmateNumber": "46752",
     "name": "MORRISON, RONALD CURTIS",
     "bookedAt": "2026-12-25T08:41:01",
-    "location": "D12",
+    "location": "D23",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
@@ -1342,7 +1342,7 @@
     "inmateNumber": "193124",
     "name": "DANIEL, HALEY MARIE",
     "bookedAt": "2026-12-23T08:43:07",
-    "location": "E14",
+    "location": "D12",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
