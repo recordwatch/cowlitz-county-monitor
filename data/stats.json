@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T01:35:24",
+  "generatedAt": "2026-12-26T01:55:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1193,
-    "bookingsObserved": 1027,
+    "bookingsTracked": 1194,
+    "bookingsObserved": 1028,
     "releasesObserved": 1038,
-    "inCustody": 155,
+    "inCustody": 156,
     "uniquePeople": 1025
   },
   "bookingsByDay": [
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 343,
-      "pct": 13.5
+      "count": 345,
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
@@ -248,7 +248,7 @@
     },
     {
       "name": "UNLAWFUL CAMPING",
-      "count": 25,
+      "count": 26,
       "pct": 1
     },
     {
@@ -265,20 +265,20 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 444,
+      "count": 445,
       "pct": 37.6,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 204,
-      "pct": 17.3,
+      "pct": 17.2,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 165,
-      "pct": 14,
+      "pct": 13.9,
       "label": "Kelso Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 789,
-      "pct": 31.1
+      "count": 792,
+      "pct": 31.2
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -343,7 +343,7 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 316,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "DOC COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 28,
-      "pct": 18.1
+      "pct": 17.9
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 14.8
+      "pct": 14.7
     },
     {
       "name": "C",
       "count": 19,
-      "pct": 12.3
+      "pct": 12.2
     },
     {
       "name": "D",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 7,
-      "pct": 4.5
+      "count": 8,
+      "pct": 5.1
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.4
+      "pct": 8.3
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 23.6,
+    "currentMedianDaysHeld": 23.1,
     "currentLongestDaysHeld": 562.4
   },
   "bond": {
     "withBond": 119,
-    "noBond": 36,
+    "noBond": 37,
     "medianBond": 6000,
     "maxBond": 500000,
     "totalBond": 4315500
