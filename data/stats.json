@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T00:15:21",
+  "generatedAt": "2026-12-26T00:35:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1192,
-    "bookingsObserved": 1026,
+    "bookingsTracked": 1193,
+    "bookingsObserved": 1027,
     "releasesObserved": 1038,
-    "inCustody": 154,
-    "uniquePeople": 1024
+    "inCustody": 155,
+    "uniquePeople": 1025
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-25",
-      "booked": 7,
+      "booked": 8,
       "released": 4
     },
     {
@@ -179,7 +179,7 @@
     {
       "name": "DOC HOLD",
       "count": 184,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "THEFT 3RD DEG",
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 63,
+      "count": 64,
       "pct": 2.5
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 443,
-      "pct": 37.5,
+      "count": 444,
+      "pct": 37.6,
       "label": "Longview Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 788,
+      "count": 789,
       "pct": 31.1
     },
     {
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 28,
-      "pct": 18.2
+      "pct": 18.1
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 14.9
+      "pct": 14.8
     },
     {
       "name": "C",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 16,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17.5
+      "pct": 17.4
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 6,
-      "pct": 3.9
+      "count": 7,
+      "pct": 4.5
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 562.3
   },
   "bond": {
-    "withBond": 118,
+    "withBond": 119,
     "noBond": 36,
     "medianBond": 6000,
     "maxBond": 500000,
-    "totalBond": 4314500
+    "totalBond": 4315500
   },
   "chargesPerBooking": 2.1
 }
