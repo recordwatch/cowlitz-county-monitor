@@ -1,5 +1,53 @@
 [
   {
+    "id": "299105-20261225231805",
+    "inmateNumber": "299105",
+    "name": "AISEK, VIVA",
+    "bookedAt": "2026-12-25T23:18:05",
+    "location": "INTAKE H3",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "HIT & RUN",
+        "offenseDate": "2026-12-25T23:34:32",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0436075",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2026-12-25T23:26:41",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0436076",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-25T23:31:37",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0436076",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T00:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "53685-20261225135110",
     "inmateNumber": "53685",
     "name": "MILLIKAN, MICHAEL DOUGLAS",
