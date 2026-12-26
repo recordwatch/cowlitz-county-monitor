@@ -1,5 +1,42 @@
 [
   {
+    "id": "9611-20261226103933",
+    "inmateNumber": "9611",
+    "name": "ATKINSON, KEVIN WAYNE",
+    "bookedAt": "2026-12-26T10:39:33",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY 2ND",
+        "offenseDate": "2026-12-26T10:45:30",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-26T10:46:10",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T11:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "35074-20261226100839",
     "inmateNumber": "35074",
     "name": "FREEMAN, CORY EUGENE",
