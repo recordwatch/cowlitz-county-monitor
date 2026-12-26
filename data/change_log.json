@@ -1,5 +1,31 @@
 [
   {
+    "id": "35074-20261226100839",
+    "inmateNumber": "35074",
+    "name": "FREEMAN, CORY EUGENE",
+    "bookedAt": "2026-12-26T10:08:39",
+    "location": "A11",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-26T10:10:26",
+        "arrestingAgency": "CCCD",
+        "court": "MENTAL HEALTH COURT",
+        "warrantNumber": "2510032308",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T10:55:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "220277-20261226010405",
     "inmateNumber": "220277",
     "name": "KEITH, NICHOLAS ALEXANDER",
