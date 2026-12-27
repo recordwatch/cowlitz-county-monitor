@@ -1,5 +1,31 @@
 [
   {
+    "id": "66129-20261226184136",
+    "inmateNumber": "66129",
+    "name": "MENDOZA, JOSE",
+    "bookedAt": "2026-12-26T18:41:36",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-26T18:43:56",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6a04444737",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T19:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "201154-20261226171657",
     "inmateNumber": "201154",
     "name": "THOMAS, ZANDER MALIK",
