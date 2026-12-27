@@ -1,5 +1,31 @@
 [
   {
+    "id": "201907-20261227111902",
+    "inmateNumber": "201907",
+    "name": "WEESE, AARON TIMOTHY DESTIN",
+    "bookedAt": "2026-12-27T11:19:02",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-27T11:21:16",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0418206",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T11:55:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "93404-20261227090818",
     "inmateNumber": "93404",
     "name": "POTTS, BRENDEN DAVID",

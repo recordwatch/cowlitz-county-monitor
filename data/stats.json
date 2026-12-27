@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T11:35:24",
+  "generatedAt": "2026-12-27T11:55:27",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1204,
-    "bookingsObserved": 1038,
+    "bookingsTracked": 1205,
+    "bookingsObserved": 1039,
     "releasesObserved": 1044,
-    "inCustody": 160,
+    "inCustody": 161,
     "uniquePeople": 1033
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 3,
+      "booked": 4,
       "released": 2
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 349,
+      "count": 350,
       "pct": 13.6
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 448,
+      "count": 449,
       "pct": 37.6,
       "label": "Longview Police"
     },
@@ -284,7 +284,7 @@
     {
       "name": "CCCD",
       "count": 145,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 797,
+      "count": 798,
       "pct": 31.1
     },
     {
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 563.8
   },
   "bond": {
-    "withBond": 121,
+    "withBond": 122,
     "noBond": 39,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4321500
+    "totalBond": 4322500
   },
   "chargesPerBooking": 2.1
 }
