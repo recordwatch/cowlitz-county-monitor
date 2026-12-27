@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T02:55:29",
+  "generatedAt": "2026-12-27T03:15:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1201,
-    "bookingsObserved": 1035,
+    "bookingsTracked": 1203,
+    "bookingsObserved": 1037,
     "releasesObserved": 1043,
-    "inCustody": 158,
-    "uniquePeople": 1031
+    "inCustody": 160,
+    "uniquePeople": 1033
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 0,
+      "booked": 2,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 345,
+      "count": 346,
       "pct": 13.5
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 173,
+      "count": 174,
       "pct": 6.8
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "CRIM TRESPASS 1ST",
-      "count": 30,
+      "count": 31,
       "pct": 1.2
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 447,
-      "pct": 37.6,
+      "pct": 37.5,
       "label": "Longview Police"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "KEPD",
-      "count": 167,
-      "pct": 14,
+      "count": 169,
+      "pct": 14.2,
       "label": "Kelso Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 793,
-      "pct": 31.1
+      "count": 796,
+      "pct": 31.2
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -338,12 +338,12 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 374,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 318,
-      "pct": 12.5
+      "pct": 12.4
     },
     {
       "name": "DOC COURT",
@@ -468,15 +468,15 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 22.6,
+    "currentMedianDaysHeld": 21.4,
     "currentLongestDaysHeld": 563.4
   },
   "bond": {
-    "withBond": 119,
-    "noBond": 39,
-    "medianBond": 6000,
+    "withBond": 120,
+    "noBond": 40,
+    "medianBond": 5500,
     "maxBond": 500000,
-    "totalBond": 4316000
+    "totalBond": 4319000
   },
   "chargesPerBooking": 2.1
 }
