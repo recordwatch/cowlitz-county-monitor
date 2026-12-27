@@ -1,5 +1,19 @@
 [
   {
+    "id": "77379-20261226230420",
+    "inmateNumber": "77379",
+    "name": "RENSHAW, RANDAL H",
+    "bookedAt": "2026-12-26T23:04:20",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T23:55:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "66129-20261226184136",
     "inmateNumber": "66129",
     "name": "MENDOZA, JOSE",
