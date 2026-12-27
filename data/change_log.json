@@ -4,10 +4,22 @@
     "inmateNumber": "201154",
     "name": "THOMAS, ZANDER MALIK",
     "bookedAt": "2026-12-26T17:16:57",
-    "location": "1-PENDING BOOKING",
+    "location": "A14",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "offenseDate": "2026-12-26T17:26:05",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2620074708",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-26T17:55:23",
     "releasedAt": null,
