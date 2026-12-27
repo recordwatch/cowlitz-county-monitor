@@ -105,10 +105,13 @@ and cell; each inmate's profile and charges sit in a hidden modal
   every 20 minutes (measured 2026-12-21: median gap 20 min over the last 100 runs) to
   `https://api.github.com/repos/recordwatch/cowlitz-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`. The workflow's own `schedule:` stays as a backup.
-- It authenticates with a fine-grained GitHub token (Actions: read & write on
-  the county repos only). **The token expires Aug 20, 2027** — after that, runs
-  silently fall back to GitHub's slow schedule. Renew the token and update
-  the cron-job.org job before then.
+- Each cron-job.org job has its own fine-grained GitHub token (Actions:
+  read & write); it is not one shared token (corrected 2026-12-27). This
+  repo's is **"cowlitz"**, which **expires Aug 9, 2027** (matched by name in GitHub's token list on 2026-12-27; not yet confirmed from a run). After
+  that, runs silently fall back to GitHub's slow schedule: renew it and
+  update the job's `Authorization` header before then. To see which token a job sends, open its latest attempt's DETAILS in
+  cron-job.org: GitHub's reply header `github-authentication-token-expiration`
+  is that token's expiry date.
 
 ## Data files
 - `data/change_log.json` — every booking ever seen, newest `bookedAt` first;
