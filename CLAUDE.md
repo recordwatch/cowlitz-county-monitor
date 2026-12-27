@@ -17,11 +17,9 @@
 ## Pending verification
 Built and merged but not yet seen in production. Remove an item once it's
 confirmed, noting the date and evidence.
-1. **Reappearance** (added 2026-12-09): the first real `REAPPEARED` line in a
-   run log. Check that booking keeps its earlier release in
-   `releaseReversals` and has no duplicate record.
 
 **Verified:**
+- 2026-12-27: Reappearance (added 2026-12-09). Inmate 23827 (`23827-20261212191150`, booked 2026-12-12T19:11:50): released `detected` 2026-12-12T20:35:18, listed again at 20:55:18, and the undone release is kept in `releaseReversals` (1 entry). On `main` the booking has one record only (no duplicate for that inmate number) and was later released again 2026-12-21T15:55:23 `detected`. Checked in the data; the `REAPPEARED` log line itself was not read. It is the only reversal in 1,201 rows.
 - 2026-12-09: Release labels (`labelDetectedReleases()`, PR #7). First run
   after the merge (run 48387627585, 19:35 UTC) logged `LABELED: 804 earlier
   releases`, 0 new, 981 rows, 177 in custody. The next run (48391523437)
