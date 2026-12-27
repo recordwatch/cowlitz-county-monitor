@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:55:22",
+  "generatedAt": "2026-12-27T07:15:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1203,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 346,
-      "pct": 13.5
+      "count": 349,
+      "pct": 13.6
     },
     {
       "name": "DWLS 3RD",
@@ -199,7 +199,7 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 73,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 693,
+      "count": 695,
       "pct": 27.1
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 318,
-      "pct": 12.4
+      "count": 320,
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
@@ -476,7 +476,7 @@
     "noBond": 40,
     "medianBond": 5500,
     "maxBond": 500000,
-    "totalBond": 4319000
+    "totalBond": 4321000
   },
   "chargesPerBooking": 2.1
 }
