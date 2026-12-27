@@ -1,5 +1,19 @@
 [
   {
+    "id": "201154-20261226171657",
+    "inmateNumber": "201154",
+    "name": "THOMAS, ZANDER MALIK",
+    "bookedAt": "2026-12-26T17:16:57",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T17:55:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "9611-20261226103933",
     "inmateNumber": "9611",
     "name": "ATKINSON, KEVIN WAYNE",
@@ -279,7 +293,7 @@
     "inmateNumber": "35769",
     "name": "PARVI, MORGAN LEE JUSTINE",
     "bookedAt": "2026-12-25T04:19:01",
-    "location": "INTAKE H8",
+    "location": "E22",
     "arrestingAgency": "LVPD",
     "bondTotal": 42000,
     "charges": [
