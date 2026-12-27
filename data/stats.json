@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T00:15:25",
+  "generatedAt": "2026-12-27T00:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1199,
-    "bookingsObserved": 1033,
+    "bookingsTracked": 1201,
+    "bookingsObserved": 1035,
     "releasesObserved": 1042,
-    "inCustody": 157,
-    "uniquePeople": 1029
+    "inCustody": 159,
+    "uniquePeople": 1031
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 6,
+      "booked": 8,
       "released": 4
     },
     {
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI",
-      "count": 192,
-      "pct": 7.5
+      "count": 193,
+      "pct": 7.6
     },
     {
       "name": "DOC HOLD",
@@ -271,13 +271,13 @@
     },
     {
       "name": "CCSO",
-      "count": 205,
+      "count": 206,
       "pct": 17.3,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
-      "count": 166,
+      "count": 167,
       "pct": 14,
       "label": "Kelso Police"
     },
@@ -308,7 +308,7 @@
     {
       "name": "CRPD",
       "count": 22,
-      "pct": 1.9,
+      "pct": 1.8,
       "label": "Castle Rock Police"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 372,
+      "count": 373,
       "pct": 14.6
     },
     {
@@ -390,27 +390,27 @@
     {
       "name": "A",
       "count": 31,
-      "pct": 19.9
+      "pct": 19.6
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 14.7
+      "pct": 14.6
     },
     {
       "name": "C",
       "count": 20,
-      "pct": 12.8
+      "pct": 12.7
     },
     {
       "name": "D",
       "count": 12,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "E",
       "count": 16,
-      "pct": 10.3
+      "pct": 10.1
     },
     {
       "name": "F",
@@ -420,22 +420,22 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 16.7
+      "pct": 16.5
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.9
+      "count": 5,
+      "pct": 3.2
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8.3
+      "pct": 8.2
     }
   ],
   "stay": {
@@ -468,15 +468,15 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 23.6,
+    "currentMedianDaysHeld": 21.3,
     "currentLongestDaysHeld": 563.3
   },
   "bond": {
-    "withBond": 118,
-    "noBond": 39,
+    "withBond": 119,
+    "noBond": 40,
     "medianBond": 6000,
     "maxBond": 500000,
-    "totalBond": 4314000
+    "totalBond": 4315000
   },
   "chargesPerBooking": 2.1
 }
