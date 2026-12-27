@@ -9,6 +9,17 @@
     "bondTotal": 1000,
     "charges": [
       {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-27T11:25:22",
+        "arrestingAgency": "LVPD",
+        "court": "DOC COURT",
+        "warrantNumber": "2410070821",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2026-12-27T11:21:16",
         "arrestingAgency": "LVPD",
