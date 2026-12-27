@@ -4,9 +4,9 @@
     "inmateNumber": "66129",
     "name": "MENDOZA, JOSE",
     "bookedAt": "2026-12-26T18:41:36",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DUI",
@@ -16,8 +16,8 @@
         "warrantNumber": "6a04444737",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -698,10 +698,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T19:35:24",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-26T19:35:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "333906-20261224174156",
