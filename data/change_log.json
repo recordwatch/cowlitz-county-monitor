@@ -1,5 +1,19 @@
 [
   {
+    "id": "7779-20261227161819",
+    "inmateNumber": "7779",
+    "name": "SHORES, MELVIN DALE III",
+    "bookedAt": "2026-12-27T16:18:19",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T16:55:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "201907-20261227111902",
     "inmateNumber": "201907",
     "name": "WEESE, AARON TIMOTHY DESTIN",
@@ -389,7 +403,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "BURGLARY 2ND",
+        "description": "RETAIL THEFT W/ CIRCUMSTANCES",
         "offenseDate": "2026-12-26T10:45:30",
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
