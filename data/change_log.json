@@ -1,5 +1,19 @@
 [
   {
+    "id": "208714-20261227181205",
+    "inmateNumber": "208714",
+    "name": "BOUNDS, JOSEPH CHARLES",
+    "bookedAt": "2026-12-27T18:12:05",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T18:55:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362954-20261227162805",
     "inmateNumber": "362954",
     "name": "TIMMERK, CHANDLER JAMES",
@@ -6675,7 +6689,7 @@
     "inmateNumber": "341652",
     "name": "HOLEMAN, WILLIAM JOSEPH",
     "bookedAt": "2026-12-13T00:29:38",
-    "location": "G-G45",
+    "location": "G-G46",
     "arrestingAgency": "KAPD",
     "bondTotal": null,
     "charges": [
@@ -12436,7 +12450,7 @@
     "inmateNumber": "296103",
     "name": "RAWSON, TIMOTHY DANIEL",
     "bookedAt": "2026-11-30T20:42:16",
-    "location": "G-G04",
+    "location": "G-G38",
     "arrestingAgency": "WDPD",
     "bondTotal": 10000,
     "charges": [
@@ -21903,7 +21917,7 @@
     "inmateNumber": "27942",
     "name": "COOLEY, KENNETH BOYD",
     "bookedAt": "2026-11-11T20:39:45",
-    "location": "G-G46",
+    "location": "G-G47",
     "arrestingAgency": "LVPD",
     "bondTotal": 17500,
     "charges": [
