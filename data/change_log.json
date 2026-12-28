@@ -4,10 +4,22 @@
     "inmateNumber": "362954",
     "name": "TIMMERK, CHANDLER JAMES",
     "bookedAt": "2026-12-27T16:28:05",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "KEPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-27T16:52:54",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0454868",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-27T17:15:27",
     "releasedAt": null,
@@ -18,7 +30,7 @@
     "inmateNumber": "343069",
     "name": "CRUZ PORTILLA, JUAN CARLOS",
     "bookedAt": "2026-12-27T16:24:00",
-    "location": "1-PENDING BOOKING",
+    "location": "A10",
     "arrestingAgency": "CCSO",
     "bondTotal": 2000,
     "charges": [
