@@ -4,7 +4,7 @@
     "inmateNumber": "239464",
     "name": "CLARKE, BRANDON MATTHEW",
     "bookedAt": "2026-12-28T13:06:42",
-    "location": "INTAKE H6",
+    "location": "A11",
     "arrestingAgency": "CCSO",
     "bondTotal": 1000,
     "charges": [
@@ -300,10 +300,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T16:55:26",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-28T15:15:42",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "201907-20261227111902",
@@ -2832,7 +2833,7 @@
     "inmateNumber": "71297",
     "name": "BOWEN, DARYL KEITH",
     "bookedAt": "2026-12-21T20:50:50",
-    "location": "C17",
+    "location": "G-G14",
     "arrestingAgency": "LVPD",
     "bondTotal": 500,
     "charges": [
