@@ -875,7 +875,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0429948",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -901,7 +901,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0378015",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -912,7 +912,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0378015",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -937,8 +937,8 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "5A0326644",
-        "disposition": null,
-        "billingAgency": null,
+        "disposition": "Guilty",
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -949,7 +949,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0095231",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 10000
       },
@@ -960,7 +960,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0098033",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 10000
       },
@@ -971,7 +971,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0098035",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 10000
       },
@@ -982,7 +982,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0233754",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -993,7 +993,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279323",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 10000
       },
@@ -1004,7 +1004,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279323",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -1057,7 +1057,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0177844",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": 2000
       },
@@ -1068,7 +1068,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0177844",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -1079,7 +1079,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0177844",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -1090,7 +1090,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0284228",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": 2000
       },
@@ -1101,7 +1101,7 @@
         "court": "WOODLAND MUNICIPAL COURT",
         "warrantNumber": "6A0295347",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDPD",
         "bondType": "Secured",
         "bondAmount": 2000
       }
