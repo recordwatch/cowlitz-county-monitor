@@ -30,7 +30,7 @@
     "inmateNumber": "359845",
     "name": "GODBY, JEREMIAH DENNIS DAVID",
     "bookedAt": "2026-12-27T19:00:00",
-    "location": "B24",
+    "location": "INTAKE H3",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -184,14 +184,25 @@
     "bookedAt": "2026-12-27T16:18:19",
     "location": "INTAKE H5",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "ASSAULT 4 (NON-DV)",
         "offenseDate": "2026-12-27T19:03:39",
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0450065",
+        "warrantNumber": "6A0450066",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-27T20:40:16",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0450066",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -460,7 +471,7 @@
     "inmateNumber": "12198",
     "name": "MEAN, BUNTHOEUN",
     "bookedAt": "2026-12-26T23:32:05",
-    "location": "INTAKE H3",
+    "location": "B23",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
