@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T09:55:20",
+  "generatedAt": "2026-12-28T10:15:41",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1212,
     "bookingsObserved": 1046,
-    "releasesObserved": 1049,
-    "inCustody": 163,
+    "releasesObserved": 1050,
+    "inCustody": 162,
     "uniquePeople": 1039
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-28",
       "booked": 0,
-      "released": 4
+      "released": 5
     }
   ],
   "topCharges": [
@@ -252,13 +252,13 @@
       "pct": 1
     },
     {
-      "name": "ASSAULT 3RD",
+      "name": "THEFT 2ND DEGREE > $750",
       "count": 24,
       "pct": 0.9
     },
     {
-      "name": "THEFT 2ND DEGREE > $750",
-      "count": 24,
+      "name": "POSS W/INTENT",
+      "count": 23,
       "pct": 0.9
     }
   ],
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 380,
+      "count": 381,
       "pct": 14.7
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 30,
-      "pct": 18.4
+      "pct": 18.5
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.4
     },
     {
       "name": "C",
       "count": 22,
-      "pct": 13.5
+      "pct": 13.6
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 18,
-      "pct": 11
+      "pct": 11.1
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.4
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 3.1
+      "count": 4,
+      "pct": 2.5
     },
     {
       "name": "WSH",
@@ -439,7 +439,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 1049,
+    "releasedCount": 1050,
     "medianDays": 2,
     "meanDays": 13,
     "buckets": [
@@ -453,7 +453,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 101
+        "count": 102
       },
       {
         "label": "1–4 weeks",
@@ -468,12 +468,12 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 18.3,
+    "currentMedianDaysHeld": 19.1,
     "currentLongestDaysHeld": 564.7
   },
   "bond": {
     "withBond": 122,
-    "noBond": 41,
+    "noBond": 40,
     "medianBond": 4500,
     "maxBond": 500000,
     "totalBond": 4213500
