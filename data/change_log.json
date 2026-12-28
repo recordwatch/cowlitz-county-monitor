@@ -4,10 +4,22 @@
     "inmateNumber": "16569",
     "name": "HOCHSTETLER, ZACHARY ANDREW",
     "bookedAt": "2026-12-28T09:54:05",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "POSS W/INTENT",
+        "offenseDate": "2026-12-28T10:28:32",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2210116008",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-28T10:35:22",
     "releasedAt": null,

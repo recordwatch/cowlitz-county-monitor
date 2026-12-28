@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:55:23",
+  "generatedAt": "2026-12-28T11:15:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1214,
@@ -252,12 +252,12 @@
       "pct": 1
     },
     {
-      "name": "ASSAULT 3RD",
+      "name": "POSS W/INTENT",
       "count": 24,
       "pct": 0.9
     },
     {
-      "name": "THEFT 2ND DEGREE > $750",
+      "name": "ASSAULT 3RD",
       "count": 24,
       "pct": 0.9
     }
@@ -332,7 +332,7 @@
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 703,
+      "count": 704,
       "pct": 27.2
     },
     {
@@ -390,22 +390,22 @@
     {
       "name": "A",
       "count": 30,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "C",
       "count": 22,
-      "pct": 13.5
+      "pct": 13.4
     },
     {
       "name": "D",
       "count": 13,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "E",
@@ -420,22 +420,22 @@
     {
       "name": "G",
       "count": 25,
-      "pct": 15.3
+      "pct": 15.2
     },
     {
       "name": "H",
       "count": 4,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 3.1
+      "count": 6,
+      "pct": 3.7
     },
     {
       "name": "WSH",
       "count": 13,
-      "pct": 8
+      "pct": 7.9
     }
   ],
   "stay": {
