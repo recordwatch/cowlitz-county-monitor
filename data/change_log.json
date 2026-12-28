@@ -110,7 +110,7 @@
     "bookedAt": "2026-12-27T18:35:06",
     "location": "INTAKE H7",
     "arrestingAgency": "CCSO",
-    "bondTotal": 3000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -120,8 +120,8 @@
         "warrantNumber": "6A0323624",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "INTERFERING DV REPORTING",
@@ -131,8 +131,8 @@
         "warrantNumber": "6A0323624",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "DUI",
@@ -217,7 +217,7 @@
         "offenseDate": "2026-12-27T16:42:10",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": "pc0002013",
+        "warrantNumber": "PC0002013",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
@@ -1429,7 +1429,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0453175",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -1440,7 +1440,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0453175",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
