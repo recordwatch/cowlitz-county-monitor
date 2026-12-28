@@ -1,5 +1,45 @@
 [
   {
+    "id": "362954-20261227162805",
+    "inmateNumber": "362954",
+    "name": "TIMMERK, CHANDLER JAMES",
+    "bookedAt": "2026-12-27T16:28:05",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T17:15:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "343069-20261227162400",
+    "inmateNumber": "343069",
+    "name": "CRUZ PORTILLA, JUAN CARLOS",
+    "bookedAt": "2026-12-27T16:24:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "NEG DRIVING 1ST ALCOHOL INVOL",
+        "offenseDate": "2026-12-27T16:42:10",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "pc0002013",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T17:15:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "7779-20261227161819",
     "inmateNumber": "7779",
     "name": "SHORES, MELVIN DALE III",
@@ -2171,7 +2211,7 @@
     "inmateNumber": "116417",
     "name": "BACA, AQUISHA ANN",
     "bookedAt": "2026-12-22T18:38:07",
-    "location": "INTAKE H7",
+    "location": "E12",
     "arrestingAgency": "CCSO",
     "bondTotal": 2500,
     "charges": [
