@@ -1,5 +1,31 @@
 [
   {
+    "id": "239464-20261228130642",
+    "inmateNumber": "239464",
+    "name": "CLARKE, BRANDON MATTHEW",
+    "bookedAt": "2026-12-28T13:06:42",
+    "location": "INTAKE H6",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-28T13:08:00",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0339755",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T14:15:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "16569-20261228095405",
     "inmateNumber": "16569",
     "name": "HOCHSTETLER, ZACHARY ANDREW",
@@ -177,10 +203,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447684",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -256,10 +282,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0450066",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
@@ -267,10 +293,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0450066",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -322,7 +348,7 @@
     "bookedAt": "2026-12-27T09:08:18",
     "location": "D25",
     "arrestingAgency": "LVPD",
-    "bondTotal": 500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND",
@@ -333,7 +359,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -357,7 +383,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0873867",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 3000
       },
@@ -368,7 +394,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0873867",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -379,7 +405,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0873867",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -390,7 +416,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0365207",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -401,7 +427,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0365207",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -481,7 +507,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610081608",
-        "disposition": null,
+        "disposition": "No PC Found",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -637,7 +663,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2620074708",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -805,7 +831,7 @@
     "bookedAt": "2026-12-25T23:18:05",
     "location": "A16",
     "arrestingAgency": "LVPD",
-    "bondTotal": 2000,
+    "bondTotal": 3000,
     "charges": [
       {
         "description": "HIT & RUN",
@@ -815,8 +841,8 @@
         "warrantNumber": "6A0436075",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": null,
+        "bondAmount": null
       },
       {
         "description": "DWLS 2ND",
@@ -827,7 +853,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 3000
       },
       {
         "description": "DUI",
@@ -837,7 +863,7 @@
         "warrantNumber": "6A0436076",
         "disposition": null,
         "billingAgency": "LVPD",
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -1611,7 +1637,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080708",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -1622,7 +1648,7 @@
         "arrestingAgency": "LVPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080708",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -1751,7 +1777,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0444736",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -2074,7 +2100,7 @@
     "bookedAt": "2026-12-23T08:43:07",
     "location": "D12",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1000,
+    "bondTotal": 4500,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -2084,8 +2110,8 @@
         "warrantNumber": "2610080908",
         "disposition": null,
         "billingAgency": "SUPR",
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 3500
       },
       {
         "description": "POSS STL PROP 2/>250",
@@ -2106,7 +2132,7 @@
         "warrantNumber": "2610081708",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
+        "bondType": null,
         "bondAmount": null
       },
       {
@@ -2977,7 +3003,7 @@
     "bookedAt": "2026-12-21T16:31:23",
     "location": "B11",
     "arrestingAgency": "KEPD",
-    "bondTotal": 100000,
+    "bondTotal": 130000,
     "charges": [
       {
         "description": "FUGITIVE FRM JUSTICE",
@@ -2998,8 +3024,8 @@
         "warrantNumber": "2610081808",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 30000
       },
       {
         "description": "ANARCHY/SABOTAGE SAB",
@@ -3007,9 +3033,9 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610081808",
-        "disposition": null,
+        "disposition": "No PC Found",
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       },
       {
@@ -25234,7 +25260,7 @@
     "inmateNumber": "28955",
     "name": "REEVES, TIMOTHY HAROLD",
     "bookedAt": "2026-11-05T21:35:25",
-    "location": "WSH",
+    "location": "A11",
     "arrestingAgency": "LVPD",
     "bondTotal": 30000,
     "charges": [
