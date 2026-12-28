@@ -1,13 +1,51 @@
 [
   {
+    "id": "195049-20261227183506",
+    "inmateNumber": "195049",
+    "name": "RILATOS, JEFFERY STEVEN",
+    "bookedAt": "2026-12-27T18:35:06",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-27T18:41:12",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0347372",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T19:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "208714-20261227181205",
     "inmateNumber": "208714",
     "name": "BOUNDS, JOSEPH CHARLES",
     "bookedAt": "2026-12-27T18:12:05",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-27T18:26:33",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0447684",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-27T18:55:22",
     "releasedAt": null,
