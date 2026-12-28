@@ -110,7 +110,7 @@
     "bookedAt": "2026-12-27T18:35:06",
     "location": "INTAKE H7",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1000,
+    "bondTotal": 4000,
     "charges": [
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -120,8 +120,8 @@
         "warrantNumber": "6A0323624",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 2000
       },
       {
         "description": "INTERFERING DV REPORTING",
@@ -143,7 +143,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 2000
       }
     ],
     "status": "in_custody",
@@ -533,20 +533,9 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0441728",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "None",
-        "bondAmount": null
-      },
-      {
-        "description": "NVOL - WITH ID",
-        "offenseDate": "2026-12-26T22:55:55",
-        "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": "6A0441729",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": null,
         "bondAmount": null
       }
     ],
@@ -646,10 +635,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0353646",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 500
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -859,10 +848,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0441739",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -940,7 +929,7 @@
     "bookedAt": "2026-12-25T04:19:01",
     "location": "E22",
     "arrestingAgency": "LVPD",
-    "bondTotal": 42000,
+    "bondTotal": 41000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -951,7 +940,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -1317,7 +1306,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0407327",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -1328,7 +1317,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447760",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -1339,7 +1328,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447760",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -1350,7 +1339,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447760",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -1403,7 +1392,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2610059508",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
