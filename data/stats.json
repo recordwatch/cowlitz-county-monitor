@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:55:37",
+  "generatedAt": "2026-12-29T09:15:41",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1223,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 802,
-      "pct": 30.8
+      "count": 803,
+      "pct": 30.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 386,
+      "count": 385,
       "pct": 14.8
     },
     {
@@ -468,7 +468,7 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 21.3,
+    "currentMedianDaysHeld": 21.4,
     "currentLongestDaysHeld": 565.7
   },
   "bond": {
