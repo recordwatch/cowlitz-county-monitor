@@ -19,7 +19,7 @@
     "name": "GARAY SANTOS, FRANKLIN NARCISO",
     "bookedAt": "2026-12-29T10:33:32",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
@@ -112,7 +112,7 @@
     "bookedAt": "2026-12-28T23:32:46",
     "location": "C17",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "VIOLATING DFW SUSPENDED PRIVS 2ND DEGREE",
@@ -123,7 +123,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1500
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -138,7 +138,7 @@
     "bookedAt": "2026-12-28T23:18:38",
     "location": "A12",
     "arrestingAgency": "CCSO",
-    "bondTotal": 2000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DWLS 2ND",
@@ -146,10 +146,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0318873",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 2ND",
