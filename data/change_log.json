@@ -5,13 +5,13 @@
     "name": "CUMMINGS, SHANE ALAN",
     "bookedAt": "2026-12-28T23:32:46",
     "location": "C17",
-    "arrestingAgency": "CCCD",
+    "arrestingAgency": "CCSO",
     "bondTotal": 1500,
     "charges": [
       {
         "description": "VIOLATING DFW SUSPENDED PRIVS 2ND DEGREE",
         "offenseDate": "2026-12-29T00:22:34",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0302430",
         "disposition": null,
