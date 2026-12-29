@@ -1,5 +1,33 @@
 [
   {
+    "id": "323045-20261229103332",
+    "inmateNumber": "323045",
+    "name": "GARAY SANTOS, FRANKLIN NARCISO",
+    "bookedAt": "2026-12-29T10:33:32",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "362991-20261229102929",
+    "inmateNumber": "362991",
+    "name": "HANS, TAKSON",
+    "bookedAt": "2026-12-29T10:29:29",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "37949-20261229101741",
     "inmateNumber": "37949",
     "name": "SCHMOTZER, KRISTEN KATHRYN",
@@ -7,7 +35,19 @@
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-29T10:25:12",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2510014521",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T10:55:24",
     "releasedAt": null,
@@ -81,7 +121,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0318873",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": 1000
       },
@@ -92,7 +132,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0369105",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 1000
       }
@@ -144,7 +184,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0845235",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       },
@@ -155,7 +195,7 @@
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0017838",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "DIST",
         "bondType": "Secured",
         "bondAmount": 3000
       },
@@ -166,7 +206,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0390371",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -3904,7 +3944,7 @@
         "disposition": null,
         "billingAgency": "SUPR",
         "bondType": "Secured",
-        "bondAmount": 2500
+        "bondAmount": null
       },
       {
         "description": "PROTECTION ORDER VIOLATION",
