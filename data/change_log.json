@@ -1,5 +1,19 @@
 [
   {
+    "id": "9531-20261228222929",
+    "inmateNumber": "9531",
+    "name": "WINES, NATHAN ALAN",
+    "bookedAt": "2026-12-28T22:29:29",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T23:15:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "4937-20261228213810",
     "inmateNumber": "4937",
     "name": "MCCRACKEN, BOBBY LEE",
@@ -20221,7 +20235,7 @@
     "inmateNumber": "361907",
     "name": "GARCIA GARCIA, DARIO ALONZO",
     "bookedAt": "2026-11-17T02:36:58",
-    "location": "G-G34",
+    "location": "G-G04",
     "arrestingAgency": "CCSO",
     "bondTotal": 25000,
     "charges": [
