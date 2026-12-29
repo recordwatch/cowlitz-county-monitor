@@ -207,10 +207,10 @@
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0369105",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -1091,7 +1091,7 @@
     "bookedAt": "2026-12-26T10:39:33",
     "location": "A12",
     "arrestingAgency": "LVPD",
-    "bondTotal": 2000,
+    "bondTotal": 32000,
     "charges": [
       {
         "description": "RETAIL THEFT W/ CIRCUMSTANCES",
@@ -1101,8 +1101,8 @@
         "warrantNumber": "2610081408",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 30000
       },
       {
         "description": "THEFT 3RD DEG",
@@ -2365,7 +2365,7 @@
     "inmateNumber": "362890",
     "name": "CORCORAN, EVAN LEE",
     "bookedAt": "2026-12-23T12:51:20",
-    "location": "F12",
+    "location": "B14",
     "arrestingAgency": "CCSO",
     "bondTotal": 150000,
     "charges": [
@@ -4781,15 +4781,15 @@
     "bondTotal": 20000,
     "charges": [
       {
-        "description": "CONTEMPT OF COURT",
+        "description": "FIREARM POSSESSION UNLAWFUL-2",
         "offenseDate": "2026-12-18T10:42:07",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2510021708",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
         "bondType": "Secured",
-        "bondAmount": 20000
+        "bondAmount": null
       },
       {
         "description": "DOC HOLD",
@@ -8241,10 +8241,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447764",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "RESISTING ARREST",
@@ -8252,7 +8252,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447764",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
@@ -8881,7 +8881,7 @@
         "disposition": null,
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
