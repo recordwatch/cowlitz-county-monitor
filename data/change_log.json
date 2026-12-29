@@ -184,10 +184,11 @@
         "bondAmount": 2000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T19:15:25",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-28T16:55:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "208714-20261227181205",
@@ -264,10 +265,11 @@
         "bondAmount": 2000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T17:15:27",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-28T16:55:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "7779-20261227161819",
@@ -23700,7 +23702,7 @@
     "inmateNumber": "110060",
     "name": "THOMPSON RISMOEN, BRYAN MATTHEW",
     "bookedAt": "2026-11-09T19:13:29",
-    "location": "B22",
+    "location": "G-G32",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
