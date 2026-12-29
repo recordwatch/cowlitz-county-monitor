@@ -299,7 +299,7 @@
     "bookedAt": "2026-12-28T20:46:36",
     "location": "INTAKE H2",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "BURGLARY 2ND",
@@ -309,8 +309,8 @@
         "warrantNumber": "2610082008",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 15000
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
@@ -347,7 +347,7 @@
     "bookedAt": "2026-12-28T19:47:01",
     "location": "A13",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 100000,
     "charges": [
       {
         "description": "VIOL NO CONTACT ORDER",
@@ -357,8 +357,8 @@
         "warrantNumber": "2610082208",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 100000
       }
     ],
     "status": "in_custody",
@@ -381,7 +381,7 @@
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0263334",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -424,7 +424,7 @@
     "inmateNumber": "16569",
     "name": "HOCHSTETLER, ZACHARY ANDREW",
     "bookedAt": "2026-12-28T09:54:05",
-    "location": "INTAKE H7",
+    "location": "C13",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -452,7 +452,7 @@
     "bookedAt": "2026-12-28T09:46:02",
     "location": "INTAKE H5",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "ASSAULT 3RD",
@@ -462,8 +462,8 @@
         "warrantNumber": "2610082108",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -905,7 +905,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610081608",
-        "disposition": "No PC Found",
+        "disposition": null,
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -1091,7 +1091,7 @@
     "bookedAt": "2026-12-26T10:39:33",
     "location": "A12",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "RETAIL THEFT W/ CIRCUMSTANCES",
@@ -1114,6 +1114,17 @@
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-29T13:20:03",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0402269",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
       }
     ],
     "status": "in_custody",
