@@ -4,7 +4,7 @@
     "inmateNumber": "327803",
     "name": "CASTELLON ARREOLA, NICOLAS",
     "bookedAt": "2026-12-29T11:39:14",
-    "location": "1-PENDING BOOKING",
+    "location": "B23",
     "arrestingAgency": "WSP",
     "bondTotal": 1000,
     "charges": [
@@ -56,7 +56,7 @@
     "inmateNumber": "323045",
     "name": "GARAY SANTOS, FRANKLIN NARCISO",
     "bookedAt": "2026-12-29T10:33:32",
-    "location": "INTAKE H6",
+    "location": "A10",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
@@ -82,7 +82,7 @@
     "inmateNumber": "362991",
     "name": "HANS, TAKSON",
     "bookedAt": "2026-12-29T10:29:29",
-    "location": "INTAKE H6",
+    "location": "B25",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -1368,7 +1368,7 @@
     "inmateNumber": "35769",
     "name": "PARVI, MORGAN LEE JUSTINE",
     "bookedAt": "2026-12-25T04:19:01",
-    "location": "E22",
+    "location": "E23",
     "arrestingAgency": "LVPD",
     "bondTotal": 41000,
     "charges": [
@@ -15362,7 +15362,7 @@
     "inmateNumber": "360153",
     "name": "FLETCHER, JOHN EDWARD",
     "bookedAt": "2026-11-25T04:47:36",
-    "location": "F13",
+    "location": "D11",
     "arrestingAgency": "CCSO",
     "bondTotal": 20000,
     "charges": [
