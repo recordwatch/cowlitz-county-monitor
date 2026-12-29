@@ -5,9 +5,21 @@
     "name": "WINES, NATHAN ALAN",
     "bookedAt": "2026-12-28T22:29:29",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "CCSE",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-28T22:56:56",
+        "arrestingAgency": "CCSE",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5a0391790",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-28T23:15:23",
     "releasedAt": null,
@@ -20,8 +32,19 @@
     "bookedAt": "2026-12-28T21:38:10",
     "location": "C10",
     "arrestingAgency": "CCCD",
-    "bondTotal": 3500,
+    "bondTotal": 3000,
     "charges": [
+      {
+        "description": "DWLS 3RD DEGREE AID/ABET",
+        "offenseDate": "2026-12-28T22:47:38",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5A0845235",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-28T21:41:20",
@@ -41,8 +64,8 @@
         "warrantNumber": "6A0390371",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 500
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",

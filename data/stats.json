@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:15:23",
+  "generatedAt": "2026-12-28T23:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1220,
@@ -208,7 +208,7 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 57,
+      "count": 58,
       "pct": 2.2
     },
     {
@@ -337,18 +337,18 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 383,
+      "count": 384,
       "pct": 14.8
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 322,
+      "count": 323,
       "pct": 12.4
     },
     {
       "name": "DOC COURT",
       "count": 157,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -476,7 +476,7 @@
     "noBond": 44,
     "medianBond": 6000,
     "maxBond": 500000,
-    "totalBond": 4229500
+    "totalBond": 4229000
   },
   "chargesPerBooking": 2.1
 }
