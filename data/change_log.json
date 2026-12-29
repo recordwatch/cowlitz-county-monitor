@@ -1,5 +1,19 @@
 [
   {
+    "id": "37949-20261229101741",
+    "inmateNumber": "37949",
+    "name": "SCHMOTZER, KRISTEN KATHRYN",
+    "bookedAt": "2026-12-29T10:17:41",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T10:55:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "7723-20261229081623",
     "inmateNumber": "7723",
     "name": "ROACH, JOSEPH EUGENE",
@@ -129,7 +143,7 @@
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0845235",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -151,7 +165,7 @@
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0390371",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -1713,7 +1727,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0105157",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -1724,7 +1738,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0325942",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -2916,10 +2930,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T15:35:39",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-29T10:55:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "149497-20261222125105",
@@ -3811,7 +3826,7 @@
         "arrestingAgency": "KEPD",
         "court": "DOC COURT",
         "warrantNumber": "2210099608",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
