@@ -4,10 +4,22 @@
     "inmateNumber": "198630",
     "name": "CUMMINGS, SHANE ALAN",
     "bookedAt": "2026-12-28T23:32:46",
-    "location": "1-PENDING BOOKING",
+    "location": "C17",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "VIOLATING DFW SUSPENDED PRIVS 2ND DEGREE",
+        "offenseDate": "2026-12-29T00:22:34",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0302430",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T00:15:25",
     "releasedAt": null,
@@ -23,7 +35,7 @@
     "bondTotal": 2000,
     "charges": [
       {
-        "description": "DWLS 2ND DEGREE AID/ABET",
+        "description": "DWLS 2ND",
         "offenseDate": "2026-12-28T23:56:09",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
