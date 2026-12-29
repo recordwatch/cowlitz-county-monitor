@@ -4,9 +4,9 @@
     "inmateNumber": "4937",
     "name": "MCCRACKEN, BOBBY LEE",
     "bookedAt": "2026-12-28T21:38:10",
-    "location": "INTAKE H2",
+    "location": "C10",
     "arrestingAgency": "CCCD",
-    "bondTotal": 1500,
+    "bondTotal": 3500,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -17,7 +17,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 3000
       },
       {
         "description": "DISORDERLY CONDUCT",
