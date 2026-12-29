@@ -300,13 +300,13 @@
     "name": "BACKMAN, HUDSON COLE",
     "bookedAt": "2026-12-28T20:46:36",
     "location": "INTAKE H2",
-    "arrestingAgency": "LVPD",
-    "bondTotal": 15000,
+    "arrestingAgency": "CCCD",
+    "bondTotal": 16000,
     "charges": [
       {
         "description": "BURGLARY 2ND",
         "offenseDate": "2026-12-28T20:53:43",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610082008",
         "disposition": null,
@@ -317,7 +317,7 @@
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-12-28T20:55:15",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610082008",
         "disposition": null,
@@ -328,9 +328,31 @@
       {
         "description": "RESISTING ARREST",
         "offenseDate": "2026-12-28T20:54:35",
-        "arrestingAgency": "LVPD",
+        "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610082008",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-29T14:29:35",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6a0369187",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-29T14:30:25",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6a0369187",
         "disposition": null,
         "billingAgency": null,
         "bondType": null,

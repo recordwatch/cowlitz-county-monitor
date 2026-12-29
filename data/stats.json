@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:55:23",
+  "generatedAt": "2026-12-29T15:15:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1228,
@@ -168,13 +168,13 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 206,
+      "count": 207,
       "pct": 7.9
     },
     {
       "name": "DUI",
-      "count": 199,
-      "pct": 7.6
+      "count": 200,
+      "pct": 7.7
     },
     {
       "name": "DOC HOLD",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 454,
-      "pct": 37.3,
+      "count": 453,
+      "pct": 37.2,
       "label": "Longview Police"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 150,
-      "pct": 12.3,
+      "count": 151,
+      "pct": 12.4,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -342,7 +342,7 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 325,
+      "count": 327,
       "pct": 12.5
     },
     {
@@ -476,7 +476,7 @@
     "noBond": 42,
     "medianBond": 7000,
     "maxBond": 500000,
-    "totalBond": 4394500
+    "totalBond": 4395500
   },
   "chargesPerBooking": 2.1
 }
