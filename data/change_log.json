@@ -1,5 +1,42 @@
 [
   {
+    "id": "4937-20261228213810",
+    "inmateNumber": "4937",
+    "name": "MCCRACKEN, BOBBY LEE",
+    "bookedAt": "2026-12-28T21:38:10",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-28T21:41:20",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0017838",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DISORDERLY CONDUCT",
+        "offenseDate": "2026-12-28T21:40:17",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0390371",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T22:15:37",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "219989-20261228204636",
     "inmateNumber": "219989",
     "name": "BACKMAN, HUDSON COLE",
