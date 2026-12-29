@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T08:35:25",
+  "generatedAt": "2026-12-29T08:55:37",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1222,
-    "bookingsObserved": 1056,
+    "bookingsTracked": 1223,
+    "bookingsObserved": 1057,
     "releasesObserved": 1065,
-    "inCustody": 157,
+    "inCustody": 158,
     "uniquePeople": 1048
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 0,
+      "booked": 1,
       "released": 2
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 185,
-      "pct": 7.1
+      "count": 186,
+      "pct": 7.2
     },
     {
       "name": "THEFT 3RD DEG",
@@ -277,7 +277,7 @@
     },
     {
       "name": "KEPD",
-      "count": 169,
+      "count": 170,
       "pct": 14,
       "label": "Kelso Police"
     },
@@ -290,7 +290,7 @@
     {
       "name": "DOC",
       "count": 83,
-      "pct": 6.9,
+      "pct": 6.8,
       "label": "Dept. of Corrections"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 802,
-      "pct": 30.9
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -338,7 +338,7 @@
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
       "count": 386,
-      "pct": 14.9
+      "pct": 14.8
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -362,7 +362,7 @@
     },
     {
       "name": "DOC CONTRACT COURT",
-      "count": 20,
+      "count": 21,
       "pct": 0.8
     },
     {
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 31,
-      "pct": 19.7
+      "count": 32,
+      "pct": 20.3
     },
     {
       "name": "B",
@@ -400,7 +400,7 @@
     {
       "name": "C",
       "count": 21,
-      "pct": 13.4
+      "pct": 13.3
     },
     {
       "name": "D",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "H",
@@ -468,12 +468,12 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 21.7,
+    "currentMedianDaysHeld": 21.3,
     "currentLongestDaysHeld": 565.7
   },
   "bond": {
     "withBond": 114,
-    "noBond": 43,
+    "noBond": 44,
     "medianBond": 6000,
     "maxBond": 500000,
     "totalBond": 4231500

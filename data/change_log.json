@@ -1,5 +1,31 @@
 [
   {
+    "id": "7723-20261229081623",
+    "inmateNumber": "7723",
+    "name": "ROACH, JOSEPH EUGENE",
+    "bookedAt": "2026-12-29T08:16:23",
+    "location": "A16",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-29T08:18:58",
+        "arrestingAgency": "KEPD",
+        "court": "DOC CONTRACT COURT",
+        "warrantNumber": "141003886",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T08:55:37",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "198630-20261228233246",
     "inmateNumber": "198630",
     "name": "CUMMINGS, SHANE ALAN",
