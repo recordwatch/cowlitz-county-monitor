@@ -46,10 +46,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T11:35:24",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-29T14:35:22",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "323045-20261229103332",
@@ -719,6 +720,17 @@
         "warrantNumber": "2410070821",
         "disposition": null,
         "billingAgency": "WDOC",
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-29T13:48:15",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0325296",
+        "disposition": null,
+        "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
       },
@@ -8878,7 +8890,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0447762",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": null
