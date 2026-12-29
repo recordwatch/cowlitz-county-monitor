@@ -1,5 +1,19 @@
 [
   {
+    "id": "327803-20261229113914",
+    "inmateNumber": "327803",
+    "name": "CASTELLON ARREOLA, NICOLAS",
+    "bookedAt": "2026-12-29T11:39:14",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T12:15:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "362992-20261229104500",
     "inmateNumber": "362992",
     "name": "BAUTISTA, CANO",
@@ -18,10 +32,22 @@
     "inmateNumber": "323045",
     "name": "GARAY SANTOS, FRANKLIN NARCISO",
     "bookedAt": "2026-12-29T10:33:32",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H6",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE SEXUAL MOTIVATION SA",
+        "offenseDate": "2026-12-29T11:28:17",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0286949",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T11:15:26",
     "releasedAt": null,
@@ -7911,7 +7937,7 @@
     "inmateNumber": "184553",
     "name": "LORENZO, CHRISTIAN JAMES",
     "bookedAt": "2026-12-11T14:01:15",
-    "location": "D11",
+    "location": "D23",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
