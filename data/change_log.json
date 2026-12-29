@@ -1,5 +1,19 @@
 [
   {
+    "id": "362992-20261229104500",
+    "inmateNumber": "362992",
+    "name": "BAUTISTA, CANO",
+    "bookedAt": "2026-12-29T10:45:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "323045-20261229103332",
     "inmateNumber": "323045",
     "name": "GARAY SANTOS, FRANKLIN NARCISO",
@@ -18,10 +32,22 @@
     "inmateNumber": "362991",
     "name": "HANS, TAKSON",
     "bookedAt": "2026-12-29T10:29:29",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "location": "INTAKE H6",
+    "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-29T11:03:01",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2510299606",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T11:15:26",
     "releasedAt": null,
@@ -32,7 +58,7 @@
     "inmateNumber": "37949",
     "name": "SCHMOTZER, KRISTEN KATHRYN",
     "bookedAt": "2026-12-29T10:17:41",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H1",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -157,7 +183,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "5a0391790",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -2419,7 +2445,7 @@
     "inmateNumber": "147107",
     "name": "BAKER, KYLE THOMAS",
     "bookedAt": "2026-12-23T09:19:11",
-    "location": "A22",
+    "location": "A23",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [
@@ -3969,10 +3995,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-20T10:55:23",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-29T11:35:24",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "325761-20261220093333",
@@ -4898,7 +4925,7 @@
     "inmateNumber": "326969",
     "name": "FIELDS, DARREN NOBLE",
     "bookedAt": "2026-12-18T00:28:57",
-    "location": "A23",
+    "location": "A22",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
