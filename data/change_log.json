@@ -18,10 +18,21 @@
     "inmateNumber": "358473",
     "name": "PAGE, MICHAEL JOE",
     "bookedAt": "2026-12-28T23:18:38",
-    "location": "1-PENDING BOOKING",
+    "location": "A12",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 2000,
     "charges": [
+      {
+        "description": "DWLS 2ND DEGREE AID/ABET",
+        "offenseDate": "2026-12-28T23:56:09",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0318873",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
       {
         "description": "DWLS 2ND",
         "offenseDate": "2026-12-28T23:20:28",
@@ -30,8 +41,8 @@
         "warrantNumber": "6A0369105",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -44,7 +55,7 @@
     "inmateNumber": "9531",
     "name": "WINES, NATHAN ALAN",
     "bookedAt": "2026-12-28T22:29:29",
-    "location": "INTAKE H2",
+    "location": "A16",
     "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [
