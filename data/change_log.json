@@ -1,5 +1,19 @@
 [
   {
+    "id": "198630-20261228233246",
+    "inmateNumber": "198630",
+    "name": "CUMMINGS, SHANE ALAN",
+    "bookedAt": "2026-12-28T23:32:46",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T00:15:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "358473-20261228231838",
     "inmateNumber": "358473",
     "name": "PAGE, MICHAEL JOE",
