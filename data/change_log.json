@@ -6,8 +6,20 @@
     "bookedAt": "2026-12-29T11:39:14",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WSP",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2026-12-29T12:02:57",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01005307",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T12:15:28",
     "releasedAt": null,
@@ -18,10 +30,22 @@
     "inmateNumber": "362992",
     "name": "BAUTISTA, CANO",
     "bookedAt": "2026-12-29T10:45:00",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
-    "bondTotal": null,
-    "charges": [],
+    "location": "INTAKE H3",
+    "arrestingAgency": "WSP",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-29T11:55:14",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01006148",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T11:35:24",
     "releasedAt": null,
@@ -84,7 +108,7 @@
     "inmateNumber": "37949",
     "name": "SCHMOTZER, KRISTEN KATHRYN",
     "bookedAt": "2026-12-29T10:17:41",
-    "location": "INTAKE H1",
+    "location": "E23",
     "arrestingAgency": "DOC",
     "bondTotal": null,
     "charges": [

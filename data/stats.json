@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:15:28",
+  "generatedAt": "2026-12-29T12:35:37",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1228,
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 353,
-      "pct": 13.6
+      "pct": 13.5
     },
     {
       "name": "DWLS 3RD",
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 198,
+      "count": 199,
       "pct": 7.6
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "name": "DWLS 2ND",
-      "count": 31,
+      "count": 32,
       "pct": 1.2
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 65,
-      "pct": 5.3,
+      "count": 66,
+      "pct": 5.4,
       "label": "Washington State Patrol"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 804,
-      "pct": 30.9
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 385,
+      "count": 387,
       "pct": 14.8
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 31,
-      "pct": 19.5
+      "pct": 19.4
     },
     {
       "name": "B",
       "count": 23,
-      "pct": 14.5
+      "pct": 14.4
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 13.2
+      "pct": 13.1
     },
     {
       "name": "D",
@@ -409,8 +409,8 @@
     },
     {
       "name": "E",
-      "count": 16,
-      "pct": 10.1
+      "count": 17,
+      "pct": 10.6
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17
+      "pct": 16.9
     },
     {
       "name": "H",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 565.8
   },
   "bond": {
-    "withBond": 113,
-    "noBond": 48,
+    "withBond": 115,
+    "noBond": 46,
     "medianBond": 6000,
     "maxBond": 500000,
-    "totalBond": 4227500
+    "totalBond": 4229500
   },
   "chargesPerBooking": 2.1
 }
