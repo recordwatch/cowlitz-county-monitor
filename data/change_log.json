@@ -1,5 +1,31 @@
 [
   {
+    "id": "330742-20261228194701",
+    "inmateNumber": "330742",
+    "name": "QUALE, BRYCE LEVI",
+    "bookedAt": "2026-12-28T19:47:01",
+    "location": "INTAKE H1",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "VIOL NO CONTACT ORDER",
+        "offenseDate": "2026-12-28T19:56:08",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T20:55:33",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "68832-20261228171118",
     "inmateNumber": "68832",
     "name": "ANDERSON, SHEQUOIA LYNN",
