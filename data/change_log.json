@@ -1,5 +1,31 @@
 [
   {
+    "id": "68832-20261228171118",
+    "inmateNumber": "68832",
+    "name": "ANDERSON, SHEQUOIA LYNN",
+    "bookedAt": "2026-12-28T17:11:18",
+    "location": "E21",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-28T17:12:06",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0263334",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T17:55:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "239464-20261228130642",
     "inmateNumber": "239464",
     "name": "CLARKE, BRANDON MATTHEW",
