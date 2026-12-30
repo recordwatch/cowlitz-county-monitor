@@ -4,9 +4,9 @@
     "inmateNumber": "280349",
     "name": "WESIN, SINERSON AUGUSTINE",
     "bookedAt": "2026-12-29T18:59:08",
-    "location": "C11",
+    "location": "INTAKE H1",
     "arrestingAgency": "CCSO",
-    "bondTotal": 8000,
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "NVOL - WITHOUT ID",
@@ -50,7 +50,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": null
       },
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -64,22 +64,39 @@
         "bondAmount": 2000
       },
       {
-        "description": "DUI",
+        "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-12-29T19:35:15",
         "arrestingAgency": "CCSO",
-        "court": "COWLITZ COUNTY DISTRICT COURT",
-        "warrantNumber": "T00230681",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0381305",
         "disposition": null,
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2026-12-29T19:35:15",
+        "arrestingAgency": "CCSO",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0381305",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
       }
     ],
-    "status": "released",
+    "status": "in_custody",
     "firstSeen": "2026-12-29T19:35:34",
-    "releasedAt": "2026-12-29T20:35:24",
+    "releasedAt": null,
     "baseline": false,
-    "releaseSource": "detected"
+    "releaseReversals": [
+      {
+        "releasedAt": "2026-12-29T20:35:24",
+        "releaseSource": "detected",
+        "reversedAt": "2026-12-29T20:54:47"
+      }
+    ]
   },
   {
     "id": "43690-20261229175639",
