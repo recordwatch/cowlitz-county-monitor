@@ -4,7 +4,7 @@
     "inmateNumber": "280349",
     "name": "WESIN, SINERSON AUGUSTINE",
     "bookedAt": "2026-12-29T18:59:08",
-    "location": "INTAKE H1",
+    "location": "A14",
     "arrestingAgency": "CCSO",
     "bondTotal": 6000,
     "charges": [
@@ -335,7 +335,7 @@
     "inmateNumber": "198630",
     "name": "CUMMINGS, SHANE ALAN",
     "bookedAt": "2026-12-28T23:32:46",
-    "location": "C17",
+    "location": "F11",
     "arrestingAgency": "CCSO",
     "bondTotal": 1000,
     "charges": [
@@ -2399,7 +2399,7 @@
     "inmateNumber": "87724",
     "name": "MUNRO, COREY PHILIP",
     "bookedAt": "2026-12-23T18:57:12",
-    "location": "C11",
+    "location": "A14",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -3041,10 +3041,11 @@
         "bondAmount": 4000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T21:55:33",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-29T21:35:26",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "21229-20261222183939",
@@ -3341,7 +3342,7 @@
     "inmateNumber": "36109",
     "name": "MCJUNKIN, CLAYTON PATRICK",
     "bookedAt": "2026-12-22T11:17:16",
-    "location": "C13",
+    "location": "A16",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
     "charges": [
