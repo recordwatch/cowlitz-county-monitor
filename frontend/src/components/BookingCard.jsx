@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { displayName } from '../names'
-import { formatDateTime, formatMoney, timeHeld, agencyName } from '../format'
+import { prettyDateTime, formatMoney, timeHeld, agencyName } from '../format'
 
 // One person as a ruled row that opens to show details, as on Mason's roster
 // page. Same fields as before; only the layout changed.
@@ -17,7 +17,7 @@ export default function BookingCard({ entry }) {
         <span className="inmate-name">{displayName(entry.name)}</span>
         <span className="inmate-meta">
           {held && <span className="inmate-held">Held {held}</span>}
-          <span className="inmate-time">Booked {formatDateTime(entry.bookedAt)}</span>
+          <span className="inmate-time">Booked {prettyDateTime(entry.bookedAt)}</span>
           <span className={`tag ${isReleased ? 'tag-released' : 'tag-custody'}`}>
             {isReleased ? 'Released' : 'In Custody'}
           </span>
@@ -34,7 +34,7 @@ export default function BookingCard({ entry }) {
           <div className="detail-row">
             <span className="detail-label">Released</span>
             <span className="detail-value">
-              ~{formatDateTime(entry.releasedAt)}
+              ~{prettyDateTime(entry.releasedAt)}
               {held && <span className="inmate-held"> · Time held: {held}</span>}
             </span>
           </div>

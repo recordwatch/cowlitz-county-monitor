@@ -21,6 +21,41 @@ export function formatDateTime(ts) {
   return ts ? `${formatDate(ts)} ${formatTime(ts)}` : ''
 }
 
+// Page-wide look for dates, matching the dateline at the top ("Wednesday,
+// December 30, 2026"): the month is spelled out and times are 12-hour with no
+// seconds. Read from the digits of the stored string, so nothing shifts by
+// time zone. A date with no time shows without one.
+const SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+const LONG_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+
+function stampParts(ts) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(ts || '')
+  if (!m || +m[2] < 1 || +m[2] > 12) return null
+  return { y: +m[1], mo: +m[2], d: +m[3], h: m[4] === undefined ? null : +m[4], mi: m[5] }
+}
+
+const clock = p => `${p.h % 12 || 12}:${p.mi} ${p.h >= 12 ? 'PM' : 'AM'}`
+
+/** "2026-10-10T13:10:00" -> "Oct 10, 2026, 1:10 PM" (date only if there is no time). */
+export function prettyDateTime(ts) {
+  const p = stampParts(ts)
+  if (!p) return ts || ''
+  const day = `${SHORT_MONTHS[p.mo - 1]} ${p.d}, ${p.y}`
+  return p.h === null ? day : `${day}, ${clock(p)}`
+}
+
+/** "2026-10-10T13:10:00" -> "Saturday, October 10, 2026, 1:10 PM", for the lede lines. */
+export function longDateTime(ts) {
+  const p = stampParts(ts)
+  if (!p) return ts || ''
+  const t = [0, 3, 2, 5, 0, 3, 5, 1, 4, 6, 2, 4]
+  const yy = p.mo < 3 ? p.y - 1 : p.y
+  const wd = (yy + Math.floor(yy / 4) - Math.floor(yy / 100) + Math.floor(yy / 400) + t[p.mo - 1] + p.d) % 7
+  const day = `${WEEKDAYS[wd]}, ${LONG_MONTHS[p.mo - 1]} ${p.d}, ${p.y}`
+  return p.h === null ? day : `${day}, ${clock(p)}`
+}
+
 // "2026-12-09" or a full timestamp -> "Wednesday, December 9", as Mason's
 // roster heads each day; the year is added when it isn't this year.
 // (A date-only string gets a time so it parses as local midnight, not UTC.)
