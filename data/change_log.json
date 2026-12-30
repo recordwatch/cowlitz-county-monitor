@@ -400,7 +400,7 @@
         "court": "DOC COURT",
         "warrantNumber": "141003886",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -1385,6 +1385,39 @@
     "bondTotal": 32000,
     "charges": [
       {
+        "description": "THEFT 2ND DEGREE > $750",
+        "offenseDate": "2026-12-30T10:02:38",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610038108",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "ASSAULT 2ND",
+        "offenseDate": "2026-12-30T10:02:38",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610040508",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "FELONY HARASSMENT",
+        "offenseDate": "2026-12-30T10:02:38",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": "2610040508",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
         "description": "RETAIL THEFT W/ CIRCUMSTANCES",
         "offenseDate": "2026-12-26T10:45:30",
         "arrestingAgency": "LVPD",
@@ -1672,7 +1705,7 @@
     "bookedAt": "2026-12-25T04:19:01",
     "location": "E23",
     "arrestingAgency": "LVPD",
-    "bondTotal": 41000,
+    "bondTotal": 11000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -1691,10 +1724,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0095231",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 10000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -1702,10 +1735,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0098033",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 10000
+        "bondAmount": null
       },
       {
         "description": "DWLS 2ND",
@@ -1713,10 +1746,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0098035",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 10000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -3730,7 +3763,7 @@
     "bookedAt": "2026-12-21T16:31:23",
     "location": "B11",
     "arrestingAgency": "KEPD",
-    "bondTotal": 130000,
+    "bondTotal": 30000,
     "charges": [
       {
         "description": "FUGITIVE FRM JUSTICE",
@@ -3740,8 +3773,8 @@
         "warrantNumber": "2610079908",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 100000
+        "bondType": "None",
+        "bondAmount": null
       },
       {
         "description": "THEFT 1ST DEGREE > $5000",
