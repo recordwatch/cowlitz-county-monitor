@@ -4,7 +4,7 @@
     "inmateNumber": "8222",
     "name": "WILSON, SCOTT ANDREW",
     "bookedAt": "2026-12-30T07:14:29",
-    "location": "INTAKE H6",
+    "location": "A12",
     "arrestingAgency": "WDPD",
     "bondTotal": 2500,
     "charges": [
@@ -141,17 +141,6 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
-      },
-      {
-        "description": "MAL MISCH 3RD > $50",
-        "offenseDate": "2026-12-29T19:35:15",
-        "arrestingAgency": "CCSO",
-        "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "5A0245382",
-        "disposition": "Declined",
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
       },
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -2920,15 +2909,15 @@
     "bondTotal": 15000,
     "charges": [
       {
-        "description": "POSS W/ INTENT TO MANUF METH",
+        "description": "CONSPIRE/ATTEMPT TO VUCSA",
         "offenseDate": "2026-12-23T08:30:44",
         "arrestingAgency": null,
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2410096908",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 15000
+        "bondAmount": null
       },
       {
         "description": "DOC HOLD",
