@@ -1,5 +1,19 @@
 [
   {
+    "id": "211173-20261229230015",
+    "inmateNumber": "211173",
+    "name": "BELFIELD, JESSE MICHAEL",
+    "bookedAt": "2026-12-29T23:00:15",
+    "location": "INTAKE H3",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T23:35:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "280349-20261229185908",
     "inmateNumber": "280349",
     "name": "WESIN, SINERSON AUGUSTINE",
