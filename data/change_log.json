@@ -20,10 +20,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T23:35:27",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-30T00:35:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "280349-20261229185908",
