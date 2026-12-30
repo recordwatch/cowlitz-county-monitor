@@ -69,19 +69,19 @@
         "bondAmount": 1000
       },
       {
-        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
-        "offenseDate": "2026-12-29T19:30:47",
+        "description": "MAL MISCH 3RD > $50",
+        "offenseDate": "2026-12-29T19:35:15",
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0381305",
-        "disposition": null,
+        "warrantNumber": "5A0245382",
+        "disposition": "Declined",
         "billingAgency": null,
-        "bondType": "Secured",
+        "bondType": "None",
         "bondAmount": null
       },
       {
-        "description": "OBSTRUCTING PUBLIC SERVANT",
-        "offenseDate": "2026-12-29T19:34:20",
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-29T19:30:47",
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0381305",
@@ -92,18 +92,7 @@
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
-        "offenseDate": "2026-12-29T19:35:15",
-        "arrestingAgency": "CCSO",
-        "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "6A0381305",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
-      },
-      {
-        "description": "OBSTRUCTING PUBLIC SERVANT",
-        "offenseDate": "2026-12-29T19:35:15",
+        "offenseDate": "2026-12-29T19:34:20",
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0381305",
