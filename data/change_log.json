@@ -1,5 +1,56 @@
 [
   {
+    "id": "250075-20261230132131",
+    "inmateNumber": "250075",
+    "name": "BELL, ERIC SCOTT",
+    "bookedAt": "2026-12-30T13:21:31",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T13:55:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "29409-20261230131437",
+    "inmateNumber": "29409",
+    "name": "ARCHER, DEBRA MAXINE",
+    "bookedAt": "2026-12-30T13:14:37",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-30T13:19:08",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0235544",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-30T13:17:37",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0452649",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T13:55:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "8222-20261230071429",
     "inmateNumber": "8222",
     "name": "WILSON, SCOTT ANDREW",
@@ -222,7 +273,7 @@
     "bookedAt": "2026-12-29T17:18:43",
     "location": "A14",
     "arrestingAgency": "KEPD",
-    "bondTotal": null,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "PROTECTION ORDER VIOLATION",
@@ -232,8 +283,8 @@
         "warrantNumber": "2610082308",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       },
       {
         "description": "STALKING",
@@ -1074,10 +1125,10 @@
         "arrestingAgency": "KEPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0873867",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -1085,7 +1136,7 @@
         "arrestingAgency": "KEPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0873867",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
@@ -1096,7 +1147,7 @@
         "arrestingAgency": "KEPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "4A0873867",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
@@ -1136,7 +1187,7 @@
     "bookedAt": "2026-12-27T02:30:51",
     "location": "B15",
     "arrestingAgency": "KEPD",
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -1201,8 +1252,8 @@
         "warrantNumber": "2610081608",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 15000
       }
     ],
     "status": "in_custody",

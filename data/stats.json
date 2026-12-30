@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T13:35:23",
+  "generatedAt": "2026-12-30T13:55:25",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1234,
-    "bookingsObserved": 1068,
+    "bookingsTracked": 1236,
+    "bookingsObserved": 1070,
     "releasesObserved": 1086,
-    "inCustody": 148,
-    "uniquePeople": 1056
+    "inCustody": 150,
+    "uniquePeople": 1057
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 2,
+      "booked": 4,
       "released": 15
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 209,
-      "pct": 7.9
+      "count": 210,
+      "pct": 8
     },
     {
       "name": "DUI",
@@ -183,8 +183,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 177,
-      "pct": 6.7
+      "count": 178,
+      "pct": 6.8
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 453,
-      "pct": 37,
+      "count": 455,
+      "pct": 37.1,
       "label": "Longview Police"
     },
     {
@@ -327,17 +327,17 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 808,
+      "count": 809,
       "pct": 30.7
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 714,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 389,
+      "count": 390,
       "pct": 14.8
     },
     {
@@ -353,7 +353,7 @@
     {
       "name": "WOODLAND MUNICIPAL COURT",
       "count": 96,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -468,15 +468,15 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 24.9,
+    "currentMedianDaysHeld": 24.5,
     "currentLongestDaysHeld": 566.9
   },
   "bond": {
-    "withBond": 108,
-    "noBond": 40,
-    "medianBond": 7250,
+    "withBond": 111,
+    "noBond": 39,
+    "medianBond": 7500,
     "maxBond": 500000,
-    "totalBond": 4180500
+    "totalBond": 4218500
   },
   "chargesPerBooking": 2.1
 }
