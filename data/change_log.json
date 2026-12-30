@@ -1,5 +1,19 @@
 [
   {
+    "id": "171135-20261230035632",
+    "inmateNumber": "171135",
+    "name": "WOODLEY, DALE EDWIN JR",
+    "bookedAt": "2026-12-30T03:56:32",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T04:32:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "211173-20261229230015",
     "inmateNumber": "211173",
     "name": "BELFIELD, JESSE MICHAEL",
