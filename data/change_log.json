@@ -63,7 +63,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2110026108",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       }
@@ -116,7 +116,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0203368",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -127,7 +127,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0203368",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": null,
         "bondAmount": null
       },
@@ -138,7 +138,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0203370",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       },
@@ -149,7 +149,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0381305",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "Secured",
         "bondAmount": 2000
       },
@@ -160,7 +160,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0381305",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
       }
@@ -193,7 +193,7 @@
         "court": "DOC COURT",
         "warrantNumber": "2510036608",
         "disposition": null,
-        "billingAgency": null,
+        "billingAgency": "WDOC",
         "bondType": "None",
         "bondAmount": null
       },
@@ -204,7 +204,7 @@
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0454327",
         "disposition": "Per. Recogn.",
-        "billingAgency": null,
+        "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
       }
@@ -321,7 +321,7 @@
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0286949",
         "disposition": "Guilty",
-        "billingAgency": null,
+        "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
       }
@@ -425,7 +425,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0302430",
-        "disposition": "Guilty",
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": null
@@ -526,10 +526,10 @@
         "arrestingAgency": "CCCD",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0017838",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "DIST",
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       },
       {
         "description": "DISORDERLY CONDUCT",
@@ -5129,10 +5129,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T11:15:33",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2026-12-30T11:55:25",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "9091-20261218075429",
@@ -12569,10 +12570,10 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "3A0352237",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -12580,7 +12581,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "3A0352237",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
