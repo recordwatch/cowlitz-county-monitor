@@ -3213,7 +3213,7 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080408",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": "SUPR",
         "bondType": "None",
         "bondAmount": null
@@ -3224,9 +3224,9 @@
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610080408",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "SUPR",
-        "bondType": null,
+        "bondType": "None",
         "bondAmount": null
       },
       {
