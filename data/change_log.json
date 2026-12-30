@@ -1,5 +1,42 @@
 [
   {
+    "id": "31351-20261229171843",
+    "inmateNumber": "31351",
+    "name": "STEINHOFF, AARON MAURICE",
+    "bookedAt": "2026-12-29T17:18:43",
+    "location": "INTAKE H1",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-29T17:22:55",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "STALKING",
+        "offenseDate": "2026-12-29T17:24:30",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T17:55:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "327803-20261229113914",
     "inmateNumber": "327803",
     "name": "CASTELLON ARREOLA, NICOLAS",
