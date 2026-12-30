@@ -239,9 +239,9 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-29T19:35:34",
-    "releasedAt": null,
+    "releasedAt": "2026-12-30T15:15:26",
     "baseline": false,
     "releaseReversals": [
       {
@@ -249,7 +249,8 @@
         "releaseSource": "detected",
         "reversedAt": "2026-12-29T20:54:47"
       }
-    ]
+    ],
+    "releaseSource": "detected"
   },
   {
     "id": "43690-20261229175639",
