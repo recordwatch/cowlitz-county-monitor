@@ -107,7 +107,7 @@
     "bookedAt": "2026-12-29T18:59:08",
     "location": "A14",
     "arrestingAgency": "CCSO",
-    "bondTotal": 6000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "NVOL - WITHOUT ID",
@@ -115,10 +115,10 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0203368",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 3000
+        "bondAmount": null
       },
       {
         "description": "HIT RUN UNATTENDED",
@@ -126,7 +126,7 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0203368",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -137,10 +137,10 @@
         "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0203370",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -203,10 +203,10 @@
         "arrestingAgency": "DOC",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6A0454327",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -555,7 +555,7 @@
     "bookedAt": "2026-12-28T20:46:36",
     "location": "INTAKE H2",
     "arrestingAgency": "CCCD",
-    "bondTotal": 16000,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "BURGLARY 2ND",
@@ -595,11 +595,11 @@
         "offenseDate": "2026-12-29T14:29:35",
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
-        "warrantNumber": "6a0369187",
-        "disposition": null,
+        "warrantNumber": "6A0369187",
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
@@ -607,7 +607,7 @@
         "arrestingAgency": "CCCD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6a0369187",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -1705,7 +1705,7 @@
     "bookedAt": "2026-12-25T04:19:01",
     "location": "E23",
     "arrestingAgency": "LVPD",
-    "bondTotal": 11000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -1768,10 +1768,10 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279323",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": "Secured",
-        "bondAmount": 10000
+        "bondAmount": null
       },
       {
         "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
@@ -1779,7 +1779,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0279323",
-        "disposition": null,
+        "disposition": "Per. Recogn.",
         "billingAgency": "LVPD",
         "bondType": null,
         "bondAmount": null
@@ -2636,7 +2636,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "6a0453172",
-        "disposition": "No PC Found",
+        "disposition": "Per. Recogn.",
         "billingAgency": "KEPD",
         "bondType": "Secured",
         "bondAmount": null
