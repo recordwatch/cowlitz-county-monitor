@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T19:15:41",
+  "generatedAt": "2026-12-29T19:35:34",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1230,
-    "bookingsObserved": 1064,
+    "bookingsTracked": 1231,
+    "bookingsObserved": 1065,
     "releasesObserved": 1070,
-    "inCustody": 160,
-    "uniquePeople": 1053
+    "inCustody": 161,
+    "uniquePeople": 1054
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 8,
+      "booked": 9,
       "released": 7
     }
   ],
@@ -219,7 +219,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 51,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "RESISTING ARREST",
@@ -266,13 +266,13 @@
     {
       "name": "LVPD",
       "count": 453,
-      "pct": 37.2,
+      "pct": 37.1,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 214,
-      "pct": 17.6,
+      "pct": 17.5,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,14 +283,14 @@
     },
     {
       "name": "CCCD",
-      "count": 151,
-      "pct": 12.4,
+      "count": 152,
+      "pct": 12.5,
       "label": "Cowlitz County Corrections"
     },
     {
       "name": "DOC",
       "count": 86,
-      "pct": 7.1,
+      "pct": 7,
       "label": "Dept. of Corrections"
     },
     {
@@ -468,12 +468,12 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 20.5,
+    "currentMedianDaysHeld": 19.7,
     "currentLongestDaysHeld": 566.1
   },
   "bond": {
     "withBond": 116,
-    "noBond": 44,
+    "noBond": 45,
     "medianBond": 7250,
     "maxBond": 500000,
     "totalBond": 4394500
