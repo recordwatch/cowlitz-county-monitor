@@ -6,18 +6,18 @@
     "bookedAt": "2026-12-29T18:59:08",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "CCCD",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "MAKE FALSE STATEMENT",
-        "offenseDate": null,
+        "offenseDate": "2026-12-29T19:24:29",
         "arrestingAgency": "CCCD",
-        "court": null,
-        "warrantNumber": null,
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5A0203370",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -1969,7 +1969,7 @@
     "inmateNumber": "123345",
     "name": "CARSTEN, BLAKE ALLEN",
     "bookedAt": "2026-12-24T13:36:47",
-    "location": "B12",
+    "location": "B11",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -2930,7 +2930,7 @@
     "inmateNumber": "41671",
     "name": "IBARRA, SHANE ANTHONY",
     "bookedAt": "2026-12-22T21:06:38",
-    "location": "B11",
+    "location": "B12",
     "arrestingAgency": "CCSO",
     "bondTotal": 6000,
     "charges": [
