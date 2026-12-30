@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:35:20",
+  "generatedAt": "2026-12-29T18:55:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1230,
@@ -174,11 +174,11 @@
     {
       "name": "DUI",
       "count": 200,
-      "pct": 7.7
+      "pct": 7.6
     },
     {
       "name": "DOC HOLD",
-      "count": 188,
+      "count": 189,
       "pct": 7.2
     },
     {
@@ -198,8 +198,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 74,
-      "pct": 2.8
+      "count": 75,
+      "pct": 2.9
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 85,
-      "pct": 7,
+      "count": 86,
+      "pct": 7.1,
       "label": "Dept. of Corrections"
     },
     {
@@ -342,12 +342,12 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 327,
+      "count": 328,
       "pct": 12.5
     },
     {
       "name": "DOC COURT",
-      "count": 159,
+      "count": 160,
       "pct": 6.1
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 31,
-      "pct": 19.5
+      "pct": 19.4
     },
     {
       "name": "B",
       "count": 26,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "C",
       "count": 21,
-      "pct": 13.2
+      "pct": 13.1
     },
     {
       "name": "D",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 17,
-      "pct": 10.7
+      "pct": 10.6
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 27,
-      "pct": 17
+      "pct": 16.9
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.9
+      "count": 4,
+      "pct": 2.5
     },
     {
       "name": "WSH",

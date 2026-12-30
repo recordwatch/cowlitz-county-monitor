@@ -4,10 +4,33 @@
     "inmateNumber": "43690",
     "name": "EDWARDS, BLAYNE FREDERICK",
     "bookedAt": "2026-12-29T17:56:39",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "location": "INTAKE H7",
+    "arrestingAgency": "DOC",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DOC HOLD",
+        "offenseDate": "2026-12-29T18:06:20",
+        "arrestingAgency": "DOC",
+        "court": "DOC COURT",
+        "warrantNumber": "2510036608",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-29T18:07:51",
+        "arrestingAgency": "DOC",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0454327",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-29T18:35:20",
     "releasedAt": null,
