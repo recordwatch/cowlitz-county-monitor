@@ -69,18 +69,18 @@
         "bondAmount": 1000
       },
       {
-        "description": "MALICIOUS MISCHIEF-3 PHYSICAL DMAGE",
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
         "offenseDate": "2026-12-29T19:30:47",
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
-        "warrantNumber": "5A0245382",
+        "warrantNumber": "6A0381305",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": null
       },
       {
-        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2026-12-29T19:34:20",
         "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
@@ -132,7 +132,7 @@
     "bookedAt": "2026-12-29T17:56:39",
     "location": "INTAKE H7",
     "arrestingAgency": "DOC",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DOC HOLD",
@@ -153,8 +153,8 @@
         "warrantNumber": "6A0454327",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
@@ -268,7 +268,7 @@
         "arrestingAgency": "CCCD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0286949",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -344,7 +344,7 @@
         "description": "DOC HOLD",
         "offenseDate": "2026-12-29T08:18:58",
         "arrestingAgency": "KEPD",
-        "court": "DOC CONTRACT COURT",
+        "court": "DOC COURT",
         "warrantNumber": "141003886",
         "disposition": null,
         "billingAgency": null,
