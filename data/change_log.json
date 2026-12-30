@@ -1,5 +1,45 @@
 [
   {
+    "id": "205300-20261230144658",
+    "inmateNumber": "205300",
+    "name": "TOMASELLI, JOSEPH BRAYDEN",
+    "bookedAt": "2026-12-30T14:46:58",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "offenseDate": "2026-12-30T14:53:30",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0454822",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 10000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T15:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "87942-20261230144527",
+    "inmateNumber": "87942",
+    "name": "SOTELO, JUAN ANDRES",
+    "bookedAt": "2026-12-30T14:45:27",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T15:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "250075-20261230132131",
     "inmateNumber": "250075",
     "name": "BELL, ERIC SCOTT",
