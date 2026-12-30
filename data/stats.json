@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:55:23",
+  "generatedAt": "2026-12-29T20:15:36",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1231,
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI",
-      "count": 200,
-      "pct": 7.6
+      "count": 201,
+      "pct": 7.7
     },
     {
       "name": "DOC HOLD",
@@ -203,7 +203,7 @@
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 67,
+      "count": 68,
       "pct": 2.6
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "CCSO",
-      "count": 214,
-      "pct": 17.5,
+      "count": 215,
+      "pct": 17.6,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 152,
-      "pct": 12.5,
+      "count": 151,
+      "pct": 12.4,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -327,22 +327,22 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 806,
+      "count": 808,
       "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 711,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 387,
+      "count": 388,
       "pct": 14.8
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 329,
+      "count": 331,
       "pct": 12.6
     },
     {
@@ -353,7 +353,7 @@
     {
       "name": "WOODLAND MUNICIPAL COURT",
       "count": 93,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 32,
-      "pct": 20
+      "pct": 19.9
     },
     {
       "name": "B",
       "count": 26,
-      "pct": 16.3
+      "pct": 16.1
     },
     {
       "name": "C",
-      "count": 21,
-      "pct": 13.1
+      "count": 22,
+      "pct": 13.7
     },
     {
       "name": "D",
@@ -415,12 +415,12 @@
     {
       "name": "F",
       "count": 6,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "G",
       "count": 27,
-      "pct": 16.9
+      "pct": 16.8
     },
     {
       "name": "H",
@@ -474,9 +474,9 @@
   "bond": {
     "withBond": 117,
     "noBond": 44,
-    "medianBond": 7000,
+    "medianBond": 7500,
     "maxBond": 500000,
-    "totalBond": 4395500
+    "totalBond": 4402500
   },
   "chargesPerBooking": 2.1
 }

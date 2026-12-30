@@ -4,20 +4,75 @@
     "inmateNumber": "280349",
     "name": "WESIN, SINERSON AUGUSTINE",
     "bookedAt": "2026-12-29T18:59:08",
-    "location": "1-PENDING BOOKING",
-    "arrestingAgency": "CCCD",
-    "bondTotal": 1000,
+    "location": "C11",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 8000,
     "charges": [
+      {
+        "description": "NVOL - WITHOUT ID",
+        "offenseDate": "2026-12-29T19:26:00",
+        "arrestingAgency": "CCSO",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5A0203368",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 3000
+      },
+      {
+        "description": "HIT RUN UNATTENDED",
+        "offenseDate": "2026-12-29T19:29:34",
+        "arrestingAgency": "CCSO",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5A0203368",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
       {
         "description": "MAKE FALSE STATEMENT",
         "offenseDate": "2026-12-29T19:24:29",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0203370",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
+      },
+      {
+        "description": "MALICIOUS MISCHIEF-3 PHYSICAL DMAGE",
+        "offenseDate": "2026-12-29T19:30:47",
+        "arrestingAgency": "CCSO",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5A0245382",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "ASSAULT 4 DOMESTIC VIOLENCE",
+        "offenseDate": "2026-12-29T19:34:20",
+        "arrestingAgency": "CCSO",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0381305",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-29T19:35:15",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00230681",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -67,7 +122,7 @@
     "inmateNumber": "31351",
     "name": "STEINHOFF, AARON MAURICE",
     "bookedAt": "2026-12-29T17:18:43",
-    "location": "A12",
+    "location": "A14",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
