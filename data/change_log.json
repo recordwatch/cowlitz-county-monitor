@@ -1,5 +1,19 @@
 [
   {
+    "id": "43690-20261229175639",
+    "inmateNumber": "43690",
+    "name": "EDWARDS, BLAYNE FREDERICK",
+    "bookedAt": "2026-12-29T17:56:39",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T18:35:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "31351-20261229171843",
     "inmateNumber": "31351",
     "name": "STEINHOFF, AARON MAURICE",
