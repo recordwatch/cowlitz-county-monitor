@@ -1,5 +1,31 @@
 [
   {
+    "id": "111038-20261230234851",
+    "inmateNumber": "111038",
+    "name": "ALDEN, STEVEN CHAD",
+    "bookedAt": "2026-12-30T23:48:51",
+    "location": "INTAKE H3",
+    "arrestingAgency": "CCSO",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-30T23:54:12",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0455765",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T00:55:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "345559-20261230201452",
     "inmateNumber": "345559",
     "name": "COULOMBE, TERRI JOAN",
