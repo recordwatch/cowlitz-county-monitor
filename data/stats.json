@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:15:26",
+  "generatedAt": "2026-12-31T12:35:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1249,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 214,
-      "pct": 8.1
+      "count": 217,
+      "pct": 8.2
     },
     {
       "name": "DUI",
@@ -184,7 +184,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 182,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -327,17 +327,17 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 819,
-      "pct": 30.8
+      "count": 821,
+      "pct": 30.9
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 721,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 393,
+      "count": 394,
       "pct": 14.8
     },
     {
@@ -353,7 +353,7 @@
     {
       "name": "WOODLAND MUNICIPAL COURT",
       "count": 97,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 567.8
   },
   "bond": {
-    "withBond": 112,
-    "noBond": 41,
-    "medianBond": 7250,
+    "withBond": 113,
+    "noBond": 40,
+    "medianBond": 7000,
     "maxBond": 500000,
-    "totalBond": 4215500
+    "totalBond": 4217500
   },
   "chargesPerBooking": 2.1
 }
