@@ -361,7 +361,7 @@
     "bookedAt": "2026-12-30T15:24:49",
     "location": "B25",
     "arrestingAgency": "CCSO",
-    "bondTotal": null,
+    "bondTotal": 20000,
     "charges": [
       {
         "description": "SALE/MANUF OTHER",
@@ -371,8 +371,8 @@
         "warrantNumber": "2610082508",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 20000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -1557,8 +1557,8 @@
         "warrantNumber": "6A0325296",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "None",
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
