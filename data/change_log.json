@@ -4,7 +4,7 @@
     "inmateNumber": "136155",
     "name": "PURCELL, RYAN RANDALL",
     "bookedAt": "2026-12-30T18:03:37",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H7",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -1951,7 +1951,7 @@
     "inmateNumber": "100133",
     "name": "RICHTER, BRIAN DOUGLAS",
     "bookedAt": "2026-12-25T13:25:22",
-    "location": "C10",
+    "location": "A16",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -2384,7 +2384,7 @@
     "inmateNumber": "333906",
     "name": "RAMIREZ, FRANCISCO JAVIER",
     "bookedAt": "2026-12-24T17:41:56",
-    "location": "C13",
+    "location": "A10",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
