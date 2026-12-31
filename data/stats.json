@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T20:35:17",
+  "generatedAt": "2026-12-30T20:55:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1242,
-    "bookingsObserved": 1076,
+    "bookingsTracked": 1243,
+    "bookingsObserved": 1077,
     "releasesObserved": 1089,
-    "inCustody": 153,
-    "uniquePeople": 1061
+    "inCustody": 154,
+    "uniquePeople": 1062
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 10,
+      "booked": 11,
       "released": 18
     }
   ],
@@ -169,7 +169,7 @@
     {
       "name": "DWLS 3RD",
       "count": 213,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "DUI",
@@ -183,8 +183,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 181,
-      "pct": 6.8
+      "count": 182,
+      "pct": 6.9
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -283,7 +283,7 @@
     },
     {
       "name": "CCCD",
-      "count": 151,
+      "count": 152,
       "pct": 12.3,
       "label": "Cowlitz County Corrections"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 815,
+      "count": 816,
       "pct": 30.8
     },
     {
@@ -343,7 +343,7 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 332,
-      "pct": 12.6
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
@@ -468,12 +468,12 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 22.4,
+    "currentMedianDaysHeld": 21.4,
     "currentLongestDaysHeld": 567.2
   },
   "bond": {
     "withBond": 114,
-    "noBond": 39,
+    "noBond": 40,
     "medianBond": 7250,
     "maxBond": 500000,
     "totalBond": 4227000
