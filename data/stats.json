@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:35:24",
+  "generatedAt": "2026-12-31T10:55:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1248,
@@ -173,8 +173,8 @@
     },
     {
       "name": "DUI",
-      "count": 203,
-      "pct": 7.6
+      "count": 205,
+      "pct": 7.7
     },
     {
       "name": "DOC HOLD",
@@ -208,8 +208,8 @@
     },
     {
       "name": "OPER VEH W/O IGN INTERLOCK",
-      "count": 60,
-      "pct": 2.3
+      "count": 59,
+      "pct": 2.2
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -283,8 +283,8 @@
     },
     {
       "name": "CCCD",
-      "count": 154,
-      "pct": 12.4,
+      "count": 155,
+      "pct": 12.5,
       "label": "Cowlitz County Corrections"
     },
     {
@@ -318,16 +318,16 @@
       "label": "KAPD"
     },
     {
-      "name": "911",
+      "name": "DFW",
       "count": 4,
       "pct": 0.3,
-      "label": "911"
+      "label": "DFW"
     }
   ],
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 818,
+      "count": 819,
       "pct": 30.8
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 392,
+      "count": 393,
       "pct": 14.8
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
-      "count": 99,
+      "count": 97,
       "pct": 3.7
     },
     {
@@ -390,37 +390,37 @@
     {
       "name": "A",
       "count": 38,
-      "pct": 25.5
+      "pct": 25.3
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 16.8
+      "pct": 16.7
     },
     {
       "name": "C",
       "count": 17,
-      "pct": 11.4
+      "pct": 11.3
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "E",
-      "count": 11,
-      "pct": 7.4
+      "count": 12,
+      "pct": 8
     },
     {
       "name": "F",
       "count": 5,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "G",
       "count": 26,
-      "pct": 17.4
+      "pct": 17.3
     },
     {
       "name": "H",
@@ -430,7 +430,7 @@
     {
       "name": "WSH",
       "count": 12,
-      "pct": 8.1
+      "pct": 8
     }
   ],
   "stay": {
@@ -464,12 +464,12 @@
       }
     ],
     "currentMedianDaysHeld": 20.9,
-    "currentLongestDaysHeld": 567.7
+    "currentLongestDaysHeld": 567.8
   },
   "bond": {
-    "withBond": 111,
-    "noBond": 41,
-    "medianBond": 7500,
+    "withBond": 112,
+    "noBond": 40,
+    "medianBond": 7250,
     "maxBond": 500000,
     "totalBond": 4215500
   },

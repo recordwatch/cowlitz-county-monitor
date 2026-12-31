@@ -4,10 +4,22 @@
     "inmateNumber": "359856",
     "name": "MCLENDON, SERINA DELAINE",
     "bookedAt": "2026-12-31T10:03:32",
-    "location": "1-PENDING BOOKING",
+    "location": "E21",
     "arrestingAgency": "CCCD",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-31T10:06:20",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0341817",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-31T10:35:24",
     "releasedAt": null,
@@ -19,9 +31,21 @@
     "name": "LYDIC, BRANDON JAMES",
     "bookedAt": "2026-12-31T10:02:43",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": "911",
-    "bondTotal": null,
-    "charges": [],
+    "arrestingAgency": "CCCD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-31T10:09:36",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0401417",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-31T10:35:24",
     "releasedAt": null,
@@ -450,7 +474,7 @@
     "bookedAt": "2026-12-30T07:14:29",
     "location": "A12",
     "arrestingAgency": "WDPD",
-    "bondTotal": 2500,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -462,28 +486,6 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 500
-      },
-      {
-        "description": "OPER VEH W/O IGN INTERLOCK",
-        "offenseDate": "2026-12-30T07:19:35",
-        "arrestingAgency": "WDPD",
-        "court": "WOODLAND MUNICIPAL COURT",
-        "warrantNumber": "6A0437476",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
-      },
-      {
-        "description": "TRIP PERMIT VIOLATION-USAGE",
-        "offenseDate": "2026-12-30T07:20:19",
-        "arrestingAgency": "WDPD",
-        "court": "WOODLAND MUNICIPAL COURT",
-        "warrantNumber": "6A0437476",
-        "disposition": null,
-        "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
       },
       {
         "description": "OPER VEH W/O IGN INTERLOCK",
@@ -32697,7 +32699,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610039708",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -32719,7 +32721,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610069608",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -32730,7 +32732,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610069608",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -32741,7 +32743,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610069608",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
