@@ -1,5 +1,59 @@
 [
   {
+    "id": "359856-20261231100332",
+    "inmateNumber": "359856",
+    "name": "MCLENDON, SERINA DELAINE",
+    "bookedAt": "2026-12-31T10:03:32",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T10:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "39975-20261231100243",
+    "inmateNumber": "39975",
+    "name": "LYDIC, BRANDON JAMES",
+    "bookedAt": "2026-12-31T10:02:43",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "911",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T10:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "356781-20261231094952",
+    "inmateNumber": "356781",
+    "name": "STIGALL, CLARENCE MILLARD",
+    "bookedAt": "2026-12-31T09:49:52",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-31T09:54:29",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "6A0150287",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T10:35:24",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "294535-20261231063604",
     "inmateNumber": "294535",
     "name": "CROSS, EVAN NICHOLAS",
@@ -430,6 +484,28 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
+      },
+      {
+        "description": "OPER VEH W/O IGN INTERLOCK",
+        "offenseDate": "2026-12-30T07:19:35",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0437476",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "TRIP PERMIT VIOLATION-USAGE",
+        "offenseDate": "2026-12-30T07:20:19",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0437476",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -15284,7 +15360,7 @@
     "inmateNumber": "240574",
     "name": "NELSON, DARRYL EDWARD",
     "bookedAt": "2026-11-27T20:21:15",
-    "location": "G-G21",
+    "location": "G-G24",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -19379,7 +19455,7 @@
     "inmateNumber": "24782",
     "name": "KRAFT, JOHN PAUL",
     "bookedAt": "2026-11-19T19:48:49",
-    "location": "G-G36",
+    "location": "G-G21",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -32632,10 +32708,10 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": "2610069608",
-        "disposition": null,
+        "disposition": "Dismissed",
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 20000
+        "bondAmount": null
       },
       {
         "description": "DWLS 3RD",
