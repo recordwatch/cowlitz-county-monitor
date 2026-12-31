@@ -30,7 +30,7 @@
     "inmateNumber": "38757",
     "name": "WILSON, DARRYL COLIN",
     "bookedAt": "2026-12-31T11:39:38",
-    "location": "1-PENDING BOOKING",
+    "location": "B12",
     "arrestingAgency": "CCSO",
     "bondTotal": 2000,
     "charges": [
@@ -2088,7 +2088,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "5A0701835",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
@@ -2110,7 +2110,7 @@
         "arrestingAgency": "LVPD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0416159",
-        "disposition": null,
+        "disposition": "Guilty",
         "billingAgency": "LVPD",
         "bondType": "None",
         "bondAmount": null
