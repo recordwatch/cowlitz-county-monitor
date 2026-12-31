@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:35:27",
+  "generatedAt": "2026-12-30T16:55:22",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1240,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 211,
-      "pct": 8
+      "count": 213,
+      "pct": 8.1
     },
     {
       "name": "DUI",
@@ -333,7 +333,7 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 717,
-      "pct": 27.2
+      "pct": 27.1
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 331,
-      "pct": 12.5
+      "count": 332,
+      "pct": 12.6
     },
     {
       "name": "DOC COURT",
@@ -352,8 +352,8 @@
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
-      "count": 96,
-      "pct": 3.6
+      "count": 97,
+      "pct": 3.7
     },
     {
       "name": "CASTLE ROCK MUNICIPAL COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 567
   },
   "bond": {
-    "withBond": 112,
-    "noBond": 40,
+    "withBond": 113,
+    "noBond": 39,
     "medianBond": 7500,
     "maxBond": 500000,
-    "totalBond": 4225000
+    "totalBond": 4226000
   },
   "chargesPerBooking": 2.1
 }

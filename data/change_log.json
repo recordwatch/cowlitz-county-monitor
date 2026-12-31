@@ -6,8 +6,31 @@
     "bookedAt": "2026-12-30T15:54:42",
     "location": "INTAKE H3",
     "arrestingAgency": "WDPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-30T16:09:24",
+        "arrestingAgency": "WDPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "1A0476386",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-30T16:08:17",
+        "arrestingAgency": "WDPD",
+        "court": "WOODLAND MUNICIPAL COURT",
+        "warrantNumber": "6A0455630",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2026-12-30T16:35:27",
     "releasedAt": null,
