@@ -1,17 +1,43 @@
 [
   {
+    "id": "323632-20261231123931",
+    "inmateNumber": "323632",
+    "name": "HALL, NICHOLAS CHRISTIAN MARCUS",
+    "bookedAt": "2026-12-31T12:39:31",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CRPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2026-12-31T12:41:48",
+        "arrestingAgency": "CRPD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "4A0188377",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T13:15:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "38757-20261231113938",
     "inmateNumber": "38757",
     "name": "WILSON, DARRYL COLIN",
     "bookedAt": "2026-12-31T11:39:38",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": "CCCD",
+    "arrestingAgency": "CCSO",
     "bondTotal": 2000,
     "charges": [
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-31T12:03:00",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6A0348208",
         "disposition": null,
@@ -22,7 +48,7 @@
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-31T11:51:21",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0375200",
         "disposition": null,
@@ -33,7 +59,7 @@
       {
         "description": "DWLS 3RD",
         "offenseDate": "2026-12-31T12:01:48",
-        "arrestingAgency": "CCCD",
+        "arrestingAgency": "CCSO",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6A0430225",
         "disposition": null,
@@ -78,7 +104,7 @@
     "inmateNumber": "39975",
     "name": "LYDIC, BRANDON JAMES",
     "bookedAt": "2026-12-31T10:02:43",
-    "location": "INTAKE H7",
+    "location": "C17",
     "arrestingAgency": "CCCD",
     "bondTotal": 2000,
     "charges": [
@@ -255,8 +281,8 @@
         "warrantNumber": "6A0447824",
         "disposition": null,
         "billingAgency": null,
-        "bondType": "Secured",
-        "bondAmount": 1000
+        "bondType": "None",
+        "bondAmount": null
       }
     ],
     "status": "in_custody",
@@ -22911,7 +22937,7 @@
     "inmateNumber": "49761",
     "name": "REID, TYLER DWAYNE",
     "bookedAt": "2026-11-13T14:39:42",
-    "location": "C16",
+    "location": "C15",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
