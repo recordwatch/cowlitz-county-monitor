@@ -4,7 +4,7 @@
     "inmateNumber": "136155",
     "name": "PURCELL, RYAN RANDALL",
     "bookedAt": "2026-12-30T18:03:37",
-    "location": "INTAKE H7",
+    "location": "C12",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -821,7 +821,7 @@
     "inmateNumber": "219989",
     "name": "BACKMAN, HUDSON COLE",
     "bookedAt": "2026-12-28T20:46:36",
-    "location": "INTAKE H2",
+    "location": "A26",
     "arrestingAgency": "CCCD",
     "bondTotal": 15000,
     "charges": [
