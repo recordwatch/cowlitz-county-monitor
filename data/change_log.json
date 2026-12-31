@@ -1,5 +1,19 @@
 [
   {
+    "id": "38757-20261231113938",
+    "inmateNumber": "38757",
+    "name": "WILSON, DARRYL COLIN",
+    "bookedAt": "2026-12-31T11:39:38",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T12:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "359856-20261231100332",
     "inmateNumber": "359856",
     "name": "MCLENDON, SERINA DELAINE",
