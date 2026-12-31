@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:55:24",
+  "generatedAt": "2026-12-30T23:15:26",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1243,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 355,
+      "count": 356,
       "pct": 13.4
     },
     {
@@ -179,7 +179,7 @@
     {
       "name": "DOC HOLD",
       "count": 192,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "THEFT 3RD DEG",
@@ -247,14 +247,14 @@
       "pct": 1.1
     },
     {
-      "name": "UNLAWFUL CAMPING",
+      "name": "POSS W/INTENT",
       "count": 26,
       "pct": 1
     },
     {
-      "name": "POSS W/INTENT",
-      "count": 25,
-      "pct": 0.9
+      "name": "UNLAWFUL CAMPING",
+      "count": 26,
+      "pct": 1
     },
     {
       "name": "THEFT 2ND DEGREE > $750",
@@ -328,11 +328,11 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 817,
-      "pct": 30.9
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 717,
+      "count": 719,
       "pct": 27.1
     },
     {

@@ -147,7 +147,7 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "CONT SUBS AMPHET/METHAMPHET",
+        "description": "SALE/MANUF OTHER",
         "offenseDate": "2026-12-30T15:33:48",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
@@ -158,8 +158,30 @@
         "bondAmount": null
       },
       {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2026-12-30T22:38:50",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
         "description": "POSS W/INTENT",
         "offenseDate": "2026-12-30T15:34:46",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "POSS W/INTENT",
+        "offenseDate": "2026-12-30T22:38:28",
         "arrestingAgency": "CCSO",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
