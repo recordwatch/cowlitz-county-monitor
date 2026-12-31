@@ -1,5 +1,42 @@
 [
   {
+    "id": "294535-20261231063604",
+    "inmateNumber": "294535",
+    "name": "CROSS, EVAN NICHOLAS",
+    "bookedAt": "2026-12-31T06:36:04",
+    "location": "INTAKE H1",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ATTEMPT TO ELUDE",
+        "offenseDate": "2026-12-31T06:37:09",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2026-12-31T06:40:05",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T07:15:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "111038-20261230234851",
     "inmateNumber": "111038",
     "name": "ALDEN, STEVEN CHAD",
