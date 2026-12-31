@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T17:15:26",
+  "generatedAt": "2026-12-30T17:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1240,
-    "bookingsObserved": 1074,
+    "bookingsTracked": 1241,
+    "bookingsObserved": 1075,
     "releasesObserved": 1088,
-    "inCustody": 152,
-    "uniquePeople": 1059
+    "inCustody": 153,
+    "uniquePeople": 1060
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 8,
+      "booked": 9,
       "released": 17
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "DOC HOLD",
-      "count": 191,
-      "pct": 7.2
+      "count": 192,
+      "pct": 7.3
     },
     {
       "name": "THEFT 3RD DEG",
@@ -289,8 +289,8 @@
     },
     {
       "name": "DOC",
-      "count": 86,
-      "pct": 7,
+      "count": 87,
+      "pct": 7.1,
       "label": "Dept. of Corrections"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "name": "DOC COURT",
-      "count": 163,
+      "count": 164,
       "pct": 6.2
     },
     {
@@ -390,12 +390,12 @@
     {
       "name": "A",
       "count": 35,
-      "pct": 23
+      "pct": 22.9
     },
     {
       "name": "B",
       "count": 26,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "C",
@@ -410,7 +410,7 @@
     {
       "name": "E",
       "count": 13,
-      "pct": 8.6
+      "pct": 8.5
     },
     {
       "name": "F",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "H",
@@ -429,13 +429,13 @@
     },
     {
       "name": "INTAKE",
-      "count": 2,
-      "pct": 1.3
+      "count": 3,
+      "pct": 2
     },
     {
       "name": "WSH",
       "count": 12,
-      "pct": 7.9
+      "pct": 7.8
     }
   ],
   "stay": {
@@ -468,12 +468,12 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 23.3,
+    "currentMedianDaysHeld": 22.3,
     "currentLongestDaysHeld": 567
   },
   "bond": {
     "withBond": 113,
-    "noBond": 39,
+    "noBond": 40,
     "medianBond": 7500,
     "maxBond": 500000,
     "totalBond": 4226000
