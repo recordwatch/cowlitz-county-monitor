@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T16:15:21",
+  "generatedAt": "2026-12-30T16:35:27",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1239,
-    "bookingsObserved": 1073,
+    "bookingsTracked": 1240,
+    "bookingsObserved": 1074,
     "releasesObserved": 1088,
-    "inCustody": 151,
-    "uniquePeople": 1058
+    "inCustody": 152,
+    "uniquePeople": 1059
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 7,
+      "booked": 8,
       "released": 17
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 455,
-      "pct": 37.1,
+      "pct": 37,
       "label": "Longview Police"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "WDPD",
-      "count": 36,
-      "pct": 2.9,
+      "count": 37,
+      "pct": 3,
       "label": "Woodland Police"
     },
     {
@@ -390,22 +390,22 @@
     {
       "name": "A",
       "count": 34,
-      "pct": 22.5
+      "pct": 22.4
     },
     {
       "name": "B",
       "count": 25,
-      "pct": 16.6
+      "pct": 16.4
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 11.9
+      "pct": 11.8
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "E",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 17.2
+      "pct": 17.1
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 2
+      "count": 4,
+      "pct": 2.6
     },
     {
       "name": "WSH",
@@ -468,12 +468,12 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 24.3,
+    "currentMedianDaysHeld": 23.3,
     "currentLongestDaysHeld": 567
   },
   "bond": {
     "withBond": 112,
-    "noBond": 39,
+    "noBond": 40,
     "medianBond": 7500,
     "maxBond": 500000,
     "totalBond": 4225000
