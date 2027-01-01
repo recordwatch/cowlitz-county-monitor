@@ -4,10 +4,22 @@
     "inmateNumber": "363078",
     "name": "HERNANDEZ, KEVIN RUBEN",
     "bookedAt": "2027-01-01T06:09:59",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "offenseDate": "2027-01-01T06:10:59",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0005351",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T06:55:17",
     "releasedAt": null,
@@ -18,7 +30,7 @@
     "inmateNumber": "177829",
     "name": "CARTERBY, PAYDEN ALLEN DEAN",
     "bookedAt": "2027-01-01T06:04:02",
-    "location": "INTAKE H5",
+    "location": "INTAKE H8",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [
@@ -735,10 +747,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-31T19:35:25",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2027-01-01T07:35:20",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "241926-20261231184737",
