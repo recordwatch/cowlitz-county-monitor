@@ -1,5 +1,19 @@
 [
   {
+    "id": "148686-20270101021413",
+    "inmateNumber": "148686",
+    "name": "BAIR, BRENDAN JAMES",
+    "bookedAt": "2027-01-01T02:14:13",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T02:55:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "216446-20270101010242",
     "inmateNumber": "216446",
     "name": "CASEBOLT, JOANNE ELIZABETH",
