@@ -1,5 +1,19 @@
 [
   {
+    "id": "355237-20270101031537",
+    "inmateNumber": "355237",
+    "name": "DE LACRUZ, DAYLAN ALICIBIADES",
+    "bookedAt": "2027-01-01T03:15:37",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T03:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "148686-20270101021413",
     "inmateNumber": "148686",
     "name": "BAIR, BRENDAN JAMES",
@@ -175,7 +189,7 @@
     "inmateNumber": "275718",
     "name": "THWAITS, KEVIN EUGENE",
     "bookedAt": "2026-12-31T23:58:32",
-    "location": "B25",
+    "location": "C10",
     "arrestingAgency": "WSP",
     "bondTotal": 4500,
     "charges": [
