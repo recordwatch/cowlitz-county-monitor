@@ -4,7 +4,7 @@
     "inmateNumber": "339739",
     "name": "MIGUEL GONZALEZ, ALEX",
     "bookedAt": "2027-01-01T05:37:37",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H6",
     "arrestingAgency": "LVPD",
     "bondTotal": 1000,
     "charges": [
@@ -742,7 +742,7 @@
     "inmateNumber": "325161",
     "name": "SILLEM, DJ S",
     "bookedAt": "2026-12-31T17:10:22",
-    "location": "INTAKE H6",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
