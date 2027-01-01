@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:35:20",
+  "generatedAt": "2027-01-01T04:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1266,
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 219,
+      "count": 220,
       "pct": 8.1
     },
     {
@@ -266,19 +266,19 @@
     {
       "name": "LVPD",
       "count": 461,
-      "pct": 36.8,
+      "pct": 36.7,
       "label": "Longview Police"
     },
     {
       "name": "CCSO",
       "count": 224,
-      "pct": 17.9,
+      "pct": 17.8,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
       "name": "KEPD",
       "count": 175,
-      "pct": 14,
+      "pct": 13.9,
       "label": "Kelso Police"
     },
     {
@@ -301,7 +301,7 @@
     },
     {
       "name": "WDPD",
-      "count": 37,
+      "count": 38,
       "pct": 3,
       "label": "Woodland Police"
     },
@@ -333,17 +333,17 @@
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
       "count": 738,
-      "pct": 27.4
+      "pct": 27.3
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 400,
-      "pct": 14.8
+      "count": 401,
+      "pct": 14.9
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 337,
-      "pct": 12.5
+      "count": 339,
+      "pct": 12.6
     },
     {
       "name": "DOC COURT",
@@ -352,7 +352,7 @@
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
-      "count": 97,
+      "count": 98,
       "pct": 3.6
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 38,
-      "pct": 23.8
+      "pct": 23.6
     },
     {
       "name": "B",
-      "count": 27,
-      "pct": 16.9
+      "count": 28,
+      "pct": 17.4
     },
     {
       "name": "C",
       "count": 18,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "D",
@@ -420,7 +420,7 @@
     {
       "name": "G",
       "count": 26,
-      "pct": 16.3
+      "pct": 16.1
     },
     {
       "name": "H",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 568.5
   },
   "bond": {
-    "withBond": 115,
-    "noBond": 47,
-    "medianBond": 6000,
+    "withBond": 116,
+    "noBond": 46,
+    "medianBond": 5500,
     "maxBond": 500000,
-    "totalBond": 4208000
+    "totalBond": 4211000
   },
   "chargesPerBooking": 2.1
 }
