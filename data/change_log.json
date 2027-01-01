@@ -4,9 +4,9 @@
     "inmateNumber": "275718",
     "name": "THWAITS, KEVIN EUGENE",
     "bookedAt": "2026-12-31T23:58:32",
-    "location": "1-PENDING BOOKING",
+    "location": "B25",
     "arrestingAgency": "WSP",
-    "bondTotal": 2000,
+    "bondTotal": 4500,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -29,6 +29,28 @@
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2027-01-01T00:04:26",
+        "arrestingAgency": "WSP",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0279305",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 2000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2027-01-01T00:07:43",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T00719199",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
