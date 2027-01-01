@@ -1,11 +1,51 @@
 [
   {
+    "id": "360138-20270101033432",
+    "inmateNumber": "360138",
+    "name": "GLASSFORD, ANTHONY JAMES",
+    "bookedAt": "2027-01-01T03:34:32",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T04:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "139584-20270101032842",
+    "inmateNumber": "139584",
+    "name": "CODER, EMALEEANNE MARIE",
+    "bookedAt": "2027-01-01T03:28:42",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T03:30:04",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "7A0006765",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T04:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "355237-20270101031537",
     "inmateNumber": "355237",
     "name": "DE LACRUZ, DAYLAN ALICIBIADES",
     "bookedAt": "2027-01-01T03:15:37",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "CCSO",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
