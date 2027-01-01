@@ -5,9 +5,21 @@
     "name": "CASEBOLT, JOANNE ELIZABETH",
     "bookedAt": "2027-01-01T01:02:42",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
-    "bondTotal": null,
-    "charges": [],
+    "arrestingAgency": "LVPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
+        "offenseDate": "2027-01-01T01:20:12",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0002617",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T01:35:20",
     "releasedAt": null,
@@ -20,7 +32,7 @@
     "bookedAt": "2027-01-01T00:54:51",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WSP",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DUI",
@@ -30,8 +42,8 @@
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
