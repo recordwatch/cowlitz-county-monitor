@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T01:15:20",
+  "generatedAt": "2027-01-01T01:35:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1259,
-    "bookingsObserved": 1093,
-    "releasesObserved": 1102,
-    "inCustody": 157,
-    "uniquePeople": 1075
+    "bookingsTracked": 1261,
+    "bookingsObserved": 1095,
+    "releasesObserved": 1103,
+    "inCustody": 158,
+    "uniquePeople": 1077
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 1,
-      "released": 1
+      "booked": 3,
+      "released": 2
     }
   ],
   "topCharges": [
@@ -173,13 +173,13 @@
     },
     {
       "name": "DUI",
-      "count": 209,
+      "count": 210,
       "pct": 7.8
     },
     {
       "name": "DOC HOLD",
       "count": 192,
-      "pct": 7.2
+      "pct": 7.1
     },
     {
       "name": "THEFT 3RD DEG",
@@ -266,7 +266,7 @@
     {
       "name": "LVPD",
       "count": 460,
-      "pct": 36.9,
+      "pct": 36.8,
       "label": "Longview Police"
     },
     {
@@ -295,7 +295,7 @@
     },
     {
       "name": "WSP",
-      "count": 67,
+      "count": 68,
       "pct": 5.4,
       "label": "Washington State Patrol"
     },
@@ -337,8 +337,8 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 398,
-      "pct": 14.8
+      "count": 399,
+      "pct": 14.9
     },
     {
       "name": "KELSO MUNICIPAL COURT",
@@ -439,13 +439,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 1102,
+    "releasedCount": 1103,
     "medianDays": 2,
     "meanDays": 12.9,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 374
+        "count": 375
       },
       {
         "label": "1–3 days",
@@ -468,15 +468,15 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 20.5,
+    "currentMedianDaysHeld": 19.9,
     "currentLongestDaysHeld": 568.4
   },
   "bond": {
-    "withBond": 114,
-    "noBond": 43,
-    "medianBond": 6500,
+    "withBond": 113,
+    "noBond": 45,
+    "medianBond": 7000,
     "maxBond": 500000,
-    "totalBond": 4205500
+    "totalBond": 4205000
   },
   "chargesPerBooking": 2.1
 }
