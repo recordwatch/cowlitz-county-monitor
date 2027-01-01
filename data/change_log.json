@@ -1,5 +1,31 @@
 [
   {
+    "id": "688-20261231213255",
+    "inmateNumber": "688",
+    "name": "HOLTER, MICHAEL KEITH Jr",
+    "bookedAt": "2026-12-31T21:32:55",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "FAIL TO TRANSFER TITLE W/I 45 DAYS",
+        "offenseDate": "2026-12-31T21:42:23",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0446816",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T22:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "26976-20261231191519",
     "inmateNumber": "26976",
     "name": "NUZUM, MARCUS LOYD",
