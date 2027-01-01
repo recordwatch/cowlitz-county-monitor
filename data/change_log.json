@@ -571,7 +571,7 @@
     "inmateNumber": "158648",
     "name": "FERGUSON, ELLIS DALE",
     "bookedAt": "2026-12-31T22:59:48",
-    "location": "INTAKE H2",
+    "location": "B25",
     "arrestingAgency": "LVPD",
     "bondTotal": 3000,
     "charges": [
@@ -861,7 +861,7 @@
     "inmateNumber": "325161",
     "name": "SILLEM, DJ S",
     "bookedAt": "2026-12-31T17:10:22",
-    "location": "INTAKE H3",
+    "location": "B23",
     "arrestingAgency": "LVPD",
     "bondTotal": 2000,
     "charges": [
