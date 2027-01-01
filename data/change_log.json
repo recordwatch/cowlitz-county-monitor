@@ -1,5 +1,19 @@
 [
   {
+    "id": "47816-20270101114059",
+    "inmateNumber": "47816",
+    "name": "SCOTT, REHANA JEAN",
+    "bookedAt": "2027-01-01T11:40:59",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T12:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "8624-20270101101358",
     "inmateNumber": "8624",
     "name": "TRULUCK, MARY ELIZABETH",
@@ -246,7 +260,7 @@
     "bookedAt": "2027-01-01T03:15:37",
     "location": "INTAKE H1",
     "arrestingAgency": "CCSO",
-    "bondTotal": 3000,
+    "bondTotal": 4000,
     "charges": [
       {
         "description": "DUI",
@@ -256,8 +270,8 @@
         "warrantNumber": "7A0006750",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       },
       {
         "description": "ASSAULT 4TH DEGREE",
