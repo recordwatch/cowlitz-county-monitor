@@ -43,7 +43,7 @@
     "bookedAt": "2026-12-31T22:08:00",
     "location": "INTAKE H3",
     "arrestingAgency": "CCSO",
-    "bondTotal": 1000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DUI",
@@ -64,8 +64,8 @@
         "warrantNumber": "6A0441743",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 1000
       }
     ],
     "status": "in_custody",
