@@ -1,5 +1,19 @@
 [
   {
+    "id": "158648-20261231225948",
+    "inmateNumber": "158648",
+    "name": "FERGUSON, ELLIS DALE",
+    "bookedAt": "2026-12-31T22:59:48",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T23:35:31",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "285431-20261231220800",
     "inmateNumber": "285431",
     "name": "MEECE, GERALD EDWIN III",
