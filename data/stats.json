@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T00:15:20",
+  "generatedAt": "2027-01-01T00:35:24",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1257,
-    "bookingsObserved": 1091,
+    "bookingsTracked": 1258,
+    "bookingsObserved": 1092,
     "releasesObserved": 1101,
-    "inCustody": 156,
-    "uniquePeople": 1073
+    "inCustody": 157,
+    "uniquePeople": 1074
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 13,
+      "booked": 14,
       "released": 11
     },
     {
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 357,
+      "count": 358,
       "pct": 13.3
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WSP",
-      "count": 66,
-      "pct": 5.3,
+      "count": 67,
+      "pct": 5.4,
       "label": "Washington State Patrol"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 823,
-      "pct": 30.7
+      "count": 825,
+      "pct": 30.8
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -468,15 +468,15 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 20.5,
+    "currentMedianDaysHeld": 20.4,
     "currentLongestDaysHeld": 568.3
   },
   "bond": {
-    "withBond": 113,
+    "withBond": 114,
     "noBond": 43,
-    "medianBond": 7000,
+    "medianBond": 6500,
     "maxBond": 500000,
-    "totalBond": 4202500
+    "totalBond": 4204500
   },
   "chargesPerBooking": 2.1
 }
