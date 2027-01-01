@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:55:19",
+  "generatedAt": "2027-01-01T05:15:35",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1266,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD",
-      "count": 220,
-      "pct": 8.1
+      "count": 222,
+      "pct": 8.2
     },
     {
       "name": "DUI",
@@ -337,13 +337,13 @@
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
-      "count": 401,
+      "count": 403,
       "pct": 14.9
     },
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 339,
-      "pct": 12.6
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
