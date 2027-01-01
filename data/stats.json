@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:15:20",
+  "generatedAt": "2026-12-31T20:35:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1254,
@@ -164,7 +164,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 356,
-      "pct": 13.4
+      "pct": 13.3
     },
     {
       "name": "DWLS 3RD",
@@ -173,7 +173,7 @@
     },
     {
       "name": "DUI",
-      "count": 206,
+      "count": 207,
       "pct": 7.7
     },
     {
@@ -184,7 +184,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 183,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
@@ -194,16 +194,16 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 76,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "CONTEMPT OF COURT",
       "count": 76,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4 DOMESTIC VIOLENCE",
-      "count": 69,
+      "count": 70,
       "pct": 2.6
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 51,
+      "count": 52,
       "pct": 1.9
     },
     {
@@ -232,12 +232,12 @@
       "pct": 1.2
     },
     {
-      "name": "CRIM TRESPASS 1ST",
-      "count": 31,
+      "name": "FELONY HARASSMENT",
+      "count": 32,
       "pct": 1.2
     },
     {
-      "name": "FELONY HARASSMENT",
+      "name": "CRIM TRESPASS 1ST",
       "count": 31,
       "pct": 1.2
     },
@@ -328,12 +328,12 @@
     {
       "name": "LONGVIEW MUNICIPAL COURT",
       "count": 821,
-      "pct": 30.8
+      "pct": 30.7
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
-      "count": 725,
-      "pct": 27.2
+      "count": 735,
+      "pct": 27.5
     },
     {
       "name": "COWLITZ COUNTY DISTRICT COURT",
@@ -348,7 +348,7 @@
     {
       "name": "DOC COURT",
       "count": 164,
-      "pct": 6.2
+      "pct": 6.1
     },
     {
       "name": "WOODLAND MUNICIPAL COURT",
@@ -363,7 +363,7 @@
     {
       "name": "DOC CONTRACT COURT",
       "count": 20,
-      "pct": 0.8
+      "pct": 0.7
     },
     {
       "name": "KALAMA MUNICIPAL COURT",
@@ -468,8 +468,8 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 20.9,
-    "currentLongestDaysHeld": 568.1
+    "currentMedianDaysHeld": 21,
+    "currentLongestDaysHeld": 568.2
   },
   "bond": {
     "withBond": 110,
