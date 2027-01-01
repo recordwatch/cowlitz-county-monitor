@@ -1,5 +1,19 @@
 [
   {
+    "id": "363081-20270101133119",
+    "inmateNumber": "363081",
+    "name": "LUCAS, DIEGO LUCAS",
+    "bookedAt": "2027-01-01T13:31:19",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "WSP",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T14:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "47816-20270101114059",
     "inmateNumber": "47816",
     "name": "SCOTT, REHANA JEAN",
@@ -94,7 +108,7 @@
     "inmateNumber": "177829",
     "name": "CARTERBY, PAYDEN ALLEN DEAN",
     "bookedAt": "2027-01-01T06:04:02",
-    "location": "A12",
+    "location": "INTAKE H8",
     "arrestingAgency": "KEPD",
     "bondTotal": 1000,
     "charges": [

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T13:55:18",
+  "generatedAt": "2027-01-01T14:15:20",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1271,
-    "bookingsObserved": 1105,
+    "bookingsTracked": 1272,
+    "bookingsObserved": 1106,
     "releasesObserved": 1110,
-    "inCustody": 161,
-    "uniquePeople": 1087
+    "inCustody": 162,
+    "uniquePeople": 1088
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 13,
+      "booked": 14,
       "released": 9
     }
   ],
@@ -272,7 +272,7 @@
     {
       "name": "CCSO",
       "count": 225,
-      "pct": 17.9,
+      "pct": 17.8,
       "label": "Cowlitz County Sheriff's Office"
     },
     {
@@ -295,7 +295,7 @@
     },
     {
       "name": "WSP",
-      "count": 70,
+      "count": 71,
       "pct": 5.6,
       "label": "Washington State Patrol"
     },
@@ -389,8 +389,8 @@
   "housingUnits": [
     {
       "name": "A",
-      "count": 39,
-      "pct": 24.2
+      "count": 38,
+      "pct": 23.6
     },
     {
       "name": "B",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 1,
-      "pct": 0.6
+      "count": 2,
+      "pct": 1.2
     },
     {
       "name": "WSH",
@@ -473,7 +473,7 @@
   },
   "bond": {
     "withBond": 119,
-    "noBond": 42,
+    "noBond": 43,
     "medianBond": 5000,
     "maxBond": 500000,
     "totalBond": 4217500
