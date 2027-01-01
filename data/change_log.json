@@ -1,5 +1,42 @@
 [
   {
+    "id": "263342-20270101134353",
+    "inmateNumber": "263342",
+    "name": "BARBOSA, HERIBERTO",
+    "bookedAt": "2027-01-01T13:43:53",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2027-01-01T13:55:57",
+        "arrestingAgency": "KEPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0273658",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2027-01-01T13:56:52",
+        "arrestingAgency": "KEPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0273659",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T14:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "363081-20270101133119",
     "inmateNumber": "363081",
     "name": "LUCAS, DIEGO LUCAS",
@@ -7,7 +44,19 @@
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "WSP",
     "bondTotal": null,
-    "charges": [],
+    "charges": [
+      {
+        "description": "RECKLESS ENDANGERMENT",
+        "offenseDate": "2027-01-01T14:05:07",
+        "arrestingAgency": "WSP",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "T01005329",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T14:15:20",
     "releasedAt": null,
@@ -2198,7 +2247,7 @@
     "inmateNumber": "361261",
     "name": "HENRY, PATRICK SHAWN JR",
     "bookedAt": "2026-12-28T09:46:02",
-    "location": "D22",
+    "location": "D16",
     "arrestingAgency": "LVPD",
     "bondTotal": 20000,
     "charges": [
