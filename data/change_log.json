@@ -1,5 +1,45 @@
 [
   {
+    "id": "363078-20270101060959",
+    "inmateNumber": "363078",
+    "name": "HERNANDEZ, KEVIN RUBEN",
+    "bookedAt": "2027-01-01T06:09:59",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T06:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "177829-20270101060402",
+    "inmateNumber": "177829",
+    "name": "CARTERBY, PAYDEN ALLEN DEAN",
+    "bookedAt": "2027-01-01T06:04:02",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "KEPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T06:15:58",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "7A0007759",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T06:55:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "339739-20270101053737",
     "inmateNumber": "339739",
     "name": "MIGUEL GONZALEZ, ALEX",
