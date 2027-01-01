@@ -1,5 +1,19 @@
 [
   {
+    "id": "8624-20270101101358",
+    "inmateNumber": "8624",
+    "name": "TRULUCK, MARY ELIZABETH",
+    "bookedAt": "2027-01-01T10:13:58",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T10:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "363078-20270101060959",
     "inmateNumber": "363078",
     "name": "HERNANDEZ, KEVIN RUBEN",
@@ -20,10 +34,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T06:55:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2027-01-01T10:55:19",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "177829-20270101060402",
