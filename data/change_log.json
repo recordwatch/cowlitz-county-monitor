@@ -1,5 +1,31 @@
 [
   {
+    "id": "363059-20270101003845",
+    "inmateNumber": "363059",
+    "name": "HARAN, PATRICK FRANCIS",
+    "bookedAt": "2027-01-01T00:38:45",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T00:40:37",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0005350",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T01:15:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "275718-20261231235832",
     "inmateNumber": "275718",
     "name": "THWAITS, KEVIN EUGENE",
@@ -127,10 +153,11 @@
         "bondAmount": 1000
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-31T22:55:17",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2027-01-01T01:15:20",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "688-20261231213255",
