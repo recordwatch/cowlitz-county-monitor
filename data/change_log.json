@@ -1,5 +1,68 @@
 [
   {
+    "id": "8144-20261231185608",
+    "inmateNumber": "8144",
+    "name": "ENTLER, JEFFREY LEVI",
+    "bookedAt": "2026-12-31T18:56:08",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PROB/PAROLE VIOL",
+        "offenseDate": "2026-12-31T19:01:32",
+        "arrestingAgency": "CCCD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "6A0078365",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T19:35:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "241926-20261231184737",
+    "inmateNumber": "241926",
+    "name": "BELL, ROBERT PATRICK",
+    "bookedAt": "2026-12-31T18:47:37",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "offenseDate": "2026-12-31T18:59:47",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "DWLS 2ND",
+        "offenseDate": "2026-12-31T19:00:50",
+        "arrestingAgency": "CCSO",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T19:35:25",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "325161-20261231171022",
     "inmateNumber": "325161",
     "name": "SILLEM, DJ S",
@@ -13121,7 +13184,7 @@
     "inmateNumber": "362288",
     "name": "PURSE, JUSTIN DAVID",
     "bookedAt": "2026-12-02T11:54:42",
-    "location": "B22",
+    "location": "B24",
     "arrestingAgency": "LVPD",
     "bondTotal": 25000,
     "charges": [
