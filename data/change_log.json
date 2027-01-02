@@ -1,5 +1,42 @@
 [
   {
+    "id": "363085-20270101212949",
+    "inmateNumber": "363085",
+    "name": "SAPPO, SAICHY",
+    "bookedAt": "2027-01-01T21:29:49",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T21:32:37",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0011146",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2027-01-01T21:33:23",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0011146",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T22:15:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "360257-20270101210250",
     "inmateNumber": "360257",
     "name": "BUZZELL, MIRIAM ANN",
