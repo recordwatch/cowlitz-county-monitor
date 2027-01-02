@@ -4,7 +4,7 @@
     "inmateNumber": "63778",
     "name": "ROBISON, SHAWN LEE",
     "bookedAt": "2027-01-02T01:48:05",
-    "location": "INTAKE H2",
+    "location": "A14",
     "arrestingAgency": "LVPD",
     "bondTotal": 2500,
     "charges": [
@@ -75,7 +75,62 @@
         "warrantNumber": null,
         "disposition": null,
         "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "ATTEMPT TO ELUDE",
+        "offenseDate": "2027-01-02T02:46:24",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
         "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "DRIVING W/ INVALIDATED LICENSE",
+        "offenseDate": "2027-01-02T02:47:48",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "HIT & RUN",
+        "offenseDate": "2027-01-02T02:45:43",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "RECKLESS ENDANGERMENT",
+        "offenseDate": "2027-01-02T02:47:03",
+        "arrestingAgency": "KEPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2027-01-02T02:48:23",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "5A0405427",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
         "bondAmount": null
       }
     ],
