@@ -1,5 +1,19 @@
 [
   {
+    "id": "53706-20270101235700",
+    "inmateNumber": "53706",
+    "name": "CABRERA HERNANDEZ, JOSE DEL PILAR",
+    "bookedAt": "2027-01-01T23:57:00",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "CCCD",
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T00:35:32",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "332207-20270101224358",
     "inmateNumber": "332207",
     "name": "GARCIA, MARIANO ALEJANDOL",
@@ -142,10 +156,11 @@
         "bondAmount": 500
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T20:35:18",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2027-01-02T00:35:32",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "308450-20270101172823",
