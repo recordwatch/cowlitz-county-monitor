@@ -1,5 +1,42 @@
 [
   {
+    "id": "332207-20270101224358",
+    "inmateNumber": "332207",
+    "name": "GARCIA, MARIANO ALEJANDOL",
+    "bookedAt": "2027-01-01T22:43:58",
+    "location": "INTAKE H6",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2027-01-01T22:57:33",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0344288",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "DWLS 2ND DEGREE AID/ABET",
+        "offenseDate": "2027-01-01T23:00:29",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0007488",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T23:29:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "363085-20270101212949",
     "inmateNumber": "363085",
     "name": "SAPPO, SAICHY",

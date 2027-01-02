@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T23:15:21",
+  "generatedAt": "2027-01-01T23:29:23",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
-    "bookingsTracked": 1280,
-    "bookingsObserved": 1114,
+    "bookingsTracked": 1281,
+    "bookingsObserved": 1115,
     "releasesObserved": 1116,
-    "inCustody": 164,
-    "uniquePeople": 1093
+    "inCustody": 165,
+    "uniquePeople": 1094
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 22,
+      "booked": 23,
       "released": 15
     }
   ],
@@ -164,11 +164,11 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
       "count": 359,
-      "pct": 13.2
+      "pct": 13.1
     },
     {
       "name": "DWLS 3RD",
-      "count": 224,
+      "count": 225,
       "pct": 8.2
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 467,
-      "pct": 36.8,
+      "count": 468,
+      "pct": 36.9,
       "label": "Longview Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 843,
+      "count": 845,
       "pct": 30.9
     },
     {
@@ -390,17 +390,17 @@
     {
       "name": "A",
       "count": 39,
-      "pct": 23.8
+      "pct": 23.6
     },
     {
       "name": "B",
       "count": 31,
-      "pct": 18.9
+      "pct": 18.8
     },
     {
       "name": "C",
       "count": 17,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "D",
@@ -415,12 +415,12 @@
     {
       "name": "F",
       "count": 6,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "G",
       "count": 26,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "H",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 5,
-      "pct": 3
+      "count": 6,
+      "pct": 3.6
     },
     {
       "name": "WSH",
@@ -468,15 +468,15 @@
         "count": 31
       }
     ],
-    "currentMedianDaysHeld": 19.4,
+    "currentMedianDaysHeld": 18.9,
     "currentLongestDaysHeld": 569.3
   },
   "bond": {
-    "withBond": 120,
+    "withBond": 121,
     "noBond": 44,
-    "medianBond": 4750,
+    "medianBond": 4500,
     "maxBond": 500000,
-    "totalBond": 4219500
+    "totalBond": 4221000
   },
   "chargesPerBooking": 2.1
 }
