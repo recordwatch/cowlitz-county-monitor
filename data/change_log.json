@@ -1,11 +1,70 @@
 [
   {
+    "id": "63778-20270102014805",
+    "inmateNumber": "63778",
+    "name": "ROBISON, SHAWN LEE",
+    "bookedAt": "2027-01-02T01:48:05",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND",
+        "offenseDate": "2027-01-02T01:59:43",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "5a0469151",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2027-01-02T01:56:38",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0005352",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "OBSTRUCTING PUBLIC SERVANT",
+        "offenseDate": "2027-01-02T01:56:39",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7a0005352",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "RESISTING ARREST",
+        "offenseDate": "2027-01-02T01:57:30",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7a0005352",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T02:35:32",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "40880-20270102013818",
     "inmateNumber": "40880",
     "name": "HOOK, JAMIE NICOLE",
     "bookedAt": "2027-01-02T01:38:18",
     "location": "1-PENDING BOOKING",
-    "arrestingAgency": null,
+    "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [],
     "status": "in_custody",
@@ -18,10 +77,21 @@
     "inmateNumber": "351955",
     "name": "KELLER, JEREMIAH JACOB",
     "bookedAt": "2027-01-02T01:14:42",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H8",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "offenseDate": "2027-01-02T01:46:42",
+        "arrestingAgency": "LVPD",
+        "court": "COWLITZ COUNTY SUPERIOR COURT",
+        "warrantNumber": null,
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
       {
         "description": "DWLS 3RD",
         "offenseDate": "2027-01-02T01:17:44",
