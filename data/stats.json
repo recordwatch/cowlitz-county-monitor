@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:35:17",
+  "generatedAt": "2027-01-01T18:55:19",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1277,
@@ -173,13 +173,13 @@
     },
     {
       "name": "DUI",
-      "count": 219,
+      "count": 220,
       "pct": 8.1
     },
     {
       "name": "DOC HOLD",
       "count": 192,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "THEFT 3RD DEG",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LVPD",
-      "count": 464,
+      "count": 465,
       "pct": 36.7,
       "label": "Longview Police"
     },
@@ -278,7 +278,7 @@
     {
       "name": "KEPD",
       "count": 179,
-      "pct": 14.2,
+      "pct": 14.1,
       "label": "Kelso Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 837,
+      "count": 839,
       "pct": 30.8
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "name": "KELSO MUNICIPAL COURT",
-      "count": 341,
-      "pct": 12.5
+      "count": 343,
+      "pct": 12.6
     },
     {
       "name": "DOC COURT",
@@ -390,22 +390,22 @@
     {
       "name": "A",
       "count": 39,
-      "pct": 24.1
+      "pct": 23.9
     },
     {
       "name": "B",
       "count": 31,
-      "pct": 19.1
+      "pct": 19
     },
     {
       "name": "C",
       "count": 17,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "D",
       "count": 11,
-      "pct": 6.8
+      "pct": 6.7
     },
     {
       "name": "E",
@@ -429,8 +429,8 @@
     },
     {
       "name": "INTAKE",
-      "count": 3,
-      "pct": 1.9
+      "count": 4,
+      "pct": 2.5
     },
     {
       "name": "WSH",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 569.1
   },
   "bond": {
-    "withBond": 117,
-    "noBond": 46,
+    "withBond": 119,
+    "noBond": 44,
     "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4215000
+    "totalBond": 4219500
   },
   "chargesPerBooking": 2.1
 }

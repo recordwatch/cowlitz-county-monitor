@@ -4,10 +4,33 @@
     "inmateNumber": "308450",
     "name": "ALEXANDER JIMENEZ, ISAIAH MATEO",
     "bookedAt": "2027-01-01T17:28:23",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H5",
     "arrestingAgency": "KEPD",
-    "bondTotal": null,
-    "charges": [],
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "MAL MISCHIEF 3",
+        "offenseDate": "2027-01-01T18:10:32",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "4A0197694",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 3000
+      },
+      {
+        "description": "MINOR POSS AND/OR CONSUMPTION ATTEMPT",
+        "offenseDate": "2027-01-01T18:11:47",
+        "arrestingAgency": "KEPD",
+        "court": "KELSO MUNICIPAL COURT",
+        "warrantNumber": "4A0197694",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T18:15:23",
     "releasedAt": null,
@@ -19,9 +42,32 @@
     "name": "ALBERT, AJ",
     "bookedAt": "2027-01-01T16:55:18",
     "location": "INTAKE H7",
-    "arrestingAgency": null,
-    "bondTotal": null,
-    "charges": [],
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T18:17:18",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7a0007741",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "HIT RUN UNATTENDED VEHICLE",
+        "offenseDate": "2027-01-01T18:18:23",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7a0007741",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      }
+    ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T17:35:18",
     "releasedAt": null,
