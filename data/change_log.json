@@ -4,9 +4,9 @@
     "inmateNumber": "53706",
     "name": "CABRERA HERNANDEZ, JOSE DEL PILAR",
     "bookedAt": "2027-01-01T23:57:00",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H8",
     "arrestingAgency": "CCCD",
-    "bondTotal": 6500,
+    "bondTotal": 8500,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -34,18 +34,18 @@
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2027-01-02T00:11:19",
         "arrestingAgency": "CCCD",
-        "court": "LONGVIEW MUNICIPAL COURT",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6a0216856",
         "disposition": null,
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null
+        "bondType": "Secured",
+        "bondAmount": 2000
       },
       {
         "description": "OBSTRUCTING PUBLIC SERVANT",
         "offenseDate": "2027-01-02T00:11:54",
         "arrestingAgency": "CCCD",
-        "court": "LONGVIEW MUNICIPAL COURT",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
         "warrantNumber": "6a0216856",
         "disposition": null,
         "billingAgency": null,
@@ -138,10 +138,11 @@
         "bondAmount": 500
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2027-01-01T22:15:21",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2027-01-02T01:15:23",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "360257-20270101210250",
