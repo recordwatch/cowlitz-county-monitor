@@ -6,7 +6,7 @@
     "bookedAt": "2027-01-01T23:57:00",
     "location": "INTAKE H8",
     "arrestingAgency": "CCCD",
-    "bondTotal": 8500,
+    "bondTotal": 4500,
     "charges": [
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
@@ -17,7 +17,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 4000
+        "bondAmount": 1000
       },
       {
         "description": "STALKING",
@@ -28,13 +28,13 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 2000
+        "bondAmount": 1000
       },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2027-01-02T00:11:19",
         "arrestingAgency": "CCCD",
-        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0216856",
         "disposition": null,
         "billingAgency": null,
@@ -62,6 +62,17 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2027-01-02T01:05:01",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0385836",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
@@ -74,7 +85,7 @@
     "inmateNumber": "332207",
     "name": "GARCIA, MARIANO ALEJANDOL",
     "bookedAt": "2027-01-01T22:43:58",
-    "location": "INTAKE H6",
+    "location": "B25",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
