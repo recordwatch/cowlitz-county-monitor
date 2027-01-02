@@ -1,12 +1,26 @@
 [
   {
+    "id": "40880-20270102013818",
+    "inmateNumber": "40880",
+    "name": "HOOK, JAMIE NICOLE",
+    "bookedAt": "2027-01-02T01:38:18",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": null,
+    "bondTotal": null,
+    "charges": [],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T02:15:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "351955-20270102011442",
     "inmateNumber": "351955",
     "name": "KELLER, JEREMIAH JACOB",
     "bookedAt": "2027-01-02T01:14:42",
     "location": "1-PENDING BOOKING",
     "arrestingAgency": "LVPD",
-    "bondTotal": 1000,
+    "bondTotal": 1500,
     "charges": [
       {
         "description": "DWLS 3RD",
@@ -18,6 +32,17 @@
         "billingAgency": null,
         "bondType": "Secured",
         "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2027-01-02T01:28:29",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7a0015059",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
@@ -30,7 +55,7 @@
     "inmateNumber": "53706",
     "name": "CABRERA HERNANDEZ, JOSE DEL PILAR",
     "bookedAt": "2027-01-01T23:57:00",
-    "location": "INTAKE H8",
+    "location": "C10",
     "arrestingAgency": "CCCD",
     "bondTotal": 5500,
     "charges": [
