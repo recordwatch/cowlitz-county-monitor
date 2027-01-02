@@ -1,13 +1,61 @@
 [
   {
+    "id": "351955-20270102011442",
+    "inmateNumber": "351955",
+    "name": "KELLER, JEREMIAH JACOB",
+    "bookedAt": "2027-01-02T01:14:42",
+    "location": "1-PENDING BOOKING",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2027-01-02T01:17:44",
+        "arrestingAgency": "LVPD",
+        "court": "CASTLE ROCK MUNICIPAL COURT",
+        "warrantNumber": "5A0891869",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T01:55:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "53706-20270101235700",
     "inmateNumber": "53706",
     "name": "CABRERA HERNANDEZ, JOSE DEL PILAR",
     "bookedAt": "2027-01-01T23:57:00",
     "location": "INTAKE H8",
     "arrestingAgency": "CCCD",
-    "bondTotal": 4500,
+    "bondTotal": 5500,
     "charges": [
+      {
+        "description": "CONTROLLED SUBSTANCE KNOW POSSES",
+        "offenseDate": "2027-01-02T01:06:34",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0000927",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "None",
+        "bondAmount": null
+      },
+      {
+        "description": "MAKE FALSE STATEMENT",
+        "offenseDate": "2027-01-02T01:07:19",
+        "arrestingAgency": "CCCD",
+        "court": "COWLITZ COUNTY DISTRICT COURT",
+        "warrantNumber": "5A0000927",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null
+      },
       {
         "description": "CONTROLLED SUBSTANCE KNOW POSSES",
         "offenseDate": "2027-01-02T00:12:47",
@@ -58,6 +106,17 @@
         "arrestingAgency": "CCCD",
         "court": "LONGVIEW MUNICIPAL COURT",
         "warrantNumber": "6a0226285",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 500
+      },
+      {
+        "description": "DWLS 3RD",
+        "offenseDate": "2027-01-02T01:05:46",
+        "arrestingAgency": "CCCD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "6A0276331",
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
