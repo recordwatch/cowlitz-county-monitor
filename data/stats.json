@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:35:32",
+  "generatedAt": "2027-01-02T00:55:16",
   "monitoringSince": "2026-10-10T15:31:20",
   "totals": {
     "bookingsTracked": 1282,
@@ -163,18 +163,18 @@
   "topCharges": [
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSES",
-      "count": 359,
-      "pct": 13.1
+      "count": 361,
+      "pct": 13.2
     },
     {
       "name": "DWLS 3RD",
-      "count": 225,
-      "pct": 8.2
+      "count": 226,
+      "pct": 8.3
     },
     {
       "name": "DUI",
       "count": 223,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "DOC HOLD",
@@ -188,7 +188,7 @@
     },
     {
       "name": "OBSTRUCTING PUBLIC SERVANT",
-      "count": 82,
+      "count": 83,
       "pct": 3
     },
     {
@@ -249,12 +249,12 @@
     {
       "name": "POSS W/INTENT",
       "count": 26,
-      "pct": 1
+      "pct": 0.9
     },
     {
       "name": "UNLAWFUL CAMPING",
       "count": 26,
-      "pct": 1
+      "pct": 0.9
     },
     {
       "name": "THEFT 2ND DEGREE > $750",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "LONGVIEW MUNICIPAL COURT",
-      "count": 845,
-      "pct": 30.9
+      "count": 850,
+      "pct": 31.1
     },
     {
       "name": "COWLITZ COUNTY SUPERIOR COURT",
@@ -343,7 +343,7 @@
     {
       "name": "KELSO MUNICIPAL COURT",
       "count": 343,
-      "pct": 12.6
+      "pct": 12.5
     },
     {
       "name": "DOC COURT",
@@ -472,11 +472,11 @@
     "currentLongestDaysHeld": 569.3
   },
   "bond": {
-    "withBond": 120,
-    "noBond": 45,
-    "medianBond": 4750,
+    "withBond": 121,
+    "noBond": 44,
+    "medianBond": 5000,
     "maxBond": 500000,
-    "totalBond": 4219500
+    "totalBond": 4226000
   },
   "chargesPerBooking": 2.1
 }
