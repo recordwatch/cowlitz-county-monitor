@@ -95,7 +95,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
-        "disposition": null,
+        "disposition": "Not Filed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -106,7 +106,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
-        "disposition": null,
+        "disposition": "Not Filed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -117,7 +117,7 @@
         "arrestingAgency": "KEPD",
         "court": "COWLITZ COUNTY SUPERIOR COURT",
         "warrantNumber": null,
-        "disposition": null,
+        "disposition": "Not Filed",
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null
@@ -128,7 +128,7 @@
         "arrestingAgency": "KEPD",
         "court": "KELSO MUNICIPAL COURT",
         "warrantNumber": "5A0405427",
-        "disposition": null,
+        "disposition": "Not Filed",
         "billingAgency": null,
         "bondType": "None",
         "bondAmount": null
@@ -8504,10 +8504,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T02:55:22",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2027-01-02T05:55:17",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "107203-20261216003843",
@@ -11835,10 +11836,11 @@
         "bondAmount": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T11:15:19",
-    "releasedAt": null,
-    "baseline": false
+    "releasedAt": "2027-01-02T05:55:17",
+    "baseline": false,
+    "releaseSource": "detected"
   },
   {
     "id": "61787-20261208101445",
