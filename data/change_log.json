@@ -44,7 +44,7 @@
     "inmateNumber": "263342",
     "name": "BARBOSA, HERIBERTO",
     "bookedAt": "2027-01-01T13:43:53",
-    "location": "1-PENDING BOOKING",
+    "location": "A15",
     "arrestingAgency": "KEPD",
     "bondTotal": null,
     "charges": [
@@ -81,7 +81,7 @@
     "inmateNumber": "363081",
     "name": "LUCAS, DIEGO LUCAS",
     "bookedAt": "2027-01-01T13:31:19",
-    "location": "INTAKE H6",
+    "location": "A15",
     "arrestingAgency": "WSP",
     "bondTotal": 3500,
     "charges": [
