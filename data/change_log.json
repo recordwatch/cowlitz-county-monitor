@@ -1,5 +1,42 @@
 [
   {
+    "id": "337229-20270101194902",
+    "inmateNumber": "337229",
+    "name": "ZOTO DUARTE, FIDEL ADRIAN",
+    "bookedAt": "2027-01-01T19:49:02",
+    "location": "INTAKE H3",
+    "arrestingAgency": "LVPD",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DUI",
+        "offenseDate": "2027-01-01T19:56:54",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7A0002619",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      },
+      {
+        "description": "DWLS 3RD DEGREE AID/ABET",
+        "offenseDate": "2027-01-01T19:53:42",
+        "arrestingAgency": "LVPD",
+        "court": "LONGVIEW MUNICIPAL COURT",
+        "warrantNumber": "7a0002619",
+        "disposition": null,
+        "billingAgency": null,
+        "bondType": "Secured",
+        "bondAmount": 1000
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T20:35:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "308450-20270101172823",
     "inmateNumber": "308450",
     "name": "ALEXANDER JIMENEZ, ISAIAH MATEO",
