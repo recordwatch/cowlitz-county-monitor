@@ -4,7 +4,7 @@
     "inmateNumber": "363085",
     "name": "SAPPO, SAICHY",
     "bookedAt": "2027-01-01T21:29:49",
-    "location": "1-PENDING BOOKING",
+    "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
     "bondTotal": 1500,
     "charges": [
@@ -80,7 +80,7 @@
     "bookedAt": "2027-01-01T19:49:02",
     "location": "INTAKE H3",
     "arrestingAgency": "LVPD",
-    "bondTotal": 2000,
+    "bondTotal": 1500,
     "charges": [
       {
         "description": "DUI",
@@ -102,7 +102,7 @@
         "disposition": null,
         "billingAgency": null,
         "bondType": "Secured",
-        "bondAmount": 1000
+        "bondAmount": 500
       }
     ],
     "status": "in_custody",
